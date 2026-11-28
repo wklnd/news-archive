@@ -1,24 +1,24 @@
 # Top News Headlines
 
-_Updated: 2026-11-28 06:57_
+_Updated: 2026-11-28 16:30_
 
-- 'We couldn't give up that easily': Marching bands scramble to cover costs after Thanksgiving parade rearranged - BBC
-- Iran War Updates: U.S. forces disable commercial ship that allegedly tried to breach blockade on Iranian ports - CBS News
-- Spain’s election could pull Madrid closer to Trump’s Washington - CNBC
-- Parts of the US clean up, power being restored after Thanksgiving storm soaks East Coast - AP News
+- Postponed Macy's 100th Thanksgiving parade mostly the same, but now with LL Cool J and Gloria Gaynor - AP News
+- Hundreds of thousands still without power after severe Thanksgiving weather - NBC News
+- Israeli ‘direct hit ‘on Doctors Without Borders Gaza clinic kills 2 staff - Al Jazeera
 - Trump officials to speed president’s projects with special meeting before new Congress - The Washington Post
-- EXCLUSIVE: Russian military flotilla bound for Libya turns around after warship sunk on November 22, sources say - Reuters
-- Army deems lead azide detonation a success but criticism lingers over notification - AP News
-- Andrea Stewart-Cousins, New York’s First Female Senate Majority Leader, Dies - The New York Times
-- Record high tides batter California coast and take down part of a historic pier - The Washington Post
-- Nebraska Sen. Deb Fischer’s husband died by suicide, spokesperson says - NBC News
-- 'Poison seller' Kenneth Law apologises in court to the families of his victims - BBC
-- Canada’s Supreme Court largely upholds a Quebec ban on religious symbols for public servants - AP News
-- EU budget summit ends abruptly in Brussels - DW.com
-- Trump embraced Xi, then slapped new tariffs on China: What’s his game plan? - Al Jazeera
-- Jensen Huang Said Nvidia’s Blackwell Chips Were Too Big to Smuggle. Bloomberg Just Found Them in China. - Yahoo Finance
+- Millions of Children Are Losing Food Stamps - The New York Times
+- New wave of Democratic attorneys general may reshape the justice system - NPR
+- Iowa detonation testing results show no increase in levels of lead in drinking water, EPA says - CBS News
+- Donalds pursues Florida nuclear power revival despite industry headwinds - Politico
+- What voters who backed Democrats want from the next Congress, according to the data - CNN
+- Andrea Stewart-Cousins, NY Senate leader, dies at 76 - ABC7 New York
+- Afghanistan explosion kills 10 students and injures more than 100, official says - BBC
+- Spain has an election on Sunday. What would a new government mean for Europe? - DW.com
+- Liberals take power in Australian state of Victoria in ‘brutal’ result for Labor government - Politico
+- Meloni Seethes at Zelenskyy for Not Warning Her on Libya Strike - Bloomberg.com
 - Looking for affordable finds this Black Friday? These deals are all under $50 - NBC News
-- Stocks snap from a $6 trillion washout to a $3.5 trillion surge as Nvidia, Micron, and SpaceX bounce back - Yahoo Finance
-- The High Political Cost of Trump’s Loyalty to Jensen Huang - WSJ
-- The 50+ Best Apple Black Friday Deals Still Available on AirPods, iPads, and More - MacRumors
-- Yooka-Laylee studio explains upcoming Definitive Edition's absence on Xbox to 'frustrated' fans - Eurogamer.net
+- I tested nearly 30 vehicles. These are the best SUVs of 2026 - USA Today
+- Jensen Huang Said Nvidia's Blackwell Chips Were Too Big to Smuggle. Bloomberg Just Found Them in China. - 24/7 Wall St.
+- Americans Are More Exposed to the Stock Market Than Ever Before - WSJ
+- The M5 MacBook Air just got its biggest discount since Apple raised the price - The Verge
+- Wordle today: The answer and hints for November 27, 2026 - Mashable
