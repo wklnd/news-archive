@@ -1,36 +1,37 @@
 # Latest News - All Topics
 
-_Updated: 2026-11-28 16:26_
+_Updated: 2026-11-28 23:49_
 
 ## Top Stories
 
-- V-topp: Bättre med en högerregering än att S driver högerpolitik - Dagens Nyheter
+- Centerpartiets högersväng dödar gal–tan som regeringsidé - Arbetet
+- DN Direkt – Åkesson om C-beslutet: Sargat och djupt splittrat parti - Dagens Nyheter
 - S-löftet till C: Säkerställa att det inte blir extraval – Senaste nytt om valet 2026 - SVT Nyheter
-- Bil körde in i fasad – tre personer skadade - Svenska Dagbladet
-- Östgötar bland de 155 som vill rösta nej till Kristersson - UNT
-- DN Direkt – 35 avvisade från kalas i Vemdalen - Dagens Nyheter
-- Stridspilot berättar om uppdragen över Polen - Sveriges Radio
-- VERONICA PALM: Det är Centerpartiets beslut – och de måste ta ansvar för det - Corren
-- Frosten kommer senare – slår mot skogen - Västerbottens-Kuriren
-- Trafiken påverkas av stillastående lastbil på E18 – ett körfält blockerat - Eposten
-- Uppgifter: Misstänkta terrorplaner i Malmö - SVT Nyheter
-- Massiva drönarattacker mot Ryssland och Ukraina - Dagens Nyheter
-- Stormar i USA – 900 000 strömlösa - Västerbottens-Kuriren
-- Väljer Sánchez – för att skydda sonens rättigheter - Göteborgs-Posten
-- Två Läkare utan gränser-medarbetare dödade i israeliskt anfall – Senaste nytt om kriget i Gaza - SVT Nyheter
-- Ännu en bank kraschar i USA – den sjunde i år - Tidningen Syre
-- Harvardprofessorn: ”Nu hotas de högutbildade” - Svenska Dagbladet
-- Guldjätten i skattebråk i Ecuador: "Säkra på vår sak" - Affärsvärlden
-- Lastbilschefens revansch – tar upp kampen med Volvo - Affärsvärlden
-- Dold sensor i munnen låter dig styra din AI i hemlighet - nyteknik
+- Missing People i Kronoberg behöver fler patrulledare - Sveriges Radio
+- C-ledaren: V har gjort det helt omöjligt - Göteborgs-Posten
+- Netanyahus drag: Roterande ledare i Israel - Västerbottens-Kuriren
+- Hitlerhälsningar och dödshot i nazidemo: ”Ska stampa på deras fucking huvuden” - ETC.se
+- Miljöpartiet till Centern: Fortsätt förhandla - Göteborgs-Posten
+- 28 november 22.00, Övrigt, Hallands län - polisen.se
+- Trafikverkets varning: rådjur på vägen på E18 - UNT
+- Militärkällor: Zelenskyj vill slå ut Krimbron helt - Dagens Nyheter
+- Man rymde från högsäkerhetsfängelse – ska ha använt tvål - Dagens Nyheter
+- Esmeralda väljer Sánchez – för att skydda sonens rättigheter - Hufvudstadsbladet – HBL
+- Över 1 100 migranter räddade i Grekland – två döda - Göteborgs-Posten
+- Luleåbor fyller tanken inför prishöjningen - Kuriren
+- Tesla rusar när eldrift ökar i Sverige - Dagens Nyheter
+- Försäljningen minskade på Black Friday - Kvartal
+- Varningen: Höga elpriser kan kosta 35 000 jobb i södra Sverige - Sveriges Radio
 - Hanna Fribergs nya ick: Vuxna män som spelar tv-spel - Omni – Alla nyheter. Alla perspektiv.
+- Veteraner når en otrolig milstolpe och är på kurs mot ett område av universum som vi aldrig tidigare har besökt - Illustrerad Vetenskap
 
 ## World News
 
 - Lysa lanserar global ETF - Finanswatch.se
-- PRESS RELEASE: Global Finance Names The World’s 50 Safest Commercial Banks 2026 - Global Finance Magazine
+- Historic low in measles deaths, but immunization gaps threaten progress - World Health Organization (WHO)
 - Kvarnholmen Utveckling tecknar avtal med global hotelloperatör i Nacka - Cision News
 - Sweden’s Global Reputation Remains Strong in a Turbulent World - Global Soft Power Index 2026 confirms Sweden’s stable and attractive international standing - NewsMachine AB
+- PRESS RELEASE: Global Finance Names The World’s 50 Safest Commercial Banks 2026 - Global Finance Magazine
 - Daly om OS, Global Series och World Cup: "Bra för alla" - NHL.com
 - UNDP lanserar läromedel om global utveckling - United Nations Development Programme
 - Sweden's Foreign Minister hardens tone on USA: 'I do not want to live in a world where there are great powers that do as they please' - Sveriges Radio
@@ -46,30 +47,29 @@ _Updated: 2026-11-28 16:26_
 - Global Series stort för Karlsson: ”Fantastiskt” - NHL.com
 - Alibaba accelererar global utbyggnad av AI-datacenter (Finwire News) - Aktiellt
 - Ögonblick vi minns från Global Series i Sverige - NHL.com
-- SEB behåller aktieövervikt – ser fortsatt global tillväxt trots ökade risker (Finwire News) - Aktiellt
 
 ## Technology
 
 - Staff Scientist inom AI och Data Engineering vid Institutionen för datavetenskap - Umeå universitet
 - Investera i AI-aktier – Bästa bolagen & tipsen 2026 - Börskollen
 - Tech CEOs Expect Growth Surge in 2026 as AI Drives Revenues - Techarenan News
-- Leidos taps leading AI tech executive Ted Tanner as chief technology officer (PR Newswire) - Aktiellt
+- Kina utökar övervakning i realtid av invånarna - Omni – Alla nyheter. Alla perspektiv.
 - Data Centre Expo Sweden - Mynewsdesk
-- Victor Galaz: AI and Climate Change – the Good, the Bad, the Ugly - Institutet för framtidsstudier
 - 7 sätt att använda AI i den fysiska världen - Computer Sweden
 - Leveraging AI in Swedish Development Cooperation - FUF.se
+- Victor Galaz: AI and Climate Change – the Good, the Bad, the Ugly - Institutet för framtidsstudier
 - Senaste nytt om AI-förordningen och ändringar genom digital omnibus - Legal 500
-- Allt mer forskning på att förstå ”maskinmedvetande” - Omni – Alla nyheter. Alla perspektiv.
-- Timnit Gebru - Right Livelihood
-- Abozar Nasirahmadi, professor i digitalisering med inriktning mot jordbrukets teknologi - SLU
-- Digital transformation inom utbildning: Att integrera artificiell intelligens i undervisningen på ett praktiskt sätt. - Vietnam.vn
-- The unprecedented convergence of disruptive technologies is creating a new era for investing - Avanzabloggen
-- 290 million for digitalisation of Swedish industry - Vinnova
 - Net Health NEXT 2026 Sets the Stage for AI-Powered, Human-Centered Care (PR Newswire) - Aktiellt
+- Timnit Gebru - Right Livelihood
+- The unprecedented convergence of disruptive technologies is creating a new era for investing - Avanzabloggen
+- Abozar Nasirahmadi, professor i digitalisering med inriktning mot jordbrukets teknologi - SLU
+- 290 million for digitalisation of Swedish industry - Vinnova
+- Supertips: Sex bortglömda aktier i AI-boomen - Dagens PS
+- Ippon Technologies Launches Data & AI Readiness Assessment in AWS Marketplace, Empowering Organizations to Accelerate AI Success (PR Newswire) - Aktiellt
+- Allt mer forskning på att förstå ”maskinmedvetande” - Omni – Alla nyheter. Alla perspektiv.
 - Stockholm Tech Show 2025: Atos and Microsoft Hackathon – A Collaboration for Future Innovation - Mynewsdesk
 - Litar du på AI? Över hälften av användarna gör inte det - Computer Sweden
-- Kina utökar övervakning i realtid av invånarna - Omni – Alla nyheter. Alla perspektiv.
-- Ippon Technologies Launches Data & AI Readiness Assessment in AWS Marketplace, Empowering Organizations to Accelerate AI Success (PR Newswire) - Aktiellt
+- ”AI:s gudfader” varnar – men ”AI:s fader” inte rädd - Omni – Alla nyheter. Alla perspektiv.
 
 ## Business
 
@@ -77,8 +77,8 @@ _Updated: 2026-11-28 16:26_
 - Sambla Group rekryterar Stina Granberg som ny operativ chef - Mynewsdesk
 - Sambla Group stärker riskhanteringen med utnämningen av Thom Gustafsson till Chief Risk Officer - Mynewsdesk
 - Sambla Group flyttar in i tidigare Spotifylokaler – ny techmiljö stärker tillväxtresan och framtida bankambitioner - Mynewsdesk
-- Airon tar in investering från Meanings Capital Partners för att accelerera utvecklingen av europeisk AI-infrastruktur - Mynewsdesk
 - Sambla Group rekryterar Eveliina Hultén som Director of Product – stärker satsningen på att bli den trygga partnern för privatekonomi genom hela livet - Mynewsdesk
+- Airon tar in investering från Meanings Capital Partners för att accelerera utvecklingen av europeisk AI-infrastruktur - Mynewsdesk
 - Sambla Group appoints new Chief People & Culture Officer – Anna Holmqvist - Mynewsdesk
 - Cormac Barry utsedd till ny styrelseordförande för Sambla Group - Mynewsdesk
 - Hans Skruvfors blir VD för Sambla Group - Mynewsdesk
@@ -105,6 +105,7 @@ _Updated: 2026-11-28 16:26_
 - Science fiction i verkligheten - Forskning & Framsteg
 - Konung Carl XVI Gustafs 50-årsfond för vetenskap, teknik och miljö - Kungahuset
 - Regeringens innovations- och forskningskontor i utlandet - Regeringen.se
+- 5 myter om öppen vetenskap - Läkartidningen
 - European School of Sustainability Science and Research - Åbo Akademi
 
 ## Jordbruk
@@ -114,8 +115,7 @@ _Updated: 2026-11-28 16:26_
 - Jordbruket har en nyckelroll för att rädda klimatet - Land.se
 - Continental Farmers Group - jätten inom ukrainskt jordbruk - trotsar kriget - ATL
 - Brittiska bönder i massiv protest mot arvsskatten - Jordbruksaktuellt
-- Gården som sålde plogen – och förbättrade jorden - Tidningen Extrakt
 - Jord, kor och klimat - SLU
-- Här är världens största jordbruk - ATL
 - Svenskt lantbruk – Ekonomi, strukturomvandling och självbild efter EU-inträdet - SLU
+- Här är världens största jordbruk - ATL
 - Agri Venture Sweden vill visa upp innovationer inom lantbruket - Land.se
