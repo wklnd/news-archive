@@ -1,24 +1,24 @@
 # Top News Headlines
 
-_Updated: 2026-11-29 22:53_
+_Updated: 2026-11-30 04:56_
 
-- Record turnout in pivotal Spanish election - POLITICO.eu
+- Right-Wing Bloc Wins Spanish Election, Defeating Sánchez - The New York Times
+- Elon Musk must answer for Iran’s Starlink use, key House Democrat says - The Washington Post
 - Israel unity government prospect fizzles as Netanyahu-Eisenkot talks end without agreement - AP News
 - Live updates: Over 90 aftershocks recorded and more expected after 5.0 quake rattles Manhattan Beach - ABC7 Los Angeles
-- 5 ways states could expand voting access after Democrats' election gains - NPR
-- Gov. Gavin Newsom took on homelessness. As he exits, California’s crisis remains - NPR
-- Calif. community defies evacuation order, waits out flooding in homes - SFGATE
-- 63 million under alerts as powerful winds, difficult weather impact last of Thanksgiving travel for some - CBS News
-- Golfers return to DC's East Potomac despite Trump claims that course was "completely destroyed" by storm - CBS News
-- Utah Democrats’ race to replace Mike Lee is on - Politico
-- Riding Along With Devo at Macy’s 100th Thanksgiving Day Parade - Rolling Stone
+- Big storm to hit Southern California Monday night into Tuesday. What you need to know - Los Angeles Times
+- 'I'm not going back - I nearly lost my life': Survivors tell of deadly Canary Islands crossings - BBC
+- After Delay, Macy’s 100th Parade Finally Floats Down Sixth Avenue - The New York Times
+- GOP Rep. Fitzpatrick warns of a "very, very dangerous place" without international AI guardrails - CBS News
+- Trump Admin to Defend Plane Seizure Over Beer in Supreme Court Case - Newsweek
+- Storms expected to affect travel for some as millions head home after Thanksgiving - NPR
+- Under pressure from U.S., Israel approves Gaza peace force deployment - Axios
 - Philippine families seek justice as Duterte’s ICC trial set to open - Al Jazeera
-- Pakistan sends troops for Saudi Arabia's defence amid Houthi strikes - Euronews
-- China's Shenzhou-23 spacecraft carrying Pakistani astronaut begins journey back to earth - Reuters
-- Argentina loses bid to stop Falklands oil project - DW.com
-- 'I don't think it was': House Republican says Trump intervention in Jensen Huang Nvidia reinstatement not appropriate - ABC News - Breaking News, Latest News and Videos
-- Black Friday sales rose despite affordability concerns. Here’s what shoppers spent big on - Fox Business
-- OPEC+ fails to make progress on key 2027 decisions as rifts emerge - Reuters
-- What smart people are saying about Leopold Aschenbrenner's leaked investor letter - Business Insider
-- The best Cyber Monday deals on Apple devices, from AirPods to iPads - The Guardian
-- Cyber Monday laptop deals are here, and our PC expert found 30 that are worth it - CNN
+- Pakistan will send troops to Saudi Arabia to strengthen defenses after Houthi attacks - AP News
+- DWP deploys extra staff with services still offline after cyber attack - BBC
+- Jensen Huang faces high-risk testimony. Here’s who’s helping him win over lawmakers. - The Washington Post
+- Black Friday spending climbs nearly 6% with a focus on tech products - Yahoo Finance
+- Major OPEC+ members end meeting without disclosing 2027 production targets - ABC News - Breaking News, Latest News and Videos
+- Rep. Ro Khanna says he plans to press Nvidia CEO on how China acquired AI chips during Congressional hearings - NBC News
+- RuneScape breached, dev says change your password ASAP - The Verge
+- Best Apple Cyber Monday Deals: Record Low Prices on AirPods, Macs, and More - MacRumors
