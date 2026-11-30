@@ -1,97 +1,81 @@
 # Latest News - All Topics
 
-_Updated: 2026-11-29 22:47_
+_Updated: 2026-11-30 04:52_
 
 ## Top Stories
 
-- Just nu: Centerpartiet sitter i ödesmöte - Västerbottens-Kuriren
+- C-toppen: Röstar nej till Kristersson - Göteborgs-Posten
+- DN Direkt – Spaniens premiärminister erkänner sig besegrad - Dagens Nyheter
 - Tomas Ramberg: Åkesson sitter med fingret på avtryckaren till en regeringskris - Dagens Nyheter
-- DN Direkt – Dadgostar: ”Historiskt svek” - Dagens Nyheter
-- Kvinna allvarligt skadad i brand på boende - Aftonbladet
-- Högern mot seger i Spanien - Göteborgs-Posten
-- Andersson: Historiskt svag regering - Corren
-- Beslutet som begravde Sveriges motståndsrörelse - Dagens Nyheter
-- 20-tal bilar förstörda i garagebrand – boende evakuerades - SVT Nyheter
-- Stökig löningslördag i Karlstad: ”Tjafs på krogen” - Nya Wermlands-Tidningen
-- Kvinna hittad död på hotell – fem gripna - Corren
-- Barn bland 70 döda i flyganfall i Myanmar - Hufvudstadsbladet – HBL
-- ”Donald Tusk är en förrädare” – protester utanför polsk domstol - Dagens Nyheter
-- Neutrala Schweiz: Ja till vapenexport till krig - Göteborgs-Posten
-- DN Direkt – Sista livlinan kapas mellan Estland och Ryssland - Dagens Nyheter
-- Bensinen billigast i Norden – trots höjd skatt - Svenska Dagbladet
-- Pressar Europa – för att stoppa Kina: ”Oroliga” - Svenska Dagbladet
-- Vita huset och frågetecknet kring beslutet att ta tillbaka Jensen Huang till Nvidia. - Vietnam.vn
-- Saab receives order from Ukraine for Giraffe 1X - Placera.se
-- GTA 6: alla fuskkoder på PS5 och Xbox – och hur du låser upp dem - Sortir à Paris
-- Säljes: Dämpad sadelstolpe 31,6 mm – by.schulz G.1 - Happyride
+- Södra Ljunga: Brand på boende – en till sjukhus - Sveriges Radio
+- Över 6 000 döda i Ebola - Västerbottens-Kuriren
+- Damberg: Andersson kommer sitta kvar - Expressen
+- Andersson (S): Kommer göra många besvikna – Senaste nytt om valet 2026 - SVT Nyheter
+- Rödgröna partierna dystra efter C:s högersväng: ”Ett historiskt svek” - Dagens Nyheter
+- Just nu: Singelolycka påverkar trafiken på E18 – ett körfält blockerat - UNT
+- Bil brann kraftigt i Örebro – spred sig till restaurang - SVT Nyheter
+- Fortsatt jättelikt drönarregn mot Ryssland - Hufvudstadsbladet – HBL
+- Inget genombrott i israeliska förhandlingar - Västerbottens-Kuriren
+- Nya attacker mellan Saudiarabien och Huthirörelsen - Göteborgs-Posten
+- Neutrala Schweiz: Ja till vapenexport till krig - SVT Nyheter
+- VERONICA PALM: Black Friday är över – nu blir bensinen dyrare - NSD
+- Nordea tvingar tillbaka 32 000 anställda till kontoret – ska spara miljarder - Dagens PS
+- Nvidias VD kommer att förhöras bakom stängda dörrar i den amerikanska kongressen. - Vietnam.vn
+- Norse Atlantic i konkurs – alla flyg inställda, även från Arlanda - Metro Mode
+- Grand Theft Auto VI tömde svenska klassrum. Rimligt ändå? - Feber
+- Galaxy S27 Ultra 16MP selfiekamera: Läckor från One UI 9.5 avslöjar en uppgradering efter att ha hållit fast vid 12MP i åratal. - Vietnam.vn
 
 ## World News
 
 - Lysa lanserar global ETF - Finanswatch.se
 - Global sexkris – Torjus, 26: ”Jag tror det är bra att ha mycket sex” - Aftonbladet TV
-- Välkommen till Global Dialogue Garden under Almedalsveckan 2026 - UNHCR - The UN Refugee Agency
 - Hurricanes mot Kraken i 2026 Global Series Finland - NHL.com
 - PRESS RELEASE: Global Finance Names The World’s 50 Safest Commercial Banks 2026 - Global Finance Magazine
 - Senators mot Blackhawks i 2026 NHL Global Series Germany - NHL.com
 - Samsung Galaxy S26 Ultra utsedd till “Best in Show” vid Global Mobile Awards på Mobile World Congress 2026 - samsung.com
+- Välkommen till Global Dialogue Garden under Almedalsveckan 2026 - UNHCR - The UN Refugee Agency
 - UNESCO statement on Ukraine - UNESCO
-- Norden vill samla stark global koalition för jämställdhet och lika rättigheter - The Nordic Co-operation
 - Global health challenges in focus when WHO Regional Director for Europe visited Uppsala University - Uppsala universitet
 - UNDP lanserar läromedel om global utveckling - United Nations Development Programme
 - Vorwerk Group Continues Global Expansion in Direct Sales - Via TT
-- Exportföretaget undviker tullar i global handel: "Finns en parentes" - Siljan News
 - Brasilien: Internetjättar försöker stoppa lagstiftning mot "fake news" - Global Bar Magazine
+- Increased ERC funding for top global researchers moving to Europe now confirmed|ERC - European Research Council (ERC)
+- ABB lanserar kampanjen Real Progress för att påskynda global hållbarhet - ABB
 - Perfekt genrep inför Global Series för Hurricanes - NHL.com
 - BREAKING NEWS. Putin kommenterar USA-valet! - Global Bar Magazine
 - NHL Global Fan Tour besöker Kungsträdgården - NHL.com
 - München, Köln värdstäder för 2027 NHL Global Series Germany - NHL.com
 - Hockeyn förenade under NHL Global Series - NHL.com
-- Matchdag: Predators vinnare av första Global Series-mötet - NHL.com
+- Succébandet Bolaget på plats för Global Series - NHL.com
 
 ## Technology
 
-- Digital transformation inom utbildning: Att integrera artificiell intelligens i undervisningen på ett praktiskt sätt. - Vietnam.vn
-- Staff Scientist inom AI och Data Engineering vid Institutionen för datavetenskap - Umeå universitet
 - Investera i AI-aktier – Bästa bolagen & tipsen 2026 - Börskollen
-- Tech CEOs Expect Growth Surge in 2026 as AI Drives Revenues - Techarenan News
-- Kina utökar övervakning i realtid av invånarna - Omni – Alla nyheter. Alla perspektiv.
-- Victor Galaz: AI and Climate Change – the Good, the Bad, the Ugly - Institutet för framtidsstudier
-- 7 sätt att använda AI i den fysiska världen - Computer Sweden
-- Leveraging AI in Swedish Development Cooperation - FUF.se
-- Senaste nytt om AI-förordningen och ändringar genom digital omnibus - Legal 500
-- Ippon Technologies Launches Data & AI Readiness Assessment in AWS Marketplace, Empowering Organizations to Accelerate AI Success (PR Newswire) - Aktiellt
-- Stockholm Tech Show 2025: Atos and Microsoft Hackathon – A Collaboration for Future Innovation - Mynewsdesk
-- Timnit Gebru - Right Livelihood
+- Tre år med AI: Vad har hänt med jobben? - Almega
+- AI-explosion på svenska arbetsplatser - Computer Sweden
+- IPCEI: Delta i Europas teknikutveckling inom AI och halvledare - Vinnova
+- Förordningen om artificiell intelligens - Council, European Union
+- Bästa AI-aktierna att köpa nu - Morningstar
 - Abozar Nasirahmadi, professor i digitalisering med inriktning mot jordbrukets teknologi - SLU
-- The unprecedented convergence of disruptive technologies is creating a new era for investing - Avanzabloggen
-- AI-oro: Lugn mitt i förändringen - SAS: Data and AI Solutions
-- Northvolt tech revived as Carlsson launches Aris Machina - Norran
+- Techtoppar följer Trump – börjar kalla AI för “superintellligens” - Computer Sweden
+- Karim Jebari - Institutet för framtidsstudier
+- Sandvik AI investments - smarter Industry solutions - Sandvik Group
+- Artificiell intelligens: Möjligheter och risker - European Parliament
 - 290 million for digitalisation of Swedish industry - Vinnova
-- Allt mer forskning på att förstå ”maskinmedvetande” - Omni – Alla nyheter. Alla perspektiv.
 - Litar du på AI? Över hälften av användarna gör inte det - Computer Sweden
-- Bounteous Appoints Martin Young as Executive Vice President, Data & AI to Accelerate Global AI Strategy - Aktiellt
+- Use of artificial intelligence by the police: MEPs oppose mass surveillance - European Parliament
 
 ## Business
 
-- Sambla Group stärker riskhanteringen med utnämningen av Thom Gustafsson till Chief Risk Officer - Mynewsdesk
-- Vilken framtid arbetar du för? - EY
-- Airon tar in investering från Meanings Capital Partners för att accelerera utvecklingen av europeisk AI-infrastruktur - Mynewsdesk
-- 16 företag får utmärkelsen Sweden’s Best Managed Companies 2026 - Deloitte
-- Sambla Group rekryterar Eveliina Hultén som Director of Product – stärker satsningen på att bli den trygga partnern för privatekonomi genom hela livet - Mynewsdesk
-- Framtidens värdeskapande kräver resiliens - EY
-- 17 företag får utmärkelsen Sweden’s Best Managed Companies 2025 - Deloitte
-- Startupbolaget Abundry lanseras för att bygga intelligenslagret för energiomställningen - Mynewsdesk
-- Verkligt värde bortom tillväxtkurvorna – dags att omdefiniera framgång - EY
-- Ny hållbarhetsagenda inom EU – så förbereder du ditt företag - Deloitte
-- Sambla Group flyttar in i tidigare Spotifylokaler – ny techmiljö stärker tillväxtresan och framtida bankambitioner - Mynewsdesk
 - Sambla Group rekryterar Stina Granberg som ny operativ chef - Mynewsdesk
-- Cormac Barry utsedd till ny styrelseordförande för Sambla Group - Mynewsdesk
-- Lendo integrerar Kreddy under sitt varumärke – vässar erbjudandet som Sveriges största jämförelsetjänst för lån - Mynewsdesk
+- Vilken framtid arbetar du för? - EY
+- Sambla Group stärker riskhanteringen med utnämningen av Thom Gustafsson till Chief Risk Officer - Mynewsdesk
+- Sambla Group flyttar in i tidigare Spotifylokaler – ny techmiljö stärker tillväxtresan och framtida bankambitioner - Mynewsdesk
+- Sambla Group rekryterar Eveliina Hultén som Director of Product – stärker satsningen på att bli den trygga partnern för privatekonomi genom hela livet - Mynewsdesk
+- Airon tar in investering från Meanings Capital Partners för att accelerera utvecklingen av europeisk AI-infrastruktur - Mynewsdesk
 - Sambla Group appoints new Chief People & Culture Officer – Anna Holmqvist - Mynewsdesk
+- Cormac Barry utsedd till ny styrelseordförande för Sambla Group - Mynewsdesk
 - Hans Skruvfors blir VD för Sambla Group - Mynewsdesk
-- ESS Group skänker pengar till UNHCR och uppmanar branschkollegorna att göra det samma - Mynewsdesk
-- Redpill Linpro och Berget AI inleder samarbete för suverän AI - Mynewsdesk
-- Formue har ingått ett samarbete med BlackRock för att bredda sitt utbud av investeringsmöjligheter, erbjuda lägre kostnader och rusta sina kunder för en ny ekonomisk era - Mynewsdesk
 - Vilja tar in 40 miljoner kronor för fortsatt kraftig tillväxt och internationell expansion - Mynewsdesk
 
 ## Health
@@ -109,26 +93,14 @@ _Updated: 2026-11-29 22:47_
 
 ## Science
 
-- Öppen vetenskap vid SLU - SLU
-- När praktisk problemlösning blir ett sätt att forska - Chalmers tekniska högskola
-- NESS activities for the public – Department of Earth Sciences - Uppsala universitet
-- Kvinnlig student från keramikbyn har internationellt projekt och vinner vetenskaps- och teknikpris. - Vietnam.vn
-- Från AI till honungsbin – ForskarFredag väcker nyfikenhet hos unga - Mynewsdesk
-- Täta band mellan turism och forskning på Svalbard - SLU
-- Kurs: Open Science in the Swedish Context 2026 - Svensk nationell datatjänst
 - Mot ett nytt meriteringssystem för öppen vetenskap - Umeå universitet
 - Registrering av forskning baserad på nationella hälsoregister - Läkartidningen
-- Forskningen ska vara fri - European Commission
-- Sherry Nakhaeizadeh - Uppsala universitet
-- En heldag för kvinnors hälsa i forskningen - Göteborgs universitet
-- Kvinnors karriärer i vetenskap och teknik undersöks i nytt nordiskt forskningsprojekt - Lunds universitet
-- AI för vetenskaplig forskning och upptäckter - OpenAI
-- Nya medel föreslås till fyra strategiska forskningsområden vid Stockholms universitet - Stockholms universitet
+- NESS activities for the public – Department of Earth Sciences - Uppsala universitet
+- Science fiction i verkligheten - Forskning & Framsteg
 - Konung Carl XVI Gustafs 50-årsfond för vetenskap, teknik och miljö - Kungahuset
-- Andrea del Valle - Karolinska Institutet
+- Regeringens innovations- och forskningskontor i utlandet - Regeringen.se
 - 5 myter om öppen vetenskap - Läkartidningen
-- SciLifeLab Science Summit; Cancer research: translating life science discoveries to clinical breakthroughs - Uppsala universitet
-- Forskning på uppfattningar om kunskapens förflutna, nutid och framtid - Stockholms universitet
+- European School of Sustainability Science and Research - Åbo Akademi
 
 ## Jordbruk
 
