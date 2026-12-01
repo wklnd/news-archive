@@ -1,69 +1,75 @@
 # Latest News - All Topics
 
-_Updated: 2026-11-30 04:52_
+_Updated: 2026-12-01 06:52_
 
 ## Top Stories
 
-- C-toppen: Röstar nej till Kristersson - Göteborgs-Posten
-- DN Direkt – Spaniens premiärminister erkänner sig besegrad - Dagens Nyheter
-- Tomas Ramberg: Åkesson sitter med fingret på avtryckaren till en regeringskris - Dagens Nyheter
-- Södra Ljunga: Brand på boende – en till sjukhus - Sveriges Radio
-- Över 6 000 döda i Ebola - Västerbottens-Kuriren
-- Damberg: Andersson kommer sitta kvar - Expressen
-- Andersson (S): Kommer göra många besvikna – Senaste nytt om valet 2026 - SVT Nyheter
-- Rödgröna partierna dystra efter C:s högersväng: ”Ett historiskt svek” - Dagens Nyheter
-- Just nu: Singelolycka påverkar trafiken på E18 – ett körfält blockerat - UNT
-- Bil brann kraftigt i Örebro – spred sig till restaurang - SVT Nyheter
-- Fortsatt jättelikt drönarregn mot Ryssland - Hufvudstadsbladet – HBL
-- Inget genombrott i israeliska förhandlingar - Västerbottens-Kuriren
-- Nya attacker mellan Saudiarabien och Huthirörelsen - Göteborgs-Posten
-- Neutrala Schweiz: Ja till vapenexport till krig - SVT Nyheter
-- VERONICA PALM: Black Friday är över – nu blir bensinen dyrare - NSD
-- Nordea tvingar tillbaka 32 000 anställda till kontoret – ska spara miljarder - Dagens PS
-- Nvidias VD kommer att förhöras bakom stängda dörrar i den amerikanska kongressen. - Vietnam.vn
-- Norse Atlantic i konkurs – alla flyg inställda, även från Arlanda - Metro Mode
-- Grand Theft Auto VI tömde svenska klassrum. Rimligt ändå? - Feber
-- Galaxy S27 Ultra 16MP selfiekamera: Läckor från One UI 9.5 avslöjar en uppgradering efter att ha hållit fast vid 12MP i åratal. - Vietnam.vn
+- Estland har stängt gränsen till Ryssland - Göteborgs-Posten
+- DN Direkt – Thand Ringqvist: Önskar att alla följde beslutet - Dagens Nyheter
+- Sex döda i båtattack i Karibien - SVT Nyheter
+- LEDARE: Äntligen en ny regering - Nya Wermlands-Tidningen
+- SSU-distrikt: Magdalena Andersson måste avgå - Göteborgs-Posten
+- ”Slopaganda” blir årets ord – över 100 år gammalt - Omni – Alla nyheter. Alla perspektiv.
+- SVT:s inrikespolitiska kommentator om de rödgröna: ”Historiskt misslyckande” – Senaste nytt om valet 2026 - SVT Nyheter
+- ”Tänk om Centerpartiet aldrig ville ha en rödgrön regering?” - Arbetet
+- Stillastående lastbil orsakar stopp i ett körfält på E18 - UNT
+- Delar av utredning om misstänkt valfusk i Borlänge läggs ned - SVT Nyheter
+- Danska S vägrar backa från uttalande om ”folkutbyte” - Göteborgs-Posten
+- Marcus Lindqvist Ukrainas attacker i Finska viken är en medveten risk - Hufvudstadsbladet – HBL
+- Spanska valet: Tung S-ledare föll – kan öppna för stramare migrationspolitik i EU - Europaportalen
+- Abortlag stoppas av Polens president - Västerbottens-Kuriren
+- Nu höjs bensinpriset - Aftonbladet
+- De här tre frågorna vill USA:s kongress ha svar på av Nvidias Jensen Huang - Yle
+- AI-bolagen putsade siffrorna för tuff novembermånad - EFN
+- Regeringen ska utreda utökat engagemang i Stegra - Kvartal
+- Apple ingår partnerskap med nyhetsmedier för Siri AI (Finwire News) - Aktiellt
+- Läcka avslöjar två Leica-kameror med fullformatssensorer på 60 MP dagar före lanseringen - www.notebookcheck.se
 
 ## World News
 
-- Lysa lanserar global ETF - Finanswatch.se
-- Global sexkris – Torjus, 26: ”Jag tror det är bra att ha mycket sex” - Aftonbladet TV
-- Hurricanes mot Kraken i 2026 Global Series Finland - NHL.com
+- Grekland föreslår en global vapenvila till följd av attackerna mot fartyg i sjöfarten - The Portugal News
+- Kvarnholmen Utveckling tecknar avtal med global hotelloperatör i Nacka - Cision News
+- Sweden’s Global Reputation Remains Strong in a Turbulent World - Global Soft Power Index 2026 confirms Sweden’s stable and attractive international standing - NewsMachine AB
 - PRESS RELEASE: Global Finance Names The World’s 50 Safest Commercial Banks 2026 - Global Finance Magazine
-- Senators mot Blackhawks i 2026 NHL Global Series Germany - NHL.com
-- Samsung Galaxy S26 Ultra utsedd till “Best in Show” vid Global Mobile Awards på Mobile World Congress 2026 - samsung.com
-- Välkommen till Global Dialogue Garden under Almedalsveckan 2026 - UNHCR - The UN Refugee Agency
-- UNESCO statement on Ukraine - UNESCO
-- Global health challenges in focus when WHO Regional Director for Europe visited Uppsala University - Uppsala universitet
+- Daly om OS, Global Series och World Cup: "Bra för alla" - NHL.com
 - UNDP lanserar läromedel om global utveckling - United Nations Development Programme
+- Sweden's Foreign Minister hardens tone on USA: 'I do not want to live in a world where there are great powers that do as they please' - Sveriges Radio
 - Vorwerk Group Continues Global Expansion in Direct Sales - Via TT
-- Brasilien: Internetjättar försöker stoppa lagstiftning mot "fake news" - Global Bar Magazine
-- Increased ERC funding for top global researchers moving to Europe now confirmed|ERC - European Research Council (ERC)
-- ABB lanserar kampanjen Real Progress för att påskynda global hållbarhet - ABB
-- Perfekt genrep inför Global Series för Hurricanes - NHL.com
-- BREAKING NEWS. Putin kommenterar USA-valet! - Global Bar Magazine
-- NHL Global Fan Tour besöker Kungsträdgården - NHL.com
-- München, Köln värdstäder för 2027 NHL Global Series Germany - NHL.com
-- Hockeyn förenade under NHL Global Series - NHL.com
-- Succébandet Bolaget på plats för Global Series - NHL.com
+- BBC fyller 100 år – äldsta public service i världen - Omni – Alla nyheter. Alla perspektiv.
+- News | Global Trends Affect the future of Lund - Future by Lund
+- Booking satsar på AI och B2B i ny global division (Finwire News) - Aktiellt
+- Kan Sheikh Hasina verkligen återvända till Bangladesh? - sydasien.se
+- Iranian foreign minister says negotiations with U.S. may be off the table - PBS
+- Bildextra: NHL Global series med Icelandair - travelnews-se
+- Forsberg om Global Series: “En oförglömlig upplevelse” - NHL.com
+- Analysguiden ser flera kursdrivare i VNV Global - upprepar motiverat värde (Finwire News) - Aktiellt
+- Nasdaq to Move Global Headquarters to 4 Times Square - Via TT
+- Best location – Natural på Global Production Award under filmfestivalen i Cannes - Cision News
+- Global Series stort för Karlsson: ”Fantastiskt” - NHL.com
+- Ögonblick vi minns från Global Series i Sverige - NHL.com
 
 ## Technology
 
-- Investera i AI-aktier – Bästa bolagen & tipsen 2026 - Börskollen
-- Tre år med AI: Vad har hänt med jobben? - Almega
-- AI-explosion på svenska arbetsplatser - Computer Sweden
-- IPCEI: Delta i Europas teknikutveckling inom AI och halvledare - Vinnova
-- Förordningen om artificiell intelligens - Council, European Union
-- Bästa AI-aktierna att köpa nu - Morningstar
-- Abozar Nasirahmadi, professor i digitalisering med inriktning mot jordbrukets teknologi - SLU
 - Techtoppar följer Trump – börjar kalla AI för “superintellligens” - Computer Sweden
-- Karim Jebari - Institutet för framtidsstudier
-- Sandvik AI investments - smarter Industry solutions - Sandvik Group
-- Artificiell intelligens: Möjligheter och risker - European Parliament
+- Investera i AI-aktier – Bästa bolagen & tipsen 2026 - Börskollen
+- AI-explosion på svenska arbetsplatser - Computer Sweden
+- Tre år med AI: Vad har hänt med jobben? - Almega
+- Förordningen om artificiell intelligens - Council, European Union
+- Digital workshop: Informationsdriven vård med AI - Göteborgs universitet
+- Bästa AI-aktierna att köpa nu - Morningstar
+- State of AI in the Nordics 2026 - Deloitte
 - 290 million for digitalisation of Swedish industry - Vinnova
+- Utvecklare gömde fälla för AI-agenter i öppen källkod - Computer Sweden
+- Experter: Artificiell intelligens (AI) - Göteborgs universitet
+- Artificiell intelligens: Möjligheter och risker - European Parliament
+- AI-inferens blir billigare, men dina agenter blir dyrare - Computer Sweden
+- Analytiker: Företagen måste tänka bortom GPU:er när det gäller AI-agenter - Computer Sweden
 - Litar du på AI? Över hälften av användarna gör inte det - Computer Sweden
-- Use of artificial intelligence by the police: MEPs oppose mass surveillance - European Parliament
+- Studie: 95 procent av företags generativa AI-projekt misslyckas - Computer Sweden
+- Försäkringsbolag: AI är för riskabelt att försäkra - Computer Sweden
+- Konsultjätte använde AI i rapport – tvingas betala tillbaka - Computer Sweden
+- Gartner: Här är cio:ernas fyra största AI-utmaningar - Computer Sweden
+- Microsoft-studie: mer AI-användning betyder mindre kritiskt tänkande - Computer Sweden
 
 ## Business
 
@@ -76,35 +82,58 @@ _Updated: 2026-11-30 04:52_
 - Sambla Group appoints new Chief People & Culture Officer – Anna Holmqvist - Mynewsdesk
 - Cormac Barry utsedd till ny styrelseordförande för Sambla Group - Mynewsdesk
 - Hans Skruvfors blir VD för Sambla Group - Mynewsdesk
-- Vilja tar in 40 miljoner kronor för fortsatt kraftig tillväxt och internationell expansion - Mynewsdesk
+- Startupbolaget Abundry lanseras för att bygga intelligenslagret för energiomställningen - Mynewsdesk
 
 ## Health
 
-- Vi presenterar OpenAI för hälso- och sjukvård - OpenAI
 - Juridicum etablerar ny fokusmiljö i hälsorätt - Stockholms universitet
-- Svenaeus Fredrik. The hermeneutics of medicine and the phenomenology of health. Steps towards a philosophy of medical practice - Läkartidningen
+- Vi presenterar OpenAI för hälso- och sjukvård - OpenAI
 - Hälso- och sjukvård - Moderaterna
-- Välkommen till globalt symposium som visar vägen mot framtidens vård - Sahlgrenskaliv
-- Generative AI to revolutionize Preventive Medicine | Werlabs - Mynewsdesk
+- NEKO HEALTH ÖPPNAR I NEW YORK OCH TAR DEN MEST VÄRDEFULLA TIMMEN INOM HÄLSOVÅRDEN TILL USA - PR Newswire
 - Utbildning i klimat och hälsa tar form på läkar­utbildningarna - Läkartidningen
+- PATH – E-hälsa och hälsodata – Institutionen för kvinnors och barns hälsa - Uppsala universitet
+- Generative AI to revolutionize Preventive Medicine | Werlabs - Mynewsdesk
+- Välkommen till globalt symposium som visar vägen mot framtidens vård - Sahlgrenskaliv
+- Kan en hjärtpacemaker hjälpa till att hitta en försvunnen person? - Health-ISAC
 - Vi presenterar HealthBench - OpenAI
+- SIHI Sweden Konferens 2024 – Centrum för hälsa och hållbarhet - Uppsala universitet
+- Hälften av världens befolkning saknar tillgång till säker kirurgi - Läkartidningen
 - CGM Sverige och Tandem Health inleder samarbete - Mynewsdesk
+- Patientrapporterade utfallsmått bör användas mer i vården - Läkartidningen
+- Påminnelse ​pressinbjudan: E-hälsa och digitalisering av framtidens vård och omsorg på Vitalis. - Mynewsdesk
+- Så kan vi arbeta med klimat och miljö i hälso- och sjukvården - Läkartidningen
+- CGM har tecknat avtal med Zymego för ännu effektivare vårdflöden med journalsystemet CGM J4 - Mynewsdesk
+- Katrin Nerhag ny affärsutvecklingschef på CGM - Mynewsdesk
 - Region Stockholm har tecknat avtal för användande av journalbeslutsstödet ALMA med TakeCare - Mynewsdesk
+- New collaboration between Founda Health and ImagineCare - enables integrated Remote Patient Monitoring in the Netherlands - Mynewsdesk
 
 ## Science
 
-- Mot ett nytt meriteringssystem för öppen vetenskap - Umeå universitet
-- Registrering av forskning baserad på nationella hälsoregister - Läkartidningen
+- Öppen vetenskap vid SLU - SLU
+- När praktisk problemlösning blir ett sätt att forska - Chalmers tekniska högskola
 - NESS activities for the public – Department of Earth Sciences - Uppsala universitet
-- Science fiction i verkligheten - Forskning & Framsteg
-- Konung Carl XVI Gustafs 50-årsfond för vetenskap, teknik och miljö - Kungahuset
+- Från AI till honungsbin – ForskarFredag väcker nyfikenhet hos unga - Mynewsdesk
+- Sherry Nakhaeizadeh - Uppsala universitet
+- Registrering av forskning baserad på nationella hälsoregister - Läkartidningen
+- Mot ett nytt meriteringssystem för öppen vetenskap - Umeå universitet
+- Täta band mellan turism och forskning på Svalbard - SLU
+- Kurs: Open Science in the Swedish Context 2026 - Svensk nationell datatjänst
+- Kvinnors karriärer i vetenskap och teknik undersöks i nytt nordiskt forskningsprojekt - Lunds universitet
+- Forskningen ska vara fri - European Commission
+- Andrea del Valle - Karolinska Institutet
+- AI för vetenskaplig forskning och upptäckter - OpenAI
 - Regeringens innovations- och forskningskontor i utlandet - Regeringen.se
 - 5 myter om öppen vetenskap - Läkartidningen
-- European School of Sustainability Science and Research - Åbo Akademi
+- Wallenberg Initiative Materials Science for Sustainability - Umeå universitet
+- Science & SciLifeLab Prize for Young Scientists: Ny kunskap om hjärnans signalering kan bana väg för precisionsmedicin - Mynewsdesk
+- I replikationskrisens spår agerar man mot utbredda metodbrister - Läkartidningen
+- ”Dagens peer review-system är inte värt att bevara” - Forskning & Framsteg
+- Forskare: ”Den största vetenskapliga krisen någonsin” - Dagens Nyheter
 
 ## Jordbruk
 
 - Jordbruk och landsbygdsutveckling - European Commission
+- Julklapp till hemlösa katter: 31 katthem får drygt 6 ton kattmat - Mynewsdesk
 - Sveriges förändrade lantbruk - SLU
 - Lantbrukslogik – nu och i framtiden - SLU
 - Producenterna slår larm om S-gruppens makt – här är alternativet från Sydkorea - Yle
@@ -116,11 +145,10 @@ _Updated: 2026-11-30 04:52_
 - Brittiska bönder i massiv protest mot arvsskatten - Jordbruksaktuellt
 - Svenskt lantbruk – Ekonomi, strukturomvandling och självbild efter EU-inträdet - SLU
 - Gården som sålde plogen – och förbättrade jorden - Tidningen Extrakt
-- Dubbel seger för CLAAS när JAGUAR 1200 och CEMOS AUTO CHOPPING belönas med i FARM MACHINE AWARDS. - Mynewsdesk
 - Framtidens jordbruk - European Commission
 - 5 fonder och ETF:er inom jordbruk att överväga - Morningstar
 - Bröderna Erik och Martin bygger ett grönskande lantbruk för framtiden - Dala-Demokraten
 - Här är världens största jordbruk - ATL
+- Dubbel seger för CLAAS när JAGUAR 1200 och CEMOS AUTO CHOPPING belönas med i FARM MACHINE AWARDS. - Mynewsdesk
 - Visning av uppkomst efter direktsådd - Land.se
-- Jordbrukets framtid är här - Shaping Europe’s digital future
 - Släktskapet mellan regenerativt, ekologiskt och andra berättelser om hållbart jordbruk - SLU
