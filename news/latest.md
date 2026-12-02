@@ -1,24 +1,24 @@
 # Top News Headlines
 
-_Updated: 2026-12-02 02:20_
+_Updated: 2026-12-03 00:01_
 
-- Warren Buffett, the billionaire sage of investing, dies at age 96 - CNBC
-- Over 16 million people under flash flood warnings as dangerous storm churns across Southern California - CNN
-- Supreme Court wrestles with arguments over seizure of Alaska pilot’s airplane - The Washington Post
-- Sandy Hook Families React to Supreme Court’s Review of AR-15 Ban - The New York Times
-- Israel's Eisenkot nears government deal that could oust Netanyahu - Reuters
-- Trump library foundation eyes historic Red Cross property next to White House - The Washington Post
-- House passes landmark permitting reform bill, sending it to Trump’s desk - The Hill
-- State agrees to move Christa Pike out of isolation as she recovers from failed execution, lawyer says - NBC News
-- Schumer wins Senate leadership battle and Jensen Huang testifies to House — live updates - CBS News
-- Kushner labels Zelensky meeting ‘intense and serious’ - The Hill
-- Why the end of Pedro Sánchez’s tenure in Spain has thrilled Trump and Europe’s far right - AP News
-- U.N. cites ‘reasonable grounds to believe’ Israel committed war crimes in Lebanon - The Washington Post
-- Emirati diplomat reignites campaign for UN chief - Financial Times
-- Incident involving suspicious package at UK air base ‘has been contained,’ US Air Force says - CNN
-- Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy - BBC
-- Stocks Climb as AI Trade Revival Spurs Bond Losses: Markets Wrap - Bloomberg.com
-- Millions of Trump Accounts Are Unclaimed, but Already Collecting Money - The New York Times
-- Black Friday and Cyber Monday spending stays strong despite inflation - CNBC
-- Meta’s Muse Charm is officially on sale - TechCrunch
-- Best Apple Cyber Week Deals: Record Low Prices on AirPods, Macs, and More - MacRumors
+- Supreme Court appears closely split over constitutionality of AR-15 bans - CBS News
+- Ohio county finds hundreds of missing ballots that appear to change an election result - NBC News
+- Russia’s war against Ukraine could spread across the globe, US warns - The Guardian
+- Live Updates: Transportation Secretary Sean Duffy Testifies Before Congress on FAA Ground Stop - The New York Times
+- A failed case against ICE protesters puts Trump’s top Chicago prosecutor under scrutiny - AP News
+- Second Epstein transparency bill heads to Trump after a unanimous Senate vote - NPR
+- The World’s Largest Wildlife Crossing Is Opening Near Los Angeles - The New York Times
+- Lead azide detonation in Iowa left no toxic dust, says independent testing team - The Guardian
+- The Rockefeller Center Christmas tree lighting: How to watch, what time it starts and what to know - NBC News
+- Tillis blocks fast-track confirmation of Thumann Severs to FCC - Politico
+- Strike in Kyiv kills 9, damages another European diplomatic building - The Washington Post
+- A bigger Parliament, redrawn districts: What Modi's plan could mean for India - NPR
+- Lebanon’s Push to Disarm Hezbollah Spills Into Beirut’s Streets - The New York Times
+- Chile judge frees French athletes held after posing at off-bounds geoglyph - BBC
+- Stock market today: Dow, S&P 500, Nasdaq mixed as investors mourn Warren Buffett, AI rally stalls - Yahoo Finance
+- The Most Glaring Contradiction in Jensen Huang’s Interview With Congress - The New York Times
+- Nvidia subpoenaed by Justice Department in alleged AI chip smuggling probe: Sources - ABC News - Breaking News, Latest News and Videos
+- California lawsuit claims Kalshi 'aggressively' markets to users as young as 18 - ESPN
+- Google says its new Gemini 4 voice model is faster — and can speak before you do - The Verge
+- Exclusive: Qualcomm's next flagship PC chip is reportedly running hot - Notebookcheck
