@@ -1,24 +1,24 @@
 # Top News Headlines
 
-_Updated: 2026-12-01 07:03_
+_Updated: 2026-12-02 02:20_
 
-- Live: Rare level 4 storm risk expected for LA rain as SoCal braces for flash flooding - ABC7 Los Angeles
-- Judge Delays Execution of Fort Hood Shooter - The New York Times
-- US issues rare warning over risks of doing business in China - BBC
-- Foreign peacekeepers expected to enter Gaza as soon as January, sources say - Reuters
-- After election loss, Spanish prime minister resigns as leader of the Socialist Party - AP News
-- Iran calls seized Starlink gear ‘lawful spoils’ of war - The Washington Post
-- Chris Murphy to miss Senate Democratic leadership vote - Politico
-- EPA reveals test results for Iowa soil after controlled Army blast sparks lead fears - Fox News
-- Macron to Trump: Don’t ‘interfere’ in French elections - Politico
-- Melania Trump’s Christmas Decorations: Flowers, Ribbons and a Hologram - The New York Times
-- North Korean Leaders Usually Travel Abroad by Train — and in Style - The New York Times
-- Another Step Toward a Changed Europe? - The New York Times
-- Iranian woman sentenced to death after sharing photo of missile impact site, rights groups say - CBS News
-- Estonia shuts border with Russia over alleged Russian sabotage plot - DW.com
-- House Democrats fume as GOP cuts Intelligence Committee out of Jensen Huang briefing - Axios
-- Anthropic’s AI Finds Crack in Quantum-Proof Encryption Standards - WSJ
-- As Trump-linked crypto token plummets, investor losses hit $1.8 billion - Reuters
-- Anthropic shares rise as Dario Amodei says it has delayed new model - The Times
-- Phantom Blade Zero “new gameplay content” in development - Gematsu
-- PSA: Don't Update Google Authenticator on iOS 27 Right Now - MacRumors
+- Warren Buffett, the billionaire sage of investing, dies at age 96 - CNBC
+- Over 16 million people under flash flood warnings as dangerous storm churns across Southern California - CNN
+- Supreme Court wrestles with arguments over seizure of Alaska pilot’s airplane - The Washington Post
+- Sandy Hook Families React to Supreme Court’s Review of AR-15 Ban - The New York Times
+- Israel's Eisenkot nears government deal that could oust Netanyahu - Reuters
+- Trump library foundation eyes historic Red Cross property next to White House - The Washington Post
+- House passes landmark permitting reform bill, sending it to Trump’s desk - The Hill
+- State agrees to move Christa Pike out of isolation as she recovers from failed execution, lawyer says - NBC News
+- Schumer wins Senate leadership battle and Jensen Huang testifies to House — live updates - CBS News
+- Kushner labels Zelensky meeting ‘intense and serious’ - The Hill
+- Why the end of Pedro Sánchez’s tenure in Spain has thrilled Trump and Europe’s far right - AP News
+- U.N. cites ‘reasonable grounds to believe’ Israel committed war crimes in Lebanon - The Washington Post
+- Emirati diplomat reignites campaign for UN chief - Financial Times
+- Incident involving suspicious package at UK air base ‘has been contained,’ US Air Force says - CNN
+- Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy - BBC
+- Stocks Climb as AI Trade Revival Spurs Bond Losses: Markets Wrap - Bloomberg.com
+- Millions of Trump Accounts Are Unclaimed, but Already Collecting Money - The New York Times
+- Black Friday and Cyber Monday spending stays strong despite inflation - CNBC
+- Meta’s Muse Charm is officially on sale - TechCrunch
+- Best Apple Cyber Week Deals: Record Low Prices on AirPods, Macs, and More - MacRumors
