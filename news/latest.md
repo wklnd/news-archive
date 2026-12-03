@@ -1,24 +1,24 @@
 # Top News Headlines
 
-_Updated: 2026-12-03 00:01_
+_Updated: 2026-12-03 23:48_
 
-- Supreme Court appears closely split over constitutionality of AR-15 bans - CBS News
-- Ohio county finds hundreds of missing ballots that appear to change an election result - NBC News
-- Russia’s war against Ukraine could spread across the globe, US warns - The Guardian
-- Live Updates: Transportation Secretary Sean Duffy Testifies Before Congress on FAA Ground Stop - The New York Times
-- A failed case against ICE protesters puts Trump’s top Chicago prosecutor under scrutiny - AP News
-- Second Epstein transparency bill heads to Trump after a unanimous Senate vote - NPR
-- The World’s Largest Wildlife Crossing Is Opening Near Los Angeles - The New York Times
-- Lead azide detonation in Iowa left no toxic dust, says independent testing team - The Guardian
-- The Rockefeller Center Christmas tree lighting: How to watch, what time it starts and what to know - NBC News
-- Tillis blocks fast-track confirmation of Thumann Severs to FCC - Politico
-- Strike in Kyiv kills 9, damages another European diplomatic building - The Washington Post
-- A bigger Parliament, redrawn districts: What Modi's plan could mean for India - NPR
-- Lebanon’s Push to Disarm Hezbollah Spills Into Beirut’s Streets - The New York Times
-- Chile judge frees French athletes held after posing at off-bounds geoglyph - BBC
-- Stock market today: Dow, S&P 500, Nasdaq mixed as investors mourn Warren Buffett, AI rally stalls - Yahoo Finance
-- The Most Glaring Contradiction in Jensen Huang’s Interview With Congress - The New York Times
-- Nvidia subpoenaed by Justice Department in alleged AI chip smuggling probe: Sources - ABC News - Breaking News, Latest News and Videos
-- California lawsuit claims Kalshi 'aggressively' markets to users as young as 18 - ESPN
-- Google says its new Gemini 4 voice model is faster — and can speak before you do - The Verge
-- Exclusive: Qualcomm's next flagship PC chip is reportedly running hot - Notebookcheck
+- Fort Hood shooter asks Supreme Court to halt execution, set for Saturday - The Washington Post
+- California storms may be just the start of this El Niño winter — here’s what to expect - NBC News
+- Jared Kushner sues book publisher over alleged billions in Gulf payments - Financial Times
+- In AR-15 Case, Justice Amy Coney Barrett Emerges as Pivotal Figure - The New York Times
+- Lutnick, deputies impeded probes into Nvidia chip smuggling, insiders say: "Cases died inside Commerce" - CBS News
+- Energy developers, lawmakers find common ground on permitting changes after years of failed efforts - AP News
+- Thune: Funding deal needs to be finalized this weekend - Politico
+- Trump expected to issue more than 60 pardons and commutations, sources say - CBS News
+- Judge will consider halting Washington's voter-approved ban on transgender athletes in girls sports - AP News
+- Trump denies ‘false’ report he wants to replace Hegseth as US defense secretary - The Guardian
+- Exclusive | Rubio Told NATO Officials Russia Isn’t Serious About Peace in Ukraine - WSJ
+- Vatican finds that many nuns and friars in religious orders have been abused by superiors - PBS
+- Eisenkot Overcomes Political Snag in Israel in Effort to Oust Netanyahu - The New York Times
+- Russia summons UK and French ambassadors over dubious transcript of alleged plot to aid Ukraine - The Guardian
+- Stock Market Today: Bitcoin Tumbles on Fears AI Could Crack Crypto, Dow Drops 400 Points — Live Updates - WSJ
+- OpenAI and Anthropic disclosures triggered US encryption warning - Financial Times
+- The number of billionaires surges past 3,000 as their wealth hits nearly $20 trillion - AP News
+- How Warren Buffett stayed mentally sharp all the way to age 96, according to experts - Fox News
+- Google has a new game-making tool for ‘co-creation’ with AI - The Verge
+- Google Home app prepares upgrade for Favorites page with more tile customization - 9to5Google
