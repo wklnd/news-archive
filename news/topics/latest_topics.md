@@ -1,59 +1,58 @@
 # Latest News - All Topics
 
-_Updated: 2026-12-02 23:53_
+_Updated: 2026-12-03 23:41_
 
 ## Top Stories
 
-- Bönfors till attack mot Attenius: ”Utpressning” - Göteborgs-Posten
-- DN Direkt – Uppgifter till SVT: Alla ministerposter är klara - Dagens Nyheter
-- Sport: Karin Frick öppnar upp efter hovrättens dom: ”En tydlig markering” | SVT Sport - SVT Nyheter
-- Direkt – Kriget i Ukraina – Tyskland efter attacken: Stödet fortsätter - Dagens Nyheter
-- Här står kommunen utan styre – 80 dagar efter valet - Aftonbladet
-- Philips stambyte en mardröm – råttor i lägenheten: ”Haft buffé” - Göteborgs-Posten
-- Vilma Andersson planerade inbrott i kylrum för döda - Dagens Nyheter
-- Myndighet anmäler sig själv till Säpo - Göteborgs-Posten
-- Miljonbeloppet: Så mycket får Malmer Stenergard i fallskärm - Altinget.se
-- Trafiken påverkas av stillastående personbil på E4 – ett körfält blockerat - UNT
-- Sánchez bryter tystnad om utpekande polisutredning - Göteborgs-Posten
-- Valsystemet i USA kan skrotas efter Demokraternas seger - Dagens Nyheter
-- Direkt – Krisen i Mellanöstern – Tusentals tält i Gaza översvämmade efter storm - Dagens Nyheter
-- EU bordade fartyg i Indiska oceanen – trappar upp jakten på ryska skuggflottan - Dagens Nyheter
-- Löwengrip om Buffett: Han gjorde börsen tillgänglig för alla - Omni – Alla nyheter. Alla perspektiv.
-- Lyko varslar 31 anställda – vill lägga ner egen produktion - Siljan News
-- Jensen Huang överraskar – dyker upp på konferens - EFN
-- AI-aktier backar på Wall Street - Svenska Dagbladet
-- Enorm stjärnkarta kan lösa Vintergatans mysterier: ”Det är en guldgruva” - Omni – Alla nyheter. Alla perspektiv.
-- Agnes Wold: Genernas betydelse underskattas grovt - Sveriges Radio
+- Vilma Andersson: Därför styckade jag kroppen - Göteborgs-Posten
+- Karin Eriksson: Därför är Trump skadeglad över norska Nobelkrisen - Dagens Nyheter
+- Budgetkriget: Skolan kan få vänta länge på besked - Vi Lärare
+- Direkt – Kriget i Ukraina – Polens försvarschef: Natos luftförsvar räcker inte - Dagens Nyheter
+- Ukraina: Fyra döda i rysk attack mot Kyjiv – Senaste nytt om kriget i Ukraina - SVT Nyheter
+- 3 december 15.27, Trafikolycka, singel, Jönköping - polisen.se
+- Tomas Ramberg: Redan nervkamp om budgeten - Dagens Nyheter
+- Polis döms – tafsade på studenter under examensfest - Sveriges Radio
+- Joar Forssell blir ny partisekreterare – Johan Britz tar plats i finansutskottet - Liberalerna
+- Anders Borg (M) om budgeten: Stora risker om man inte samarbetar med S eller SD – Senaste nytt om valet 2026 - SVT Nyheter
+- Hundratals utländska soldater till Gazaremsan - Göteborgs-Posten
+- Rysk tv-journalist gripen i Washington - Hufvudstadsbladet – HBL
+- Spanska valsegraren inleder samtal med ytterhögern - Göteborgs-Posten
+- Aguijón stred i rören i en månad: ”Ryssarna använde sina döda som skydd” - Dagens Nyheter
+- Elpriserna slår mot populära hotellet: ”Tar i kassan” - Ystads Allehanda
+- Analys: Jensen Huang-förhöret är en försmak av den nya kongressens kamp mot Trump - Yle
+- Stegras moderbolag har flera fall hos Kronofogden - Dagens Nyheter
+- Dataintrång hos MQ – kunduppgifter läckta - Omni – Alla nyheter. Alla perspektiv.
+- Valter Skarsgård vågar inte börja spela ”World of Warcraft” igen - Aftonbladet
+- Ny rapport: Här är impact-bolagen som rusar när investerarna backar - Impact Loop
 
 ## World News
 
 - Två graders global uppvärmning för första månaden någonsin - SVT Nyheter
-- Grekland föreslår en global vapenvila till följd av attackerna mot fartyg i sjöfarten - The Portugal News
-- Kvarnholmen Utveckling tecknar avtal med global hotelloperatör i Nacka - Cision News
-- Sweden’s Global Reputation Remains Strong in a Turbulent World - Global Soft Power Index 2026 confirms Sweden’s stable and attractive international standing - NewsMachine AB
 - PRESS RELEASE: Global Finance Names The World’s 50 Safest Commercial Banks 2026 - Global Finance Magazine
+- Kvarnholmen Utveckling tecknar avtal med global hotelloperatör i Nacka - Cision News
+- Välkommen till Global Dialogue Garden under Almedalsveckan 2026 - UNHCR - The UN Refugee Agency
+- Sweden’s Global Reputation Remains Strong in a Turbulent World - Global Soft Power Index 2026 confirms Sweden’s stable and attractive international standing - NewsMachine AB
 - Daly om OS, Global Series och World Cup: "Bra för alla" - NHL.com
 - UNDP lanserar läromedel om global utveckling - United Nations Development Programme
 - Sweden's Foreign Minister hardens tone on USA: 'I do not want to live in a world where there are great powers that do as they please' - Sveriges Radio
+- Karolinska Universitetssjukhuset högt placerat i global rankning - Region Stockholm
 - Vorwerk Group Continues Global Expansion in Direct Sales - Via TT
 - BBC fyller 100 år – äldsta public service i världen - Omni – Alla nyheter. Alla perspektiv.
-- News | Global Trends Affect the future of Lund - Future by Lund
-- Booking satsar på AI och B2B i ny global division (Finwire News) - Aktiellt
+- Analysguiden ser flera kursdrivare i VNV Global - upprepar motiverat värde (Finwire News) - Aktiellt
 - Kan Sheikh Hasina verkligen återvända till Bangladesh? - sydasien.se
 - Forsberg om Global Series: “En oförglömlig upplevelse” - NHL.com
 - Fler sport- och hd-kanaler när de nya sändningstillstånden för marknätet meddelas - Via TT
-- Analysguiden ser flera kursdrivare i VNV Global - upprepar motiverat värde (Finwire News) - Aktiellt
-- Global Series stort för Karlsson: ”Fantastiskt” - NHL.com
 - Alibaba accelererar global utbyggnad av AI-datacenter (Finwire News) - Aktiellt
+- Global Series stort för Karlsson: ”Fantastiskt” - NHL.com
+- Hurricanes mot Kraken i 2026 Global Series Finland - NHL.com
 - Senators mot Blackhawks i 2026 NHL Global Series Germany - NHL.com
 - Ögonblick vi minns från Global Series i Sverige - NHL.com
 
 ## Technology
 
-- Digital transformation inom utbildning: Att integrera artificiell intelligens i undervisningen på ett praktiskt sätt. - Vietnam.vn
 - Staff Scientist inom AI och Data Engineering vid Institutionen för datavetenskap - Umeå universitet
-- Senaste nytt om AI-förordningen och ändringar genom digital omnibus - Legal 500
 - 7 sätt att använda AI i den fysiska världen - Computer Sweden
+- Senaste nytt om AI-förordningen och ändringar genom digital omnibus - Legal 500
 - Tech CEOs Expect Growth Surge in 2026 as AI Drives Revenues - Techarenan News
 - Kina utökar övervakning i realtid av invånarna - Omni – Alla nyheter. Alla perspektiv.
 - Data Centre Expo Sweden - Mynewsdesk
@@ -64,8 +63,9 @@ _Updated: 2026-12-02 23:53_
 - Congratulations Thomas Schön – nominated for prestigious AI award – Department of Information Technology - Uppsala universitet
 - Den aktiva AI-ETF:en på jakt efter nästa Nvidia - Morningstar
 - Ippon Technologies Launches Data & AI Readiness Assessment in AWS Marketplace, Empowering Organizations to Accelerate AI Success (PR Newswire) - Aktiellt
-- Abozar Nasirahmadi, professor i digitalisering med inriktning mot jordbrukets teknologi - SLU
+- Grova fel presenteras som sanningar när AI sammanfattar nyheter – nu krävs bättre samarbete - SVT Om oss
 - Timnit Gebru - Right Livelihood
+- Abozar Nasirahmadi, professor i digitalisering med inriktning mot jordbrukets teknologi - SLU
 - Allt mer forskning på att förstå ”maskinmedvetande” - Omni – Alla nyheter. Alla perspektiv.
 - Net Health NEXT 2026 Sets the Stage for AI-Powered, Human-Centered Care (PR Newswire) - Aktiellt
 - Stockholm Tech Show 2025: Atos and Microsoft Hackathon – A Collaboration for Future Innovation - Mynewsdesk
@@ -97,55 +97,54 @@ _Updated: 2026-12-02 23:53_
 ## Health
 
 - Vi presenterar OpenAI för hälso- och sjukvård - OpenAI
+- Svenaeus Fredrik. The hermeneutics of medicine and the phenomenology of health. Steps towards a philosophy of medical practice - Läkartidningen
 - Juridicum etablerar ny fokusmiljö i hälsorätt - Stockholms universitet
-- Utbildning i klimat och hälsa tar form på läkar­utbildningarna - Läkartidningen
 - Hälso- och sjukvård - Moderaterna
+- PATH – E-hälsa och hälsodata – Institutionen för kvinnors och barns hälsa - Uppsala universitet
 - Generative AI to revolutionize Preventive Medicine | Werlabs - Mynewsdesk
+- Välkommen till globalt symposium som visar vägen mot framtidens vård - Sahlgrenskaliv
+- Miljöpåverkan - effekter på hälsa och förmåga till krisberedskap - Göteborgs universitet
+- Kan en hjärtpacemaker hjälpa till att hitta en försvunnen person? - Health-ISAC
 - Vi presenterar HealthBench - OpenAI
-- Så kan vi arbeta med klimat och miljö i hälso- och sjukvården - Läkartidningen
-- Fonderna som investerar i megatrenden - Avanzabloggen
+- Utbildning i klimat och hälsa tar form på läkar­utbildningarna - Läkartidningen
+- SIHI Sweden Konferens 2024 – Centrum för hälsa och hållbarhet - Uppsala universitet
 - CGM Sverige och Tandem Health inleder samarbete - Mynewsdesk
-- Katrin Nerhag ny affärsutvecklingschef på CGM - Mynewsdesk
+- Mål 3 - god hälsa och välbefinnande - Göteborgs universitet
+- Så påverkar klimat­förändringar folkhälsan i Sverige och världen - Läkartidningen
+- Påminnelse ​pressinbjudan: E-hälsa och digitalisering av framtidens vård och omsorg på Vitalis. - Mynewsdesk
+- Patientrapporterade utfallsmått bör användas mer i vården - Läkartidningen
+- Så kan vi arbeta med klimat och miljö i hälso- och sjukvården - Läkartidningen
+- Hälften av världens befolkning saknar tillgång till säker kirurgi - Läkartidningen
+- Kunskapsgrunden för kvaliteten på utbildningen behöver stärkas - Läkartidningen
 
 ## Science
 
-- Kan science fiction rädda klimatet? - Forskning & Framsteg
-- Öppen vetenskap vid SLU - SLU
-- När praktisk problemlösning blir ett sätt att forska - Chalmers tekniska högskola
-- NESS activities for the public – Department of Earth Sciences - Uppsala universitet
-- Från AI till honungsbin – ForskarFredag väcker nyfikenhet hos unga - Mynewsdesk
-- Täta band mellan turism och forskning på Svalbard - SLU
-- Kurs: Open Science in the Swedish Context 2026 - Svensk nationell datatjänst
-- 5 myter om öppen vetenskap - Läkartidningen
 - Mot ett nytt meriteringssystem för öppen vetenskap - Umeå universitet
-- Forskningen ska vara fri - European Commission
-- Sherry Nakhaeizadeh - Uppsala universitet
-- En heldag för kvinnors hälsa i forskningen - Göteborgs universitet
-- AI för vetenskaplig forskning och upptäckter - OpenAI
-- Kvinnors karriärer i vetenskap och teknik undersöks i nytt nordiskt forskningsprojekt - Lunds universitet
-- Nya medel föreslås till fyra strategiska forskningsområden vid Stockholms universitet - Stockholms universitet
 - Registrering av forskning baserad på nationella hälsoregister - Läkartidningen
-- Wallenberg Initiative Materials Science for Sustainability - Umeå universitet
-- SciLifeLab Science Summit; Cancer research: translating life science discoveries to clinical breakthroughs - Uppsala universitet
-- Andrea del Valle - Karolinska Institutet
+- NESS activities for the public – Department of Earth Sciences - Uppsala universitet
+- Kan science fiction rädda klimatet? - Forskning & Framsteg
 - Konung Carl XVI Gustafs 50-årsfond för vetenskap, teknik och miljö - Kungahuset
+- Regeringens innovations- och forskningskontor i utlandet - Regeringen.se
+- 5 myter om öppen vetenskap - Läkartidningen
+- Science fiction i verkligheten - Forskning & Framsteg
+- European School of Sustainability Science and Research - Åbo Akademi
 
 ## Jordbruk
 
 - Jordbruk och landsbygdsutveckling - European Commission
+- Julklapp till hemlösa katter: 31 katthem får drygt 6 ton kattmat - Mynewsdesk
 - Sveriges förändrade lantbruk - SLU
 - Chau Thanh Farmers' Association ger stöd till jordbrukare. - Vietnam.vn
-- Julklapp till hemlösa katter: 31 katthem får drygt 6 ton kattmat - Mynewsdesk
 - Lantbrukslogik – nu och i framtiden - SLU
-- Odlingslandskapet - Naturvårdsverket
 - Producenterna slår larm om S-gruppens makt – här är alternativet från Sydkorea - Yle
 - Jord, kor och klimat - SLU
+- Svenskt lantbruk – Ekonomi, strukturomvandling och självbild efter EU-inträdet - SLU
+- Odlingslandskapet - Naturvårdsverket
 - Jordbruket har en nyckelroll för att rädda klimatet - Land.se
 - Klimatanpassning på gotländska gårdar - Länsstyrelsen
 - Continental Farmers Group - jätten inom ukrainskt jordbruk - trotsar kriget - ATL
 - Brittiska bönder i massiv protest mot arvsskatten - Jordbruksaktuellt
 - Lista: 8 innovationsprojekt för hållbart lantbruk - Miljö & Utveckling
-- Svenskt lantbruk – Ekonomi, strukturomvandling och självbild efter EU-inträdet - SLU
 - Framtidens jordbruk - European Commission
 - 5 fonder och ETF:er inom jordbruk att överväga - Morningstar
 - Bröderna Erik och Martin bygger ett grönskande lantbruk för framtiden - Dala-Demokraten
