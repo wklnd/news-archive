@@ -1,24 +1,24 @@
 # Top News Headlines
 
-_Updated: 2026-12-04 13:15_
+_Updated: 2026-12-04 21:53_
 
-- Five staff at Russian nuclear arms research facility killed in unspecified incident - Reuters
-- Minnesota’s Jake Johnson becomes the 260th House Democrat after recount confirms his victory - Politico
-- The Army's plans for Fort Hood shooter Nidal Hasan's firing squad execution remain shrouded - AP News
-- Canadian streamer detained by ICE days after ‘little ride down’ L.A. River during storm - Los Angeles Times
-- Trump’s Super PAC Spent Nearly All Its Cash, $471 Million, on Midterm Losses - The New York Times
-- Senate panel authorizes Lutnick subpoena if he skips hearing - Axios
-- Judge orders ICE to release Princeton Ph.D. student with pending asylum claim - NBC News
-- California attorney general says he will no longer defend the death penalty - Reuters
-- Second federal judge blocks Trump's proposed arch, adding another barrier to the contentious project - AP News
-- Judge Blocks Washington State’s Transgender Sports Ban for Now - The New York Times
-- Indonesian police report at least 62 people killed in Papua unrest - Al Jazeera
-- Russia summons UK and French ambassadors over alleged Burnham-Macron call - Reuters
-- Head of Nobel Peace Prize committee won't get second term in rare move - NPR
-- Thousands missing after Nepal’s catastrophic August floods officially declared dead - CNN
-- OpenAI Revenue Report Revives Artificial Intelligence Fears; AI Stocks Fall - Investor's Business Daily
-- The NSA’s six steps to prepare for post-quantum cryptography - Ars Technica
-- Stocks drop as AI jitters return, bitcoin extends fall on encryption fear - Reuters
-- He met Warren Buffett at 6. Then annual trips to Berkshire Hathaway's meeting helped shape his life - AP News
-- Google gives Googlebook OS some much-needed attention in big December update - Ars Technica
-- iPhone 18: Three new upgrades coming soon - 9to5Mac
+- Ex-Trump national security adviser Bolton gets 6 months in prison for mishandling classified information - PBS
+- ‘I want to stare him down’: Survivors of Fort Hood shooting prepare to face gunman at his firing squad execution - CNN
+- FBI interviews former USAID officials about documents newly posted on agency website - NPR
+- FBI ‘Most Wanted Fraudster’ brought back to US after fleeing $142M Medicare fraud case - Fox News
+- Judge allows Kennedy Center to close for two years for renovations - NBC News
+- Five dead at Russian nuclear arms research facility after ammunition explosion - Reuters
+- Trump says it's ‘insulting’ that Senate panel voted to authorize subpoena for Lutnick - Politico
+- Democrats have now won 260 House seats — the most since 1990 - The Washington Post
+- 4 deputies, child injured in shooting during Montgomery County 'hostage' situation - FOX 26 Houston
+- Democrats ask Trump to rescind executive order on federal contractors they call a 'mob-boss' tactic - AP News
+- France and Britain row with Russia over Macron-Burnham call - Euronews.com
+- How an Omani smugglers' cove became front line in Iran's war on shipping - Reuters
+- He Saved a Man Lying on the Train Tracks, Then Realized It Was an Old Friend - The New York Times
+- Eisenkot promises new Israel government next week, rejecting Netanyahu - France 24
+- Crawford wants Jensen Huang before the whole Intel Committee - Politico
+- US economy unexpectedly loses jobs in November; unemployment rate falls to 4.0% - Reuters
+- Hackers Hit the NSA, FIFA, and 1Password, and the NSA Says to Ditch Your Encryption Immediately - PCMag
+- Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption - CNBC
+- iPhone 18 Delays Linked to Memory Costs and Ternus Decisions - MacRumors
+- Backbone expands into PC gaming and debuts its new PlayStation-style controller - TechCrunch
