@@ -1,52 +1,52 @@
 # Latest News - All Topics
 
-_Updated: 2026-12-04 21:50_
+_Updated: 2026-12-05 04:35_
 
 ## Top Stories
 
-- Tomas Ramberg: Ingen fredspipa om energin - Dagens Nyheter
-- DN Direkt – Gamla Tidö överens om budgeten - Dagens Nyheter
-- Svenske aktivisten Andreas Malm gripen i Frankrike - SVT Nyheter
-- Källor: C drog sig ur budgetförhandlingarna i sista stund - Dagens Nyheter
-- Masskrock i Trelleborg – E6 avstängd - Sveriges Radio
-- Historiskt karriärsteg för Ebba Busch - Altinget.se
-- ”Planetär tryckkokare” – november slår alla rekord - Göteborgs-Posten
-- Blåtungevirus upptäckt i kalvfoster – första fallet i Sörmland - Sveriges Radio
-- 4 december 17.07, Försvunnen person, Jönköping - polisen.se
-- Tidöpartierna överens om budget - Svenska Dagbladet
+- Adam Cwejman: Paris och Berlins problem hamnar i Ebba Buschs knä - Göteborgs-Posten
+- Stridsflygplan har störtat vid Hormuzsundet - Göteborgs-Posten
+- Michael Winiarski: Därför trappar Putin upp propagandan mot Europa - Dagens Nyheter
+- Putins drag: Vill bygga ut på norska ön - Expressen
+- Polisens misstag: Såg inte kroppen - Aftonbladet
 - Tidigare Trump-rådgivaren John Bolton döms - SVT Nyheter
-- Djup kris i Osse: ”Vår organisation står på spel” - Göteborgs-Posten
-- Man dömd för mord inspirerat av tv-serie - Västerbotten | Folkbladet
-- Fem döda efter explosion med ”allvarliga konsekvenser” på rysk kärnanläggning - Dagens Nyheter
-- Smärtgräns passerad för bitcoin – under 50 000 - EFN
-- Nu rusar elpriset: Så mycket kostar vardagen i kväll - TV4 Nyheterna
-- Källor: Open AI tappar fart – får mindre intäkter än väntat - Omni – Alla nyheter. Alla perspektiv.
-- Förvaltaren om Nvidia-förhören: "Politisk teater" - Placera.se
+- Krabbtaska och Alfred Nobels favoritvin på årets meny - Dagens Nyheter
+- JOHAN RUDSTRÖM: Svag regering med färgstarka inslag - UNT
+- Ett inlägg i ”Efter Valu-debatten: Väljarna som avgjorde” - SVT Nyheter
+- Nya kulturministern om extra stöd till public service: ”Kommer att visa sig” - Dagens Nyheter
+- Båt sjönk – över 20 migranter hittade döda - Göteborgs-Posten
+- Djup kris i Osse: ”Vår organisation står på spel” - Västerbottens-Kuriren
+- Direkt – Kriget i Ukraina – Tele2:s sim-kort i ryska attackdrönare - Dagens Nyheter
+- Ukraina: Befriat 37 orter vid Oleksandrivka – Sörjande samlas i Kiev efter nattens attack – över 20 dödade - SVT Nyheter
+- DN Direkt – Elisabeth Thand Ringqvist (C) blir näringsminister - Dagens Nyheter
+- Pyspunka på Wall Street: ”Inte en sprickande AI-bubbla” - EFN
+- Bitcoin på lägsta nivån sedan 2024 - Affärsvärlden
+- Buffetts sämst bevarade hemligheter – och tips för att bli rik - Sveriges Radio
 - Försäljningen av Xbox-konsoler rusar med 263% på en stor marknad under månaden då GTA 6 släpps - https://www.notebookcheck.se/Baerbara-datorer-laptops-tester-och-nyheter.69180.0.html
-- Microsoft förvärvar spelstudio – ska utveckla nästa Halo-spel (Finwire News) - Aktiellt
+- Konsolpriserna når nya höjder med höjd försäljning - FZ.se
 
 ## World News
 
-- UNI Handel Global konferens 2026, dag 2: Handelsfackföreningarna tar upp frågor om franchising, Amazon och arbetsmiljö - UNI Global Union
 - Två graders global uppvärmning för första månaden någonsin - SVT Nyheter
-- Välkommen till Global Dialogue Garden under Almedalsveckan 2026 - UNHCR - The UN Refugee Agency
-- Hurricanes mot Kraken i 2026 Global Series Finland - NHL.com
+- UNI Handel Global konferens 2026, dag 2: Handelsfackföreningarna tar upp frågor om franchising, Amazon och arbetsmiljö - UNI Global Union
+- Kvarnholmen Utveckling tecknar avtal med global hotelloperatör i Nacka - Cision News
+- Sweden’s Global Reputation Remains Strong in a Turbulent World - Global Soft Power Index 2026 confirms Sweden’s stable and attractive international standing - NewsMachine AB
 - PRESS RELEASE: Global Finance Names The World’s 50 Safest Commercial Banks 2026 - Global Finance Magazine
 - Samsung Galaxy S26 Ultra utsedd till “Best in Show” vid Global Mobile Awards på Mobile World Congress 2026 - samsung.com
-- Senators mot Blackhawks i 2026 NHL Global Series Germany - NHL.com
-- Norden vill samla stark global koalition för jämställdhet och lika rättigheter - The Nordic Co-operation
-- Global health challenges in focus when WHO Regional Director for Europe visited Uppsala University - Uppsala universitet
-- Vorwerk Group Continues Global Expansion in Direct Sales - Via TT
+- Välkommen till Global Dialogue Garden under Almedalsveckan 2026 - UNHCR - The UN Refugee Agency
+- Daly om OS, Global Series och World Cup: "Bra för alla" - NHL.com
+- Sweden's Foreign Minister hardens tone on USA: 'I do not want to live in a world where there are great powers that do as they please' - Sveriges Radio
 - UNDP lanserar läromedel om global utveckling - United Nations Development Programme
-- Exportföretaget undviker tullar i global handel: "Finns en parentes" - Siljan News
-- BREAKING NEWS. Putin kommenterar USA-valet! - Global Bar Magazine
-- Increased ERC funding for top global researchers moving to Europe now confirmed|ERC - European Research Council (ERC)
-- ESA will engage global leaders at the Munich Security Conference 2026 - ESA
-- München, Köln värdstäder för 2027 NHL Global Series Germany - NHL.com
-- NHL Global Fan Tour besöker Kungsträdgården - NHL.com
-- Matchdag: Predators vinnare av första Global Series-mötet - NHL.com
-- Hockeyn förenade under NHL Global Series - NHL.com
-- Succébandet Bolaget på plats för Global Series - NHL.com
+- Karolinska Universitetssjukhuset högt placerat i global rankning - Region Stockholm
+- Vorwerk Group Continues Global Expansion in Direct Sales - Via TT
+- Analysguiden ser flera kursdrivare i VNV Global - upprepar motiverat värde (Finwire News) - Aktiellt
+- Forsberg om Global Series: “En oförglömlig upplevelse” - NHL.com
+- Fler sport- och hd-kanaler när de nya sändningstillstånden för marknätet meddelas - Via TT
+- Alibaba accelererar global utbyggnad av AI-datacenter (Finwire News) - Aktiellt
+- Global Series stort för Karlsson: ”Fantastiskt” - NHL.com
+- Hurricanes mot Kraken i 2026 Global Series Finland - NHL.com
+- Senators mot Blackhawks i 2026 NHL Global Series Germany - NHL.com
+- Ögonblick vi minns från Global Series i Sverige - NHL.com
 
 ## Technology
 
@@ -65,7 +65,7 @@ _Updated: 2026-12-04 21:50_
 - Den aktiva AI-ETF:en på jakt efter nästa Nvidia - Morningstar
 - Ippon Technologies Launches Data & AI Readiness Assessment in AWS Marketplace, Empowering Organizations to Accelerate AI Success (PR Newswire) - Aktiellt
 - Grova fel presenteras som sanningar när AI sammanfattar nyheter – nu krävs bättre samarbete - SVT Om oss
-- Abozar Nasirahmadi, professor i digitalisering med inriktning mot jordbrukets teknologi - SLU
+- Timnit Gebru - Right Livelihood
 - Allt mer forskning på att förstå ”maskinmedvetande” - Omni – Alla nyheter. Alla perspektiv.
 - Net Health NEXT 2026 Sets the Stage for AI-Powered, Human-Centered Care (PR Newswire) - Aktiellt
 - Stockholm Tech Show 2025: Atos and Microsoft Hackathon – A Collaboration for Future Innovation - Mynewsdesk
@@ -90,9 +90,9 @@ _Updated: 2026-12-04 21:50_
 - Lendo integrerar Kreddy under sitt varumärke – vässar erbjudandet som Sveriges största jämförelsetjänst för lån - Mynewsdesk
 - Sambla Group appoints new Chief People & Culture Officer – Anna Holmqvist - Mynewsdesk
 - Hans Skruvfors blir VD för Sambla Group - Mynewsdesk
+- Redpill Linpro och Berget AI inleder samarbete för suverän AI - Mynewsdesk
 - ESS Group skänker pengar till UNHCR och uppmanar branschkollegorna att göra det samma - Mynewsdesk
 - Vilja tar in 40 miljoner kronor för fortsatt kraftig tillväxt och internationell expansion - Mynewsdesk
-- Formue har ingått ett samarbete med BlackRock för att bredda sitt utbud av investeringsmöjligheter, erbjuda lägre kostnader och rusta sina kunder för en ny ekonomisk era - Mynewsdesk
 
 ## Health
 
@@ -105,6 +105,7 @@ _Updated: 2026-12-04 21:50_
 - Välkommen till globalt symposium som visar vägen mot framtidens vård - Sahlgrenskaliv
 - Mål 3 - god hälsa och välbefinnande - Göteborgs universitet
 - Utbildning i klimat och hälsa tar form på läkar­utbildningarna - Läkartidningen
+- Kan en hjärtpacemaker hjälpa till att hitta en försvunnen person? - Health-ISAC
 - Vi presenterar HealthBench - OpenAI
 - SIHI Sweden Konferens 2024 – Centrum för hälsa och hållbarhet - Uppsala universitet
 - CGM Sverige och Tandem Health inleder samarbete - Mynewsdesk
@@ -112,10 +113,9 @@ _Updated: 2026-12-04 21:50_
 - Påminnelse ​pressinbjudan: E-hälsa och digitalisering av framtidens vård och omsorg på Vitalis. - Mynewsdesk
 - Hälften av världens befolkning saknar tillgång till säker kirurgi - Läkartidningen
 - CGM har tecknat avtal med Zymego för ännu effektivare vårdflöden med journalsystemet CGM J4 - Mynewsdesk
-- Så påverkar klimat­förändringar folkhälsan i Sverige och världen - Läkartidningen
 - Patientrapporterade utfallsmått bör användas mer i vården - Läkartidningen
+- Så påverkar klimat­förändringar folkhälsan i Sverige och världen - Läkartidningen
 - Kunskapsgrunden för kvaliteten på utbildningen behöver stärkas - Läkartidningen
-- Vägar till svensk legitimation för läkare utbildade i tredje land - Läkartidningen
 
 ## Science
 
@@ -125,15 +125,15 @@ _Updated: 2026-12-04 21:50_
 - NESS activities for the public – Department of Earth Sciences - Uppsala universitet
 - Från AI till honungsbin – ForskarFredag väcker nyfikenhet hos unga - Mynewsdesk
 - Täta band mellan turism och forskning på Svalbard - SLU
+- Registrering av forskning baserad på nationella hälsoregister - Läkartidningen
 - Kurs: Open Science in the Swedish Context 2026 - Svensk nationell datatjänst
-- 5 myter om öppen vetenskap - Läkartidningen
 - Mot ett nytt meriteringssystem för öppen vetenskap - Umeå universitet
 - Forskningen ska vara fri - European Commission
 - Sherry Nakhaeizadeh - Uppsala universitet
 - En heldag för kvinnors hälsa i forskningen - Göteborgs universitet
-- Nya medel föreslås till fyra strategiska forskningsområden vid Stockholms universitet - Stockholms universitet
 - Kvinnors karriärer i vetenskap och teknik undersöks i nytt nordiskt forskningsprojekt - Lunds universitet
-- Registrering av forskning baserad på nationella hälsoregister - Läkartidningen
+- Nya medel föreslås till fyra strategiska forskningsområden vid Stockholms universitet - Stockholms universitet
+- 5 myter om öppen vetenskap - Läkartidningen
 - Ny forskning ökar förståelsen för Titans plasmamiljö / New research advances our understanding of Titan’s plasma environment - Mynewsdesk
 - ”Dagens peer review-system är inte värt att bevara” - Forskning & Framsteg
 - SciLifeLab Science Summit; Cancer research: translating life science discoveries to clinical breakthroughs - Uppsala universitet
@@ -142,12 +142,23 @@ _Updated: 2026-12-04 21:50_
 
 ## Jordbruk
 
-- Sveriges förändrade lantbruk - SLU
 - Jordbruk och landsbygdsutveckling - European Commission
-- Jordbruket har en nyckelroll för att rädda klimatet - Land.se
-- Continental Farmers Group - jätten inom ukrainskt jordbruk - trotsar kriget - ATL
-- Brittiska bönder i massiv protest mot arvsskatten - Jordbruksaktuellt
+- Sveriges förändrade lantbruk - SLU
+- Chau Thanh Farmers' Association ger stöd till jordbrukare. - Vietnam.vn
+- Lantbrukslogik – nu och i framtiden - SLU
+- Producenterna slår larm om S-gruppens makt – här är alternativet från Sydkorea - Yle
 - Jord, kor och klimat - SLU
 - Svenskt lantbruk – Ekonomi, strukturomvandling och självbild efter EU-inträdet - SLU
+- Odlingslandskapet - Naturvårdsverket
+- Jordbruket har en nyckelroll för att rädda klimatet - Land.se
+- Klimatanpassning på gotländska gårdar - Länsstyrelsen
+- Continental Farmers Group - jätten inom ukrainskt jordbruk - trotsar kriget - ATL
+- Brittiska bönder i massiv protest mot arvsskatten - Jordbruksaktuellt
+- Lista: 8 innovationsprojekt för hållbart lantbruk - Miljö & Utveckling
+- Framtidens jordbruk - European Commission
+- 5 fonder och ETF:er inom jordbruk att överväga - Morningstar
+- Bröderna Erik och Martin bygger ett grönskande lantbruk för framtiden - Dala-Demokraten
 - Här är världens största jordbruk - ATL
+- Visning av uppkomst efter direktsådd - Land.se
+- Jordbrukets framtid är här - Shaping Europe’s digital future
 - Agri Venture Sweden vill visa upp innovationer inom lantbruket - Land.se
