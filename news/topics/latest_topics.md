@@ -1,29 +1,29 @@
 # Latest News - All Topics
 
-_Updated: 2026-12-05 04:35_
+_Updated: 2026-12-05 14:27_
 
 ## Top Stories
 
-- Adam Cwejman: Paris och Berlins problem hamnar i Ebba Buschs knä - Göteborgs-Posten
-- Stridsflygplan har störtat vid Hormuzsundet - Göteborgs-Posten
-- Michael Winiarski: Därför trappar Putin upp propagandan mot Europa - Dagens Nyheter
-- Putins drag: Vill bygga ut på norska ön - Expressen
-- Polisens misstag: Såg inte kroppen - Aftonbladet
-- Tidigare Trump-rådgivaren John Bolton döms - SVT Nyheter
-- Krabbtaska och Alfred Nobels favoritvin på årets meny - Dagens Nyheter
-- JOHAN RUDSTRÖM: Svag regering med färgstarka inslag - UNT
-- Ett inlägg i ”Efter Valu-debatten: Väljarna som avgjorde” - SVT Nyheter
-- Nya kulturministern om extra stöd till public service: ”Kommer att visa sig” - Dagens Nyheter
-- Båt sjönk – över 20 migranter hittade döda - Göteborgs-Posten
-- Djup kris i Osse: ”Vår organisation står på spel” - Västerbottens-Kuriren
-- Direkt – Kriget i Ukraina – Tele2:s sim-kort i ryska attackdrönare - Dagens Nyheter
-- Ukraina: Befriat 37 orter vid Oleksandrivka – Sörjande samlas i Kiev efter nattens attack – över 20 dödade - SVT Nyheter
-- DN Direkt – Elisabeth Thand Ringqvist (C) blir näringsminister - Dagens Nyheter
-- Pyspunka på Wall Street: ”Inte en sprickande AI-bubbla” - EFN
-- Bitcoin på lägsta nivån sedan 2024 - Affärsvärlden
-- Buffetts sämst bevarade hemligheter – och tips för att bli rik - Sveriges Radio
-- Försäljningen av Xbox-konsoler rusar med 263% på en stor marknad under månaden då GTA 6 släpps - https://www.notebookcheck.se/Baerbara-datorer-laptops-tester-och-nyheter.69180.0.html
-- Konsolpriserna når nya höjder med höjd försäljning - FZ.se
+- Thand Ringqvist om budgeten: ”Förhandlingar pågår” - Göteborgs-Posten
+- En död efter brand i lastbil på E4 - Aftonbladet
+- Experten om de bortförda finska barnen: Helt unikt fall - Dagens Nyheter
+- Larmen från Saltholmens båtterminal: bråk och ordningsstörningar - Göteborgs-Posten
+- Nytt skabbfall på Chalmers – byggnad stängs - SVT Nyheter
+- DN Direkt – Amanda Lind (MP): Förstår alla besvikna väljare - Dagens Nyheter
+- Thand Ringqvist får lägst förtroende i mätning - Västerbottens-Kuriren
+- Viktigast i veckan: EU allt mer höger – EU tonades ner i regeringsförklaring - Europaportalen
+- Så påverkas hälsan av alkohol – ”Vi blev förvånade” - Västerbottens-Kuriren
+- Öppet brev till kulturminister Niels Paarup-Petersen - Arbetet
+- Amerikanskt jaktplan kraschade i Hormuz – senator kräver stopp på kriget - Dagens Nyheter
+- Minst två döda efter ryska attacker i Kyjiv – Senaste nytt om kriget i Ukraina - SVT Nyheter
+- Trump utser ny pressekreterare i Vita huset - Hufvudstadsbladet – HBL
+- Svensk aktivist gripen i Frankrike - Västerbottens-Kuriren
+- Nvidia-vd:n lämnade dator med misstänkt spion - DI
+- Larmet om bitcoin: ”Om koden inte uppgraderas är det existentiellt” - EFN
+- Larmen från Vinted – anmälningarna strömmar in - Expressen
+- Pensionsjättarna börjar lämna USA – din premiepension har 69 procent där - Dagens PS
+- KRÖNIKA: Plötsligt befann jag mig i GTA – och alla pratade danska - Ystads Allehanda
+- Forskare: Därför har vi övergett smartklockan - Svenska Dagbladet
 
 ## World News
 
@@ -39,10 +39,10 @@ _Updated: 2026-12-05 04:35_
 - UNDP lanserar läromedel om global utveckling - United Nations Development Programme
 - Karolinska Universitetssjukhuset högt placerat i global rankning - Region Stockholm
 - Vorwerk Group Continues Global Expansion in Direct Sales - Via TT
-- Analysguiden ser flera kursdrivare i VNV Global - upprepar motiverat värde (Finwire News) - Aktiellt
+- Booking satsar på AI och B2B i ny global division (Finwire News) - Aktiellt
+- Svensk livsmedelsexport nära 100 miljarder kronor trots global handelsoro - Örebronyheter
 - Forsberg om Global Series: “En oförglömlig upplevelse” - NHL.com
 - Fler sport- och hd-kanaler när de nya sändningstillstånden för marknätet meddelas - Via TT
-- Alibaba accelererar global utbyggnad av AI-datacenter (Finwire News) - Aktiellt
 - Global Series stort för Karlsson: ”Fantastiskt” - NHL.com
 - Hurricanes mot Kraken i 2026 Global Series Finland - NHL.com
 - Senators mot Blackhawks i 2026 NHL Global Series Germany - NHL.com
@@ -50,24 +50,24 @@ _Updated: 2026-12-05 04:35_
 
 ## Technology
 
-- Digital transformation inom utbildning: Att integrera artificiell intelligens i undervisningen på ett praktiskt sätt. - Vietnam.vn
 - Staff Scientist inom AI och Data Engineering vid Institutionen för datavetenskap - Umeå universitet
+- Digital transformation inom utbildning: Att integrera artificiell intelligens i undervisningen på ett praktiskt sätt. - Vietnam.vn
 - 7 sätt att använda AI i den fysiska världen - Computer Sweden
 - Senaste nytt om AI-förordningen och ändringar genom digital omnibus - Legal 500
 - Tech CEOs Expect Growth Surge in 2026 as AI Drives Revenues - Techarenan News
 - Kina utökar övervakning i realtid av invånarna - Omni – Alla nyheter. Alla perspektiv.
 - Data Centre Expo Sweden - Mynewsdesk
-- Över 200 tjänstemän från Hai Phong Fatherland Front fick utbildning i AI-tillämpningsfärdigheter. - Vietnam.vn
 - Öppet seminarium: Vem bestämmer? Mänskliga och maskinella bedömningar i krig - Försvarshögskolan
 - Victor Galaz: AI and Climate Change – the Good, the Bad, the Ugly - Institutet för framtidsstudier
 - AI Can Make Society Richer—If Politics Doesn’t Get in the Way - ekonomistas.se
+- Över 200 tjänstemän från Hai Phong Fatherland Front fick utbildning i AI-tillämpningsfärdigheter. - Vietnam.vn
 - Congratulations Thomas Schön – nominated for prestigious AI award – Department of Information Technology - Uppsala universitet
 - Den aktiva AI-ETF:en på jakt efter nästa Nvidia - Morningstar
-- Ippon Technologies Launches Data & AI Readiness Assessment in AWS Marketplace, Empowering Organizations to Accelerate AI Success (PR Newswire) - Aktiellt
+- Net Health NEXT 2026 Sets the Stage for AI-Powered, Human-Centered Care (PR Newswire) - Aktiellt
 - Grova fel presenteras som sanningar när AI sammanfattar nyheter – nu krävs bättre samarbete - SVT Om oss
 - Timnit Gebru - Right Livelihood
+- Abozar Nasirahmadi, professor i digitalisering med inriktning mot jordbrukets teknologi - SLU
 - Allt mer forskning på att förstå ”maskinmedvetande” - Omni – Alla nyheter. Alla perspektiv.
-- Net Health NEXT 2026 Sets the Stage for AI-Powered, Human-Centered Care (PR Newswire) - Aktiellt
 - Stockholm Tech Show 2025: Atos and Microsoft Hackathon – A Collaboration for Future Innovation - Mynewsdesk
 - Källor: Deepseek värderas till 470 miljarder i ny runda - Omni – Alla nyheter. Alla perspektiv.
 
@@ -111,10 +111,10 @@ _Updated: 2026-12-05 04:35_
 - CGM Sverige och Tandem Health inleder samarbete - Mynewsdesk
 - Så kan vi arbeta med klimat och miljö i hälso- och sjukvården - Läkartidningen
 - Påminnelse ​pressinbjudan: E-hälsa och digitalisering av framtidens vård och omsorg på Vitalis. - Mynewsdesk
-- Hälften av världens befolkning saknar tillgång till säker kirurgi - Läkartidningen
-- CGM har tecknat avtal med Zymego för ännu effektivare vårdflöden med journalsystemet CGM J4 - Mynewsdesk
-- Patientrapporterade utfallsmått bör användas mer i vården - Läkartidningen
 - Så påverkar klimat­förändringar folkhälsan i Sverige och världen - Läkartidningen
+- CGM har tecknat avtal med Zymego för ännu effektivare vårdflöden med journalsystemet CGM J4 - Mynewsdesk
+- Hälften av världens befolkning saknar tillgång till säker kirurgi - Läkartidningen
+- Patientrapporterade utfallsmått bör användas mer i vården - Läkartidningen
 - Kunskapsgrunden för kvaliteten på utbildningen behöver stärkas - Läkartidningen
 
 ## Science
@@ -132,12 +132,12 @@ _Updated: 2026-12-05 04:35_
 - Sherry Nakhaeizadeh - Uppsala universitet
 - En heldag för kvinnors hälsa i forskningen - Göteborgs universitet
 - Kvinnors karriärer i vetenskap och teknik undersöks i nytt nordiskt forskningsprojekt - Lunds universitet
-- Nya medel föreslås till fyra strategiska forskningsområden vid Stockholms universitet - Stockholms universitet
+- AI för vetenskaplig forskning och upptäckter - OpenAI
+- Konung Carl XVI Gustafs 50-årsfond för vetenskap, teknik och miljö - Kungahuset
 - 5 myter om öppen vetenskap - Läkartidningen
 - Ny forskning ökar förståelsen för Titans plasmamiljö / New research advances our understanding of Titan’s plasma environment - Mynewsdesk
 - ”Dagens peer review-system är inte värt att bevara” - Forskning & Framsteg
-- SciLifeLab Science Summit; Cancer research: translating life science discoveries to clinical breakthroughs - Uppsala universitet
-- Forskning på uppfattningar om kunskapens förflutna, nutid och framtid - Stockholms universitet
+- Nya medel föreslås till fyra strategiska forskningsområden vid Stockholms universitet - Stockholms universitet
 - Andrea del Valle - Karolinska Institutet
 
 ## Jordbruk
@@ -151,13 +151,13 @@ _Updated: 2026-12-05 04:35_
 - Svenskt lantbruk – Ekonomi, strukturomvandling och självbild efter EU-inträdet - SLU
 - Odlingslandskapet - Naturvårdsverket
 - Jordbruket har en nyckelroll för att rädda klimatet - Land.se
-- Klimatanpassning på gotländska gårdar - Länsstyrelsen
 - Continental Farmers Group - jätten inom ukrainskt jordbruk - trotsar kriget - ATL
+- Klimatanpassning på gotländska gårdar - Länsstyrelsen
 - Brittiska bönder i massiv protest mot arvsskatten - Jordbruksaktuellt
 - Lista: 8 innovationsprojekt för hållbart lantbruk - Miljö & Utveckling
+- Bröderna Erik och Martin bygger ett grönskande lantbruk för framtiden - Dala-Demokraten
 - Framtidens jordbruk - European Commission
 - 5 fonder och ETF:er inom jordbruk att överväga - Morningstar
-- Bröderna Erik och Martin bygger ett grönskande lantbruk för framtiden - Dala-Demokraten
 - Här är världens största jordbruk - ATL
 - Visning av uppkomst efter direktsådd - Land.se
 - Jordbrukets framtid är här - Shaping Europe’s digital future
