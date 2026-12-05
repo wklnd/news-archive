@@ -1,24 +1,24 @@
 # Top News Headlines
 
-_Updated: 2026-12-05 13:10_
+_Updated: 2026-12-05 21:29_
 
-- Trump names Michael Waltz as White House press secretary - CNBC
-- US Army prepares to execute Fort Hood shooter Nidal Hasan - Reuters
-- Pilot rescued after F-16 fighter jet goes down near Strait of Hormuz - CBS News
+- Fort Hood gunman to be executed by firing squad today - CBS News
+- Chinese immigrant chef dies after NYC subway attack, 12-year-old among charged - PBS
+- US F-16 pilot in good condition after fighter downed near Iran, US military says - Reuters
 - President Trump renames San Bernardino National Forest after John Wayne - Los Angeles Times
-- ICE officer shoots a man near a San Antonio strip mall - AP News
-- New York City chef dies after being beaten by teens in subway station - The Guardian
-- Trump Calls Iran War’s Political Toll a ‘Small Price to Pay’ and Hints at Full-Scale War - The New York Times
-- John Bolton, Trump's ex-national security adviser, is sentenced in classified docs case - NPR
-- Trump can proceed with Kennedy Center closure — but not its renaming - Axios
-- Armed fighters take foreign hostages at Pakistan’s Barrick copper-gold mine - Al Jazeera
-- 26 killed in smoke-filled tunnel after truck fire in China’s Fujian province - South China Morning Post
-- Russian ballistic missiles slam homes in Kyiv, killing at least 2, injuring 17 - The Kyiv Independent
-- Russia: At least 5 killed in nuclear research center blast. What really happened? - DW.com
-- Five Takeaways From Jensen Huang’s Closed-Door Congressional Testimony - The New York Times
-- Warren Buffett was buried in a small ceremony, his son tells the AP - AP News
-- Nvidia delays SEC filing after Jensen Huang probe uncovered reporting failures - Business Insider
-- Bitcoin falls below $50,000 as NSA quantum computing warning rattles crypto markets - Fox Business
-- How to install the Android 18 Beta on Google Pixel - 9to5Google
-- Chamberlain is giving itself a permanent license to your data and may use it to train AI - The Verge
-- Apple Raises AppleCare+ Prices for Several Macs - MacRumors
+- Trump picks his third White House press secretary this term - Axios
+- Prison beckons for John Bolton, hawk’s hawk whose dalliance with Trump turned sour - The Guardian
+- Luigi Mangione asks US judge for no more than 25-year sentence for healthcare CEO killing - The Guardian
+- Trump uses Reagan Library speech to defend a foreign policy that's caused him electoral headaches - AP News
+- Man in surgery after being shot by ICE agent in San Antonio - CBS News
+- Trump just signed a law to speed up energy projects. What it means for consumers and businesses - CNBC
+- Incumbent Barrow seeks third term as Gambia votes for president - Reuters
+- Gunmen attack copper and gold mine in Pakistan, kill 5 and take foreign hostages - NBC News
+- British spy chief warns of AI’s ‘catastrophic risks’ and cyber disruption ahead - AP News
+- China: Dozens killed as truck catches fire inside tunnel - DW.com
+- Lawyers Suing Nvidia Seize ‘Gold Mine’ in Huang Senate Testimony - Yahoo Finance
+- Jensen Huang divides Silicon Valley from Congress - The Hill
+- Bitcoin trades below $41,000, cut in half in one month from AI encryption fears - CNBC
+- ‘Warren Buffett’s town’: Omaha grieves for its local hero - Financial Times
+- Yo is back to remind us of a time when the internet was fun - TechCrunch
+- Microsoft releases DirectStorage 1.4 to help reduce PC game sizes - VideoCardz.com
