@@ -1,24 +1,24 @@
 # Top News Headlines
 
-_Updated: 2026-12-05 04:39_
+_Updated: 2026-12-05 13:10_
 
-- Exclusive | F-16 Goes Down Near Iran, Pilot Rescued by Drone Boat - WSJ
-- Supreme Court clears way for first U.S. military execution in 65 years - Axios
-- John Bolton sentenced to 6 months in prison over sharing classified materials - NPR
-- Cuba condemns plane dropping leaflets for 'violation' of airspace - BBC
-- FBI interviews former USAID officials about documents newly posted on agency website - NPR
-- Trump makes rare SoCal visit Friday for speech at Ronald Reagan Presidential Library in Simi Valley - ABC7 Los Angeles
-- Person shot by ICE officer in Texas amid scrutiny of immigration enforcement - The Guardian
-- Federal court allows Kennedy Center's main building to close for renovations - NPR
-- Trump calls John Wayne Airport name change ‘terrible’ and hints at funding threat - Los Angeles Times
-- Brooklyn chef Jacky Jie Cai Liang dies after vicious subway attack, DA's office says - ABC7 New York
-- Blast at Russia’s main nuclear arms research center kills 5, but officials say no radiation leaked - AP News
-- France, U.K. call Russia's claim of annexation discussion a "crude attempt at disinformation" - CBS News
-- Russia Suffers Record Military Losses as Ukraine Regains Ground - Bloomberg.com
-- Eisenkot promises new Israel government next week, rejecting Netanyahu - France 24
-- Meeting Alice, deleted messages, a call from Vance: Highlights from Jensen Huang’s House testimony - NBC News
+- Trump names Michael Waltz as White House press secretary - CNBC
+- US Army prepares to execute Fort Hood shooter Nidal Hasan - Reuters
+- Pilot rescued after F-16 fighter jet goes down near Strait of Hormuz - CBS News
+- President Trump renames San Bernardino National Forest after John Wayne - Los Angeles Times
+- ICE officer shoots a man near a San Antonio strip mall - AP News
+- New York City chef dies after being beaten by teens in subway station - The Guardian
+- Trump Calls Iran War’s Political Toll a ‘Small Price to Pay’ and Hints at Full-Scale War - The New York Times
+- John Bolton, Trump's ex-national security adviser, is sentenced in classified docs case - NPR
+- Trump can proceed with Kennedy Center closure — but not its renaming - Axios
+- Armed fighters take foreign hostages at Pakistan’s Barrick copper-gold mine - Al Jazeera
+- 26 killed in smoke-filled tunnel after truck fire in China’s Fujian province - South China Morning Post
+- Russian ballistic missiles slam homes in Kyiv, killing at least 2, injuring 17 - The Kyiv Independent
+- Russia: At least 5 killed in nuclear research center blast. What really happened? - DW.com
+- Five Takeaways From Jensen Huang’s Closed-Door Congressional Testimony - The New York Times
 - Warren Buffett was buried in a small ceremony, his son tells the AP - AP News
-- US suffers surprise job losses in November, but labor market not unraveling - Reuters
-- A 64-Year-Old Who Bought 1,000 Micron Shares at $234 Just Watched a Report on OpenAI’s Revenue Send It Down 5%. Here’s What’s Left of His $493,000 Gain - Yahoo Finance
-- Google Health 5.14 update rolling out with search function, ‘Today’ updates - 9to5Google
-- PUBG creator Brendan Greene's studio PlayerUnknown Productions has filed for bankruptcy - Eurogamer.net
+- Nvidia delays SEC filing after Jensen Huang probe uncovered reporting failures - Business Insider
+- Bitcoin falls below $50,000 as NSA quantum computing warning rattles crypto markets - Fox Business
+- How to install the Android 18 Beta on Google Pixel - 9to5Google
+- Chamberlain is giving itself a permanent license to your data and may use it to train AI - The Verge
+- Apple Raises AppleCare+ Prices for Several Macs - MacRumors
