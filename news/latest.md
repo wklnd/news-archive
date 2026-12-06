@@ -1,24 +1,24 @@
 # Top News Headlines
 
-_Updated: 2026-12-06 11:28_
+_Updated: 2026-12-06 20:14_
 
-- Military Execution of Mass Shooter Brings Closure, Opposition in Fort Hood - The New York Times
-- What you need to know about new White House press secretary Mike Waltz - NPR
-- As F-16 downed near Hormuz, how many US aircraft impacted in Iran war? - Al Jazeera
-- New Yorkers march across Brooklyn Bridge to honor Chinese chef killed on subway - AP News
-- Trump renames SoCal landmarks after John Wayne in political battle with Orange County - Los Angeles Times
-- Multiple reported tornadoes in Texas, Oklahoma as cross-country storm sweeps east - ABC News - Breaking News, Latest News and Videos
-- A Utah teen disappeared more than 30 years ago. Her family has never given up their search for answers. - CBS News
-- C.I.A. Chief Broadly Confirms Alice Huang’s Ties to Chinese Intelligence - The New York Times
-- Man shot by ICE in San Antonio in critical but stable condition, Hispanic civil rights group says - PBS
-- Gunmen attack copper and gold mine in Pakistan, kill 5 and take foreign hostages - NBC News
-- UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' - Reuters
-- New Zealand acting Prime Minister Luxon to be acting finance minister - Reuters
-- Iran's Revolutionary Guards say they hit 5 tankers in Strait of Hormuz - DW.com
-- Eight New Things We Learned From the Jensen Huang Testimony Transcript - WSJ
-- "The world is not ending": U.S., AI labs coordinate to quell encryption fears - Axios
-- Southern California’s famed Roscoe’s House of Chicken and Waffles suspends operations - AP News
-- Wall Street prepares to pull an all-nighter on stock trading - Financial Times
-- Intel Launches Arc Pro B65 Super: 32GB AI Video Card Gets a Bit Faster - ServeTheHome
-- Saturday Pre-orders – Head behind enemy lines on Armageddon - Warhammer Community
-- Yo is back to remind us of a time when the internet was fun - TechCrunch
+- Sen. Chuck Schumer says he will not seek re-election in 2028 - NBC News
+- New Yorkers march to honour Chinese chef killed in subway attack - Al Jazeera
+- See it: State of emergency declared as tornado outbreak leaves Arkansas community in ruins - FOX Weather
+- U.S. military executes Fort Hood shooter by firing squad - Axios
+- Israel says it killed latest chief of Hamas military wing in Gaza City strike - The Times of Israel
+- Ex-ISIS fighter rebuilds his life in the U.S. Supporters say he deserves second chance - NPR
+- ‘It’s completely unnecessary’: residents dismayed as Ohio towns accept ICE money - The Guardian
+- Immigration authorities retaliate against hunger-striking detainees, families say - The Guardian
+- Live radar: Tornado watch extended until 5 a.m. for parts of North Texas - Dallas News
+- Sen. Chris van Hollen says he’s prepared to withhold Commerce funding over Nvidia scandal - NBC News
+- Riyadh's Faisaliah Tower struck by drone in Houthi attack - Reuters
+- Israeli opposition leader races to meet deadline to replace Netanyahu, and other Mideast news - AP News
+- Surfer dies in suspected shark attack in southeastern Australia, officials say - CBS News
+- Canada's Barrick suspends Pakistan mining operations after militants kill 8 - NPR
+- Nvidia CEO Jensen Huang 'certainly didn't tell us the whole truth,' GOP Rep. Moolenaar says - ABC News - Breaking News, Latest News and Videos
+- Warren Buffett Died at Age 96. Here Are 5 of the Oracle of Omaha's Best Investments at Berkshire Hathaway. - Yahoo Finance
+- U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market - CNBC
+- Nvidia's Late 10-Q Filing With SEC Worries Investors - Gizmodo
+- Framework’s Laptop 12 is still flawed but it’s more fun with Linux - The Verge
+- Steam’s canceled Next Fest leaves indie developers scrambling to survive - Ars Technica
