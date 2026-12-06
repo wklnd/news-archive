@@ -1,24 +1,24 @@
 # Top News Headlines
 
-_Updated: 2026-12-05 21:29_
+_Updated: 2026-12-06 03:14_
 
-- Fort Hood gunman to be executed by firing squad today - CBS News
+- Firing squad executes former Army Maj. Nidal Hasan at Fort Hood, where he killed 13 people - AP News
+- Downing of U.S. F-16 fighter jet near Strait of Hormuz under investigation as possible friendly fire incident, sources say - CBS News
+- What you need to know about new White House press secretary Mike Waltz - NPR
+- Luigi Mangione Asks for 25-Year Sentence, Says He Is ‘Not a Hero’ for CEO Killing - The New York Times
 - Chinese immigrant chef dies after NYC subway attack, 12-year-old among charged - PBS
-- US F-16 pilot in good condition after fighter downed near Iran, US military says - Reuters
-- President Trump renames San Bernardino National Forest after John Wayne - Los Angeles Times
-- Trump picks his third White House press secretary this term - Axios
-- Prison beckons for John Bolton, hawk’s hawk whose dalliance with Trump turned sour - The Guardian
-- Luigi Mangione asks US judge for no more than 25-year sentence for healthcare CEO killing - The Guardian
-- Trump uses Reagan Library speech to defend a foreign policy that's caused him electoral headaches - AP News
-- Man in surgery after being shot by ICE agent in San Antonio - CBS News
-- Trump just signed a law to speed up energy projects. What it means for consumers and businesses - CNBC
-- Incumbent Barrow seeks third term as Gambia votes for president - Reuters
-- Gunmen attack copper and gold mine in Pakistan, kill 5 and take foreign hostages - NBC News
-- British spy chief warns of AI’s ‘catastrophic risks’ and cyber disruption ahead - AP News
-- China: Dozens killed as truck catches fire inside tunnel - DW.com
-- Lawyers Suing Nvidia Seize ‘Gold Mine’ in Huang Senate Testimony - Yahoo Finance
-- Jensen Huang divides Silicon Valley from Congress - The Hill
+- President Trump to Rename California National Forest After John Wayne - Rolling Stone
+- Man shot by ICE in San Antonio in critical but stable condition, Hispanic civil rights group says - AP News
+- Live radar: National Weather Service issues tornado watch for parts of North Texas - Dallas News
+- Police chief killing: MPD investigates stolen vehicle crash possibly connected to fatal shooting - FOX 9 Minneapolis-St. Paul
+- Blast at Russian nuclear site raises an old question: When can you trust the Kremlin? - NBC News
+- Pakistan says all attackers are dead following a mining camp attack that killed 8 hostages - AP News
+- UK spy chief warns of a new era of "unpeace" in rare speech - Euronews.com
+- Iran says war with U.S. remains volatile as leaders at Doha Forum voice frustration - PBS
+- Jensen Huang does not recall - TechCrunch
+- OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing - The Hacker News
 - Bitcoin trades below $41,000, cut in half in one month from AI encryption fears - CNBC
-- ‘Warren Buffett’s town’: Omaha grieves for its local hero - Financial Times
-- Yo is back to remind us of a time when the internet was fun - TechCrunch
-- Microsoft releases DirectStorage 1.4 to help reduce PC game sizes - VideoCardz.com
+- Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors. - The Motley Fool
+- Yo, one of the most pointless apps ever, is back - The Verge
+- Saturday Pre-orders – Head behind enemy lines on Armageddon - Warhammer Community
+- Wordle today: The answer and hints for December 4, 2026 - Mashable
