@@ -1,52 +1,52 @@
 # Latest News - All Topics
 
-_Updated: 2026-12-07 04:46_
+_Updated: 2026-12-07 16:00_
 
 ## Top Stories
 
-- Direkt – Krisen i Mellanöstern – Eisenkot: Jag kan bilda regering - Dagens Nyheter
-- Tonårspojke skjuten till döds i Jordbro - Sveriges Radio
-- Thand Ringqvist (C): Borde varit tydligare - Västerbottens-Kuriren
-- 20-tal dödade i drönarattack i Sudan - Göteborgs-Posten
-- Nattmangling ska lösa norska budgetkrisen - Göteborgs-Posten
-- Uppgift: Man tog sig in hos Ebba Busch - Hufvudstadsbladet – HBL
-- S-förening kräver kongress om nytt ledarskap - Göteborgs-Posten
-- Pojke allvarligt skadad på motocrossbana - Västerbottens-Kuriren
-- Sveriges nya regering: Här är de viktigaste namnen - Hufvudstadsbladet – HBL
-- Nu öppnar en första etapp av Förbifart Stockholm - Dagens Nyheter
-- Attack mot kraftverk i Saudiarabien - Västerbottens-Kuriren
-- CIA-chefen: En ryss dör i kriget var fjärde minut – Senaste nytt om kriget i Ukraina - SVT Nyheter
-- DN Direkt – Chuck Schumer ställer inte upp i valet 2028 - Dagens Nyheter
-- Direkt – Krisen i Mellanöstern – USA: Störtat plan pekades felaktigt ut som måltavla - Dagens Nyheter
-- Toppekonomen: ”Norrmän är inte lata” - Svenska Dagbladet
-- AI-oro och Nvidia fortsätter pressa börserna: ”Frågorna blir bara fler” - DI
-- Pizzeriorna påverkas av höga elpriserna: ”Orolig” - Nya Wermlands-Tidningen
-- ”Spionen var bara toppen av isberget” – så grillas Jensen Huang av kongressen - Omni – Alla nyheter. Alla perspektiv.
-- Skypegrundare om AI: Ingen regering förstår - Ålandstidningen
-- Här är några anmärkningsvärda appar för iPhone Duo för att dra nytta av dess vikbara skärm. - Vietnam.vn
+- Åklagare: Misstänkt hemfridsbrott hos Busch - Göteborgs-Posten
+- Rättegången mot Vilma Andersson igång: ”Yrkar på livstid” - Sveriges Radio
+- Idag testas larmet på alla mobiler i Sverige - Norran
+- DN Direkt – En person gripen efter dödskjutning i Jordbro. - Dagens Nyheter
+- DN Direkt – C-minister: Alla kommer rösta för budgeten - Dagens Nyheter
+- Person sitter fast under brygga vid Scaniabadet i Malmö - Sveriges Radio
+- Skolpersonal utslagna efter julbord – 27 magsjuka - Göteborgs-Posten
+- S-förening kräver kongress om nytt ledarskap - Nya Wermlands-Tidningen
+- Just nu: Ett körfält blockerat på grund av en stillastående en lastbil och en personbil på E4 - UNT
+- 7 december 09.21, Trafikolycka, Stockholm - polisen.se
+- Vad förändras i Israel om Eisenkot tar över? - Göteborgs-Posten
+- Då blir islam världens största religion - Västerbottens-Kuriren
+- Ryska elever skolas till drönarpiloter - Dagens Nyheter
+- Tre gripna av Säpo – misstänks för terrorfinansiering - TV4 Nyheterna
+- SBAB: Färre tror på stigande bostadspriser - EFN
+- LRF: Rusande elpriser hotar svensk matproduktion - Jordbruksaktuellt
+- Börsen tyngs av Wall Street – Alvotech går mot strömmen - Affärsvärlden
+- Stegras långivare anlitar kriskonsulter - Omni – Alla nyheter. Alla perspektiv.
+- Fylleköpta åsnan har kommit till Sverige - Expressen
+- Marvel’s Wolverine har fått permadöd, fler Nightmare Trials och mer - FZ.se
 
 ## World News
 
-- Recension: GLOBAL MAJORITY, Bush Theatre - BroadwayWorld
-- Kan Sheikh Hasina verkligen återvända till Bangladesh? - sydasien.se
-- Kvarnholmen Utveckling tecknar avtal med global hotelloperatör i Nacka - Cision News
 - Sweden’s Global Reputation Remains Strong in a Turbulent World - Global Soft Power Index 2026 confirms Sweden’s stable and attractive international standing - NewsMachine AB
-- Kieffer slår albatross hemma på BMW International Open - golfpost.com
+- Kvarnholmen Utveckling tecknar avtal med global hotelloperatör i Nacka - Cision News
 - PRESS RELEASE: Global Finance Names The World’s 50 Safest Commercial Banks 2026 - Global Finance Magazine
 - What failure of COP31 reveals about a divided world - BBC
-- Samsung Galaxy S26 Ultra utsedd till “Best in Show” vid Global Mobile Awards på Mobile World Congress 2026 - samsung.com
 - Välkommen till Global Dialogue Garden under Almedalsveckan 2026 - UNHCR - The UN Refugee Agency
+- Samsung Galaxy S26 Ultra utsedd till “Best in Show” vid Global Mobile Awards på Mobile World Congress 2026 - samsung.com
 - Daly om OS, Global Series och World Cup: "Bra för alla" - NHL.com
 - Sweden's Foreign Minister hardens tone on USA: 'I do not want to live in a world where there are great powers that do as they please' - Sveriges Radio
 - UNDP lanserar läromedel om global utveckling - United Nations Development Programme
 - Karolinska Universitetssjukhuset högt placerat i global rankning - Region Stockholm
-- Global health challenges in focus when WHO Regional Director for Europe visited Uppsala University - Uppsala universitet
-- Umeå University and MIRAI highlight research and innovation at World Expo 2025 in Japan - Umeå universitet
+- UNI Handel Global konferens 2026, dag 2: Handelsfackföreningarna tar upp frågor om franchising, Amazon och arbetsmiljö - UNI Global Union
 - Vorwerk Group Continues Global Expansion in Direct Sales - Via TT
+- LF:s fonder ska börja erbjuda global ränteförvaltning - Finanswatch.se
+- Booking satsar på AI och B2B i ny global division (Finwire News) - Aktiellt
 - Forsberg om Global Series: “En oförglömlig upplevelse” - NHL.com
+- Fler sport- och hd-kanaler när de nya sändningstillstånden för marknätet meddelas - Via TT
 - Global Series stort för Karlsson: ”Fantastiskt” - NHL.com
 - Hurricanes mot Kraken i 2026 Global Series Finland - NHL.com
 - Senators mot Blackhawks i 2026 NHL Global Series Germany - NHL.com
+- Ögonblick vi minns från Global Series i Sverige - NHL.com
 
 ## Technology
 
@@ -62,8 +62,8 @@ _Updated: 2026-12-07 04:46_
 - AI Can Make Society Richer—If Politics Doesn’t Get in the Way - ekonomistas.se
 - Den aktiva AI-ETF:en på jakt efter nästa Nvidia - Morningstar
 - Grova fel presenteras som sanningar när AI sammanfattar nyheter – nu krävs bättre samarbete - SVT Om oss
-- Abozar Nasirahmadi, professor i digitalisering med inriktning mot jordbrukets teknologi - SLU
 - Timnit Gebru - Right Livelihood
+- Abozar Nasirahmadi, professor i digitalisering med inriktning mot jordbrukets teknologi - SLU
 - The unprecedented convergence of disruptive technologies is creating a new era for investing - Avanzabloggen
 - Investera i AI-aktier – Bästa bolagen & tipsen 2026 - Börskollen
 - Allt mer forskning på att förstå ”maskinmedvetande” - Omni – Alla nyheter. Alla perspektiv.
@@ -73,8 +73,8 @@ _Updated: 2026-12-07 04:46_
 
 ## Business
 
-- Sambla Group stärker riskhanteringen med utnämningen av Thom Gustafsson till Chief Risk Officer - Mynewsdesk
 - Airon tar in investering från Meanings Capital Partners för att accelerera utvecklingen av europeisk AI-infrastruktur - Mynewsdesk
+- Sambla Group stärker riskhanteringen med utnämningen av Thom Gustafsson till Chief Risk Officer - Mynewsdesk
 - 16 företag får utmärkelsen Sweden’s Best Managed Companies 2026 - Deloitte
 - Framtidens värdeskapande kräver resiliens - EY
 - Sambla Group rekryterar Eveliina Hultén som Director of Product – stärker satsningen på att bli den trygga partnern för privatekonomi genom hela livet - Mynewsdesk
@@ -96,8 +96,8 @@ _Updated: 2026-12-07 04:46_
 
 ## Health
 
-- Juridicum etablerar ny fokusmiljö i hälsorätt - Stockholms universitet
 - Vi presenterar OpenAI för hälso- och sjukvård - OpenAI
+- Juridicum etablerar ny fokusmiljö i hälsorätt - Stockholms universitet
 - Hälso- och sjukvård - Moderaterna
 - PATH – E-hälsa och hälsodata – Institutionen för kvinnors och barns hälsa - Uppsala universitet
 - Utbildning i klimat och hälsa tar form på läkar­utbildningarna - Läkartidningen
@@ -107,10 +107,10 @@ _Updated: 2026-12-07 04:46_
 - Kan en hjärtpacemaker hjälpa till att hitta en försvunnen person? - Health-ISAC
 - Vi presenterar HealthBench - OpenAI
 - SIHI Sweden Konferens 2024 – Centrum för hälsa och hållbarhet - Uppsala universitet
-- Så kan vi arbeta med klimat och miljö i hälso- och sjukvården - Läkartidningen
+- Så påverkar klimat­förändringar folkhälsan i Sverige och världen - Läkartidningen
 - CGM Sverige och Tandem Health inleder samarbete - Mynewsdesk
 - Mål 3 - god hälsa och välbefinnande - Göteborgs universitet
-- Så påverkar klimat­förändringar folkhälsan i Sverige och världen - Läkartidningen
+- Så kan vi arbeta med klimat och miljö i hälso- och sjukvården - Läkartidningen
 - Påminnelse ​pressinbjudan: E-hälsa och digitalisering av framtidens vård och omsorg på Vitalis. - Mynewsdesk
 - Patientrapporterade utfallsmått bör användas mer i vården - Läkartidningen
 - CGM har tecknat avtal med Zymego för ännu effektivare vårdflöden med journalsystemet CGM J4 - Mynewsdesk
@@ -131,23 +131,23 @@ _Updated: 2026-12-07 04:46_
 - Forskningen ska vara fri - European Commission
 - Sherry Nakhaeizadeh - Uppsala universitet
 - Ny forskning ökar förståelsen för Titans plasmamiljö / New research advances our understanding of Titan’s plasma environment - Mynewsdesk
+- Kurs i öppen vetenskap: ”Investering i din framtida forskarkarriär” - Stockholms universitet
 - En heldag för kvinnors hälsa i forskningen - Göteborgs universitet
-- AI för vetenskaplig forskning och upptäckter - OpenAI
 - Kvinnors karriärer i vetenskap och teknik undersöks i nytt nordiskt forskningsprojekt - Lunds universitet
-- Nya medel föreslås till fyra strategiska forskningsområden vid Stockholms universitet - Stockholms universitet
+- AI för vetenskaplig forskning och upptäckter - OpenAI
 - 5 myter om öppen vetenskap - Läkartidningen
 - ”Dagens peer review-system är inte värt att bevara” - Forskning & Framsteg
-- SciLifeLab Science Summit; Cancer research: translating life science discoveries to clinical breakthroughs - Uppsala universitet
-- Forskning på uppfattningar om kunskapens förflutna, nutid och framtid - Stockholms universitet
+- Årets tio största vetenskapliga genombrott - Dagens Nyheter
+- Nya medel föreslås till fyra strategiska forskningsområden vid Stockholms universitet - Stockholms universitet
 
 ## Jordbruk
 
 - Jordbruk och landsbygdsutveckling - European Commission
 - Sveriges förändrade lantbruk - SLU
-- Chau Thanh Farmers' Association ger stöd till jordbrukare. - Vietnam.vn
 - Lantbrukslogik – nu och i framtiden - SLU
-- Producenterna slår larm om S-gruppens makt – här är alternativet från Sydkorea - Yle
+- Chau Thanh Farmers' Association ger stöd till jordbrukare. - Vietnam.vn
 - Odlingslandskapet - Naturvårdsverket
+- Producenterna slår larm om S-gruppens makt – här är alternativet från Sydkorea - Yle
 - Jord, kor och klimat - SLU
 - Jordbruket har en nyckelroll för att rädda klimatet - Land.se
 - Klimatanpassning på gotländska gårdar - Länsstyrelsen
