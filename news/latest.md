@@ -1,24 +1,24 @@
 # Top News Headlines
 
-_Updated: 2026-12-07 10:56_
+_Updated: 2026-12-08 01:17_
 
-- What to know about Gadi Eisenkot, the former IDF general set to become Israel's next prime minister - DW.com
-- Live Updates: Schumer Vows to Fight Trump, Expand Senate Majority Before Leaving Office - The New York Times
-- Outrage grows over death of Brooklyn chef following subway attack - NBC News
-- Trump administration using $300M TikTok settlement to fund arch: Report - The Hill
-- Tornado injures at least 25 in Arkansas as dangerous storm system pushes across South - AP News
-- Why the GOP presidential primary is a "jump ball" - Axios
-- Fort Hood shooter executed and Sen. Chuck Schumer to retire in 2028: Weekend Rundown - NBC News
-- US F-16 jet downed near Iran was due to 'incorrect targeting' by another US aircraft, CENTCOM says - DW.com
-- Georgia school districts change schedule after storms move through - WSB-TV
-- DOJ Conducting Criminal Probe Against Alice Huang, CBS Says - Bloomberg.com
-- Search for missing Malaysia Airlines Flight MH370 resumes - Al Jazeera
-- India supertanker among vessels attacked off UAE over the weekend - Reuters
-- Houthis strike skyscraper in central Riyadh with drone after threatening attack - The Times of Israel
-- China touts new era of military capability at air show as US officers look on - Reuters
-- US stocks begin 23-hour trading in new era for Wall Street - Reuters
-- 60 Minutes Transcript: The lawmakers pressing Nvidia's Jensen Huang for answers - CBS News
-- Roscoe’s House Of Chicken And Waffles Shuts Its Doors - Deadline
-- Asia Stocks May Track US Peers Lower on AI Worries: Markets Wrap - Bloomberg.com
-- Craig Federighi Has 'Pushed Back' on 'Fundamentally Rebuilding iOS' - MacRumors
-- ‘This is just crazy’: A plan to light up the night with space mirrors is facing fierce pushback - CNN
+- A 17 year old is indicted on murder charges in the Chinese chef's NYC subway beating death - AP News
+- Supreme Court invokes ‘Hunger Games’ in battle over parental rights and trans youth - The Hill
+- Trump Threatens Troop, Ukraine Aid Cuts If Government Shuts Down - Bloomberg.com
+- White House uses $300m in settlement funds for Trump's DC projects - BBC
+- Trump to celebrate Kennedy Center Honors across town as the venue itself is closed for repairs - NBC News
+- Congress strikes long-elusive deal on air safety overhaul - Politico
+- Supreme Court to hear fight over Arizona voting laws - CBS News
+- Soldier Made $400,000 From Polymarket Bets Over Maduro’s Capture, U.S. Says - The New York Times
+- Arkansas Supreme Court says 82 bar exam scores were improperly changed to passing - KARK
+- All eyes are on AOC amid Chuck Schumer’s Senate retirement - NBC News
+- Gadi Eisenkot’s incoming Israeli gov’t facing myriad challenges - Al Jazeera
+- As Germany's far-right AfD prepares to govern its first state, resistance is growing - NPR
+- AI could break Nato’s encryption sooner than feared, chief warns - Financial Times
+- World facing ‘full-scale assault’ on humanitarian law warns UN chief - Al Jazeera
+- Tesla and SpaceX call off potentially biggest merger ever after failing to agree on a price - AP News
+- Nvidia lawyer Tim Teter to House committees: ‘I don’t know what Jensen was thinking’: Transcript - CNBC
+- Stock Market News, Dec. 7, 2026: Dow closes down by more than 300 points, S&P 500 and Nasdaq fall as selloff in Nvidia shares pressure tech sector - MarketWatch
+- Experimental GLP-1 drug is more powerful than Zepbound, Eli Lilly says - The Washington Post
+- Xbox now lets you sign in with a Google or Apple account - The Verge
+- Google rolling out big Fitbit Edge December 2026 update - 9to5Google
