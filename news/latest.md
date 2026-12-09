@@ -1,24 +1,24 @@
 # Top News Headlines
 
-_Updated: 2026-12-08 22:51_
+_Updated: 2026-12-09 08:07_
 
-- House releases short-term bill to avert a holiday shutdown - NBC News
-- New York Democrats Start Clearing the Field for Ocasio-Cortez - The New York Times
-- Supreme Court hears arguments in dispute over Arizona voting laws - CBS News
-- NYPD deploying 100 more officers into subway after beating death of Jacky Liang - ABC7 New York
-- Trump threatens to halt Ukraine aid and withdraw troops in event of shutdown - The Washington Post
-- Zohran Mamdani Seeks $8 Billion Tax Hike on Wall Street and NY’s Rich - Bloomberg.com
-- Comic book icon Frank Miller, creator of ‘Sin City’ and ‘300', dies at 69 - AP News
-- Bessent says 'Iran is in a depression' as U.S. ratchets up economic pressure - CNBC
-- Record-breaking shark nearly 16 feet in length tracked off Surf City coast in NC - WRAL
-- Rep. Don Beyer says Trump's arch funding upends 'a couple hundred years of precedent' - NPR
-- Germany's AfD becomes first far-right party to lead a state since WWII - DW.com
-- Russia Poses a Threat to All of Europe, Polish Leader Tells Beijing - The New York Times
-- Russia is targeting London's global finance hub, experts say, and it could impact "ordinary American citizens" - CBS News
-- Pakistan says it killed dozens in Afghanistan after Barrick mine attack - Reuters
-- U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China - The New York Times
-- Microsoft president urges mandatory safety testing for advanced AI - Reuters
-- Stock Market Today: Tesla Extends Slide After Failed SpaceX Talks — Live Updates - WSJ
-- Fed interest rate hike anticipated with inflation remaining stubbornly persistent - AP News
-- Google’s Nano Banana 3 AI image generator can match your custom style - The Verge
-- Xbox brings GTA VI to Samsung’s smart TVs, no console required - The Verge
+- How AOC Decided to Run for Senate Instead of for President - The New York Times
+- Senate GOP debuts funding patch to scuttle House ‘jam’ - Politico
+- Bessent says Iran's economy is collapsing as fresh sanctions target oil transport - Reuters
+- Steven Cheung, Trump’s combative communications director, is leaving - The Washington Post
+- Tillis: Trump Ukraine post ‘disgusting, dangerous and deadly’ - The Hill
+- Why two teens charged with murder in NY subway beating may face very different fates - BBC
+- NYC Mayor Zohran Mamdani wants to ‘tax the rich.’ Here’s how he would do it - AP News
+- Woman fatally shoots 2 girls who were fighting near a school in Ohio, police say - NBC News
+- ICE faces scrutiny from Texas Democrats after witnesses say an officer shot a fleeing man - AP News
+- Mother of Connor Hilton, Texas teen who claimed acne medication drove him to kill, is arrested - CBS News
+- Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark - Reuters
+- Syrians celebrate two years since ouster of Assad dynasty - Al Jazeera
+- Netanyahu pledges to lead protest against Eisenkot ‘government of disaster’ - Al Jazeera
+- China unveils new submarine hunting capabilities as it seeks to protect aircraft carriers - Defense News
+- US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China - Reuters
+- Stock futures slip as traders await Fed interest rate decision: Live updates - CNBC
+- Why Tesla Stock Could Drop to $300 Now That a SpaceX Deal Is Dead - Barron's
+- Asian shares dip on tech losses as Nvidia, Fed jitters weigh - Reuters
+- Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort - WIRED
+- A New Health Band Built For Seniors Is Coming Out In 2027 - BGR
