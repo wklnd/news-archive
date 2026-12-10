@@ -1,24 +1,24 @@
 # Top News Headlines
 
-_Updated: 2026-12-09 23:42_
+_Updated: 2026-12-10 11:58_
 
-- House passes shutdown patch as Senate negotiations on larger package flounder - Politico
-- Supreme Court scrutinizes Trump’s policy of deporting people to ‘third countries’ - NBC News
-- Family, friends, colleagues of Elko New Market police Chief Craig Bell gather for his funeral service - MPR News
-- These Documents Are Missing From the Epstein Files - The New York Times
-- Advocates push to delay Snap cuts as states brace for billions in costs - The Guardian
-- Teen driver fleeing ICE in Florida causes fatal crash, authorities say - The Washington Post
-- Ohio mom accused of fatally shooting 2 girls involved in fight with her daughter - NBC News
-- Pelosi Departs Seeing ‘Darkness’ of Trump and Hope in a New Congress - The New York Times
-- Fatal attack on immigrant chef revives concerns around rise in NYC subway violence - Gothamist
-- McConnell speaks on Senate floor for first time since hospitalization - CBS News
-- Zelensky says Trump administration doesn’t want Ukraine to win the war because it fears what would happen if Russia lost - Meduza
-- UK prosecutors charge Andrew Tate with sexual activity with a 15-year-old girl - CNN
-- Hacks on water facilities more widespread than previously thought, new research finds - NPR
-- Russian military claims troops are closing in on a major Ukrainian city as Putin vows more advances - AP News
-- Fed raises rates, signals two more hikes in 2027; Warsh says inflation isn’t worsening: Live updates - CNBC
-- A federal hemp ban may land Friday. What does that mean for Indiana? - IndyStar
-- Nvidia faces a new filing deadline after requesting time to address scandal’s fallout - AP News
-- Rivian unveils the D2, a purpose-built robotaxi bound for Uber’s network - The Verge
-- Apple reveals this year’s most downloaded apps for iPhone and iPad - 9to5Mac
-- This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else's, too - TechCrunch
+- Israeli parliament to vote on new government, pushing Netanyahu from office - Reuters
+- Shutdown looms as Senate plan stalls, even as House passes funding package - The Washington Post
+- House passes bill that would ban lawmakers from buying stocks - NPR
+- Trump administration withdraws American Bar Association’s authority to accredit law schools - CNN
+- Top Commander Pushed for More Planning in Secret Message Before War - The New York Times
+- Rand Paul releases 1,000 pages of Fauci texts and feet pic after aide takes the Fifth on deleted emails - Fox News
+- NYC subway attack suspect had previous assault, gun and burglary arrests, records show - CBS News
+- Boyfriend convicted in shooting death of University of Wisconsin-Whitewater gymnast - NBC News
+- An Ohio mother has been charged in the fatal shooting of 2 girls who fought with her daughter - AP News
+- César Chávez accused of rape and sexual misconduct involving children in two new lawsuits - Los Angeles Times
+- China flexes military muscle at Zhuhai air show as US rivalry intensifies - Reuters
+- Supreme Court wrestles with Trump’s 3rd-country deportations - Politico
+- Saudi Arabia’s Powerful Prince Stays in Shadows as Houthi Attacks Escalate - WSJ
+- Humanoid robot soldier wows China air show, but combat use may be years away - Reuters
+- Federal Reserve ignores Trump’s demands, votes unanimously to raise interest rates - NBC News
+- Morning Bid - Nvidia to Jensen Huang: 'Bah, humbug!' - Reuters
+- House Votes to Ban Sales of Chinese Cars in the U.S. - The New York Times
+- Mamdani-backed Amazon delivery bill faces vote next week, targeting tech giant’s NYC network - CNBC
+- Baseus’ solar-powered dash cam watches your parked car for two weeks, inside and out - The Verge
+- Microsoft finally addresses years of complaints about Windows Search - Ars Technica
