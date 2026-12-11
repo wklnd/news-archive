@@ -1,24 +1,24 @@
 # Top News Headlines
 
-_Updated: 2026-12-11 05:50_
+_Updated: 2026-12-11 23:24_
 
-- Gadi Eisenkot is Israel’s new leader, winning key Knesset vote to replace Benjamin Netanyahu - NBC News
-- Senate lawmakers shift focus to narrow spending bill as shutdown clock ticks - Reuters
-- Why Trump is targeting the American Bar Association - CNN
-- Judge excuses 13-year-old suspect from court in Jacky Liang murder case, denies request for locked detention - FOX 5 New York
-- Another measure to end Iran war clears the House after 4 Republicans vote to constrain Trump - CBS News
-- Missing Arkansas socialite Linda Beall found dead after disappearance near lakefront home - Fox News
-- Former top Democratic political aide Dana Williamson sentenced for fraud scheme - KCRA
-- Defense policy bill would block Trump’s ‘Department of War’ rebranding and push for Iran war details - AP News
-- Senate passes long-sought air safety bill - Politico
-- Salman Rushdi attacker gets 10 more years for aiding Hezbollah - Al Jazeera
-- Flaunting Nuclear Might, Putin Warns Europe of Risks of Wider War - The New York Times
-- Canada will create foreign spy service to gather intelligence on trade and diplomacy - AP News
-- Nobel Peace Prize laureate Pillay urges Europe to give practical support to ICC facing US sanctions - Reuters
-- Greetings from a Nairobi market, where the West's unwanted clothes begin a second life - NPR
-- Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee - WIRED
-- Stock futures dip after Thursday’s broad sell-off rocks major indexes: Live updates - CNBC
-- Cyberattacks are affecting unemployment claims and government paychecks in multiple states - AP News
-- Nvidia Stock Falls Anew After Disclosure Of Risks - Investor's Business Daily
-- The Game Awards 2026: All the biggest news and trailers - The Verge
-- Microsoft issues emergency fix for critical flaw under active attack - Reuters
+- Milwaukee police responding to shooting with ‘multiple’ victims at Islamic center - CNN
+- Senate moves closer to averting US government shutdown - BBC
+- Pentagon’s Efforts to Punish Mark Kelly Were Unlawful, Appeals Court Rules - The New York Times
+- Punch, the orphaned monkey in Japan that moved many worldwide, has died - PBS
+- Car explodes in central Kyiv, killing 4 people, including Ukrainian general - CBS News
+- Americans want compromise in 2027, especially from Trump, poll finds - The Washington Post
+- How Trump’s Move Against Bar Association Accreditation Could Affect Law Education - The New York Times
+- Brooklyn subway killing reignites debate over how NY treats young offenders - Gothamist
+- Trump says Putin agreed to holiday ceasefire and prisoner swap with Ukraine - CBS News
+- Democrats demand DOJ explain why TikTok money diverted to Trump construction projects - The Washington Post
+- Japan sets $410 billion defence plan as US presses allies for more - Reuters
+- EU sanctions Russian banks, soldiers and athletes as Bulgaria lifts veto - Euronews.com
+- Harry and Meghan among millions whose passport data may have been breached - Reuters
+- "Man-eater" tiger in India hit by tranquilizer dart, still manages to escape - CBS News
+- Hemp industry calls ban that takes effect Friday devastating as hope dims for a last-minute deal - AP News
+- Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider - CNBC
+- Jensen Huang had another bad day in Congress - TechCrunch
+- Maryland Declares Emergency Amid Cyberattack on Unemployment Systems - The New York Times
+- House House Co-Founder Says To Cancel Game Pass Subscription, Boycott Xbox During Big Walk Acceptance Speech - Game Informer
+- Google says you need these updates to use Android Auto redesign, no widgets yet - 9to5Google
