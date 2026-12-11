@@ -1,41 +1,41 @@
 # Latest News - All Topics
 
-_Updated: 2026-12-11 01:19_
+_Updated: 2026-12-11 14:12_
 
 ## Top Stories
 
+- DN Direkt – Busch om personskyddet: Går för långt, skapar otrygghet - Dagens Nyheter
+- Minimiskatt på vitt snus i EU - SVT Nyheter
+- Drogförsäljaren ansvarig för 14-åriga Mollys död – döms i hovrätten - SVT Nyheter
+- Man död efter arbetsplatsolycka i Karlstad kommun - Sveriges Radio
+- Källor: Andersson avgår troligen inom ett halvår - Bulletin
+- Spårvagn/Lokalbana - Spårväg City 7: Helt inställd trafik pga urspårning - Trafiken.nu
+- Allvarlig trafikolycka norr om Eksjö - SVT Nyheter
+- Här flyger Jas Gripen på grönare bränsle - Dagens Nyheter
+- Andersson kräver sänkt elskatt - Corren
+- DN Direkt – Renoverade källaren – hittade två skelett - Dagens Nyheter
 - Eisenkot vald till ny premiärminister i Israel - Hufvudstadsbladet – HBL
-- Putin: Ökad militär närvaro i Kaliningrad - Göteborgs-Posten
-- Fullt utvecklad lägenhetsbrand i Tuve - Göteborgs-Posten
-- DN Direkt – En till häktad efter dödsskjutningen i Jordbro - Dagens Nyheter
-- Snö och halka stör trafiken i Stockholm även på kvällen - Sveriges Radio
-- Bengt Therner död - Expressen
-- E45 avstängd efter bilbrand - TV4 Nyheterna
-- Just nu: Singelolycka på E4 – stopp i ett körfält - UNT
-- 10 december 08.51, Trafikolycka, Vaggeryd - polisen.se
-- Två till sjukhus efter bilolycka - UNT
-- Högerpartiet AFD vill avveckla public service-bolag - Corren
-- Norsk arena brinner – byggnad har rasat - TV4 Nyheterna
-- FBI-chefen Kash Patels hemliga Moskvabesök väcker frågor i USA - Dagens Nyheter
-- Ny smäll för EU-budget – inget beslut i år - Västerbottens-Kuriren
-- Elräkningarna rusar för företagare i Uddevalla - Bohusläningen
-- Ministern: Inga nya besked om sänkt elskatt - Svenska Dagbladet
-- Donald Trump skyller börsfall på Fed: ”Vansinnig politik” - Omni – Alla nyheter. Alla perspektiv.
-- Strul med presentkort i julhandeln – men city och Väla klarar sig - HD
-- Hackare utnyttjar kritiska sårbarheter i Microsofts mjukvara - Computer Sweden
-- Flera svenska nominerade i årets Game Awards - Sveriges Radio
+- Direkt – Kriget i Ukraina – Flera döda efter explosion i Kiev – misstänkt terrorattack - Dagens Nyheter
+- Övergivna kändisapan Punch död - Göteborgs-Posten
+- Stor passläcka – kronprinsessan uppges drabbad - SVT Nyheter
+- Inflationen stiger efter högre elpriser - Svenska Dagbladet
+- Jensen Huang kritiseras efter tredje utfrågningen: ”Han borde inte vara vd” - Dagens Nyheter
+- SCB: Billigare julmat i år - Tidningen Näringslivet
+- Energirådgivare vittnar om stor oro för höga elpriser - Sveriges Radio
+- Dansk myndighet larmar efter brist i Microsoft - Göteborgs-Posten
+- GTA VI utsett till årets bästa spel på The Game Awards - Aftonbladet
 
 ## World News
 
 - What failure of COP31 reveals about a divided world - BBC
 - PRESS RELEASE: Global Finance Names The World’s 50 Safest Commercial Banks 2026 - Global Finance Magazine
-- Kvarnholmen Utveckling tecknar avtal med global hotelloperatör i Nacka - Cision News
 - UNESCO statement on Ukraine - UNESCO
+- Kvarnholmen Utveckling tecknar avtal med global hotelloperatör i Nacka - Cision News
 - Sweden’s Global Reputation Remains Strong in a Turbulent World - Global Soft Power Index 2026 confirms Sweden’s stable and attractive international standing - NewsMachine AB
 - Daly om OS, Global Series och World Cup: "Bra för alla" - NHL.com
 - UNDP lanserar läromedel om global utveckling - United Nations Development Programme
 - Sweden's Foreign Minister hardens tone on USA: 'I do not want to live in a world where there are great powers that do as they please' - Sveriges Radio
-- Global expertpanel ska bekämpa antibiotikaresistens - Aftonbladet
+- Global AI- och ränteoro – Stockholmsbörsen faller - Svenska Dagbladet
 - GMMP: Global backlash syns i världens medier - Fempers Nyheter
 - BBC fyller 100 år – äldsta public service i världen - Omni – Alla nyheter. Alla perspektiv.
 - Vorwerk Group Continues Global Expansion in Direct Sales - Via TT
@@ -50,25 +50,25 @@ _Updated: 2026-12-11 01:19_
 
 ## Technology
 
+- 7 sätt att använda AI i den fysiska världen - Computer Sweden
 - Tech CEOs Expect Growth Surge in 2026 as AI Drives Revenues - Techarenan News
 - Kina utökar övervakning i realtid av invånarna - Omni – Alla nyheter. Alla perspektiv.
 - Data Centre Expo Sweden - Mynewsdesk
 - Leidos taps leading AI tech executive Ted Tanner as chief technology officer (PR Newswire) - Aktiellt
 - Victor Galaz: AI and Climate Change – the Good, the Bad, the Ugly - Institutet för framtidsstudier
-- 7 sätt att använda AI i den fysiska världen - Computer Sweden
+- AI Can Make Society Richer—If Politics Doesn’t Get in the Way - ekonomistas.se
 - Leveraging AI in Swedish Development Cooperation - FUF.se
 - Senaste nytt om AI-förordningen och ändringar genom digital omnibus - Legal 500
 - Grova fel presenteras som sanningar när AI sammanfattar nyheter – nu krävs bättre samarbete - SVT Om oss
 - Timnit Gebru - Right Livelihood
-- Abozar Nasirahmadi, professor i digitalisering med inriktning mot jordbrukets teknologi - SLU
 - Excellenskluster för banbrytande teknik - Vinnova
+- Abozar Nasirahmadi, professor i digitalisering med inriktning mot jordbrukets teknologi - SLU
 - The unprecedented convergence of disruptive technologies is creating a new era for investing - Avanzabloggen
 - AI-oro: Lugn mitt i förändringen - SAS: Data and AI Solutions
-- Hitachi Energy and EcoDataCenter join forces to fast-track development of sustainable high-voltage electrical infrastructure for data centers - Mynewsdesk
-- Allt mer forskning på att förstå ”maskinmedvetande” - Omni – Alla nyheter. Alla perspektiv.
-- Ny europeisk AI-modell ska ge bättre väderprognoser - Computer Sweden
 - Stockholm Tech Show 2025: Atos and Microsoft Hackathon – A Collaboration for Future Innovation - Mynewsdesk
-- Litar du på AI? Över hälften av användarna gör inte det - Computer Sweden
+- Allt mer forskning på att förstå ”maskinmedvetande” - Omni – Alla nyheter. Alla perspektiv.
+- 290 million for digitalisation of Swedish industry - Vinnova
+- Hitachi Energy and EcoDataCenter join forces to fast-track development of sustainable high-voltage electrical infrastructure for data centers - Mynewsdesk
 - Mistral AI and EcoDataCenter Partner to Build AI-focused Data Center in Sweden - Mynewsdesk
 
 ## Business
@@ -96,11 +96,11 @@ _Updated: 2026-12-11 01:19_
 
 ## Health
 
+- PATH – E-hälsa och hälsodata – Institutionen för kvinnors och barns hälsa - Uppsala universitet
 - Vi presenterar OpenAI för hälso- och sjukvård - OpenAI
 - Juridicum etablerar ny fokusmiljö i hälsorätt - Stockholms universitet
 - Hälso- och sjukvård - Moderaterna
 - NEKO HEALTH ÖPPNAR I NEW YORK OCH TAR DEN MEST VÄRDEFULLA TIMMEN INOM HÄLSOVÅRDEN TILL USA - PR Newswire
-- PATH – E-hälsa och hälsodata – Institutionen för kvinnors och barns hälsa - Uppsala universitet
 - Utbildning i klimat och hälsa tar form på läkar­utbildningarna - Läkartidningen
 - Generative AI to revolutionize Preventive Medicine | Werlabs - Mynewsdesk
 - Miljöpåverkan - effekter på hälsa och förmåga till krisberedskap - Göteborgs universitet
@@ -114,31 +114,31 @@ _Updated: 2026-12-11 01:19_
 - Så påverkar klimat­förändringar folkhälsan i Sverige och världen - Läkartidningen
 - CGM har tecknat avtal med Zymego för ännu effektivare vårdflöden med journalsystemet CGM J4 - Mynewsdesk
 - Hälften av världens befolkning saknar tillgång till säker kirurgi - Läkartidningen
+- Låt Sil bli kärnan i framtidens kunskaps- och beslutsstöd - Läkartidningen
 - Kunskapsgrunden för kvaliteten på utbildningen behöver stärkas - Läkartidningen
-- Förbättringskunskap behöver fortsatt tillämpas i sjukvården - Läkartidningen
 
 ## Science
 
 - Kan science fiction rädda klimatet? - Forskning & Framsteg
-- Öppen vetenskap vid SLU - SLU
-- När praktisk problemlösning blir ett sätt att forska - Chalmers tekniska högskola
 - Från vetenskaplig forskning till kommersialisering: Att utnyttja värdet av immateriella rättigheter inom innovation. - Vietnam.vn
-- NESS activities for the public – Department of Earth Sciences - Uppsala universitet
-- Sherry Nakhaeizadeh - Uppsala universitet
-- Täta band mellan turism och forskning på Svalbard - SLU
+- När praktisk problemlösning blir ett sätt att forska - Chalmers tekniska högskola
+- Öppen vetenskap vid SLU - SLU
 - Från toppstudent inom bioteknik till ASEAN-Koreas vetenskaps-, teknologi- och innovationspris 2026 - Vietnam.vn
-- Registrering av forskning baserad på nationella hälsoregister - Läkartidningen
-- Kurs: Open Science in the Swedish Context 2026 - Svensk nationell datatjänst
-- Mot ett nytt meriteringssystem för öppen vetenskap - Umeå universitet
-- Ny forskning ökar förståelsen för Titans plasmamiljö / New research advances our understanding of Titan’s plasma environment - Mynewsdesk
-- En heldag för kvinnors hälsa i forskningen - Göteborgs universitet
-- Kvinnors karriärer i vetenskap och teknik undersöks i nytt nordiskt forskningsprojekt - Lunds universitet
 - Skapa en "språngbräda" för elever att komma in i vetenskapens värld. - Vietnam.vn
+- NESS activities for the public – Department of Earth Sciences - Uppsala universitet
+- Kurs: Open Science in the Swedish Context 2026 - Svensk nationell datatjänst
+- Registrering av forskning baserad på nationella hälsoregister - Läkartidningen
+- Mot ett nytt meriteringssystem för öppen vetenskap - Umeå universitet
+- Täta band mellan turism och forskning på Svalbard - SLU
+- En heldag för kvinnors hälsa i forskningen - Göteborgs universitet
+- AI för vetenskaplig forskning och upptäckter - OpenAI
 - 5 myter om öppen vetenskap - Läkartidningen
+- Sherry Nakhaeizadeh - Uppsala universitet
 - ”Dagens peer review-system är inte värt att bevara” - Forskning & Framsteg
 - Så skiljer sig partiernas syn på medicinsk forskning - Läkartidningen
 - NPOF förvandlar misstag till vetenskaplig oredlighet - Läkartidningen
 - Nya medel föreslås till fyra strategiska forskningsområden vid Stockholms universitet - Stockholms universitet
+- SciLifeLab Science Summit; Cancer research: translating life science discoveries to clinical breakthroughs - Uppsala universitet
 
 ## Jordbruk
 
@@ -149,13 +149,13 @@ _Updated: 2026-12-11 01:19_
 - Odlingslandskapet - Naturvårdsverket
 - Intäkten upp för Pellbrants Farming - Västerbottens Mellanbygd
 - Chau Thanh Farmers' Association ger stöd till jordbrukare. - Vietnam.vn
+- Rätt foder ger jakthunden kraft genom hela säsongen - Mynewsdesk
 - Jord, kor och klimat - SLU
 - Klimatanpassning på gotländska gårdar - Länsstyrelsen
 - Panelsamtal: Hållbart lantbruk i världen - FUF.se
 - Continental Farmers Group - jätten inom ukrainskt jordbruk - trotsar kriget - ATL
 - Brittiska bönder i massiv protest mot arvsskatten - Jordbruksaktuellt
 - Svenskt lantbruk – Ekonomi, strukturomvandling och självbild efter EU-inträdet - SLU
-- Dubbel seger för CLAAS när JAGUAR 1200 och CEMOS AUTO CHOPPING belönas med i FARM MACHINE AWARDS. - Mynewsdesk
 - Framtidens jordbruk - European Commission
 - Bröderna Erik och Martin bygger ett grönskande lantbruk för framtiden - Dala-Demokraten
 - 5 fonder och ETF:er inom jordbruk att överväga - Morningstar
