@@ -1,24 +1,24 @@
 # Top News Headlines
 
-_Updated: 2026-12-10 11:58_
+_Updated: 2026-12-11 05:50_
 
-- Israeli parliament to vote on new government, pushing Netanyahu from office - Reuters
-- Shutdown looms as Senate plan stalls, even as House passes funding package - The Washington Post
-- House passes bill that would ban lawmakers from buying stocks - NPR
-- Trump administration withdraws American Bar Association’s authority to accredit law schools - CNN
-- Top Commander Pushed for More Planning in Secret Message Before War - The New York Times
-- Rand Paul releases 1,000 pages of Fauci texts and feet pic after aide takes the Fifth on deleted emails - Fox News
-- NYC subway attack suspect had previous assault, gun and burglary arrests, records show - CBS News
-- Boyfriend convicted in shooting death of University of Wisconsin-Whitewater gymnast - NBC News
-- An Ohio mother has been charged in the fatal shooting of 2 girls who fought with her daughter - AP News
-- César Chávez accused of rape and sexual misconduct involving children in two new lawsuits - Los Angeles Times
-- China flexes military muscle at Zhuhai air show as US rivalry intensifies - Reuters
-- Supreme Court wrestles with Trump’s 3rd-country deportations - Politico
-- Saudi Arabia’s Powerful Prince Stays in Shadows as Houthi Attacks Escalate - WSJ
-- Humanoid robot soldier wows China air show, but combat use may be years away - Reuters
-- Federal Reserve ignores Trump’s demands, votes unanimously to raise interest rates - NBC News
-- Morning Bid - Nvidia to Jensen Huang: 'Bah, humbug!' - Reuters
-- House Votes to Ban Sales of Chinese Cars in the U.S. - The New York Times
-- Mamdani-backed Amazon delivery bill faces vote next week, targeting tech giant’s NYC network - CNBC
-- Baseus’ solar-powered dash cam watches your parked car for two weeks, inside and out - The Verge
-- Microsoft finally addresses years of complaints about Windows Search - Ars Technica
+- Gadi Eisenkot is Israel’s new leader, winning key Knesset vote to replace Benjamin Netanyahu - NBC News
+- Senate lawmakers shift focus to narrow spending bill as shutdown clock ticks - Reuters
+- Why Trump is targeting the American Bar Association - CNN
+- Judge excuses 13-year-old suspect from court in Jacky Liang murder case, denies request for locked detention - FOX 5 New York
+- Another measure to end Iran war clears the House after 4 Republicans vote to constrain Trump - CBS News
+- Missing Arkansas socialite Linda Beall found dead after disappearance near lakefront home - Fox News
+- Former top Democratic political aide Dana Williamson sentenced for fraud scheme - KCRA
+- Defense policy bill would block Trump’s ‘Department of War’ rebranding and push for Iran war details - AP News
+- Senate passes long-sought air safety bill - Politico
+- Salman Rushdi attacker gets 10 more years for aiding Hezbollah - Al Jazeera
+- Flaunting Nuclear Might, Putin Warns Europe of Risks of Wider War - The New York Times
+- Canada will create foreign spy service to gather intelligence on trade and diplomacy - AP News
+- Nobel Peace Prize laureate Pillay urges Europe to give practical support to ICC facing US sanctions - Reuters
+- Greetings from a Nairobi market, where the West's unwanted clothes begin a second life - NPR
+- Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee - WIRED
+- Stock futures dip after Thursday’s broad sell-off rocks major indexes: Live updates - CNBC
+- Cyberattacks are affecting unemployment claims and government paychecks in multiple states - AP News
+- Nvidia Stock Falls Anew After Disclosure Of Risks - Investor's Business Daily
+- The Game Awards 2026: All the biggest news and trailers - The Verge
+- Microsoft issues emergency fix for critical flaw under active attack - Reuters
