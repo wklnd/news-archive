@@ -1,24 +1,24 @@
 # Top News Headlines
 
-_Updated: 2026-12-11 23:24_
+_Updated: 2026-12-12 13:29_
 
-- Milwaukee police responding to shooting with ‘multiple’ victims at Islamic center - CNN
-- Senate moves closer to averting US government shutdown - BBC
-- Pentagon’s Efforts to Punish Mark Kelly Were Unlawful, Appeals Court Rules - The New York Times
-- Punch, the orphaned monkey in Japan that moved many worldwide, has died - PBS
-- Car explodes in central Kyiv, killing 4 people, including Ukrainian general - CBS News
-- Americans want compromise in 2027, especially from Trump, poll finds - The Washington Post
-- How Trump’s Move Against Bar Association Accreditation Could Affect Law Education - The New York Times
-- Brooklyn subway killing reignites debate over how NY treats young offenders - Gothamist
-- Trump says Putin agreed to holiday ceasefire and prisoner swap with Ukraine - CBS News
-- Democrats demand DOJ explain why TikTok money diverted to Trump construction projects - The Washington Post
-- Japan sets $410 billion defence plan as US presses allies for more - Reuters
-- EU sanctions Russian banks, soldiers and athletes as Bulgaria lifts veto - Euronews.com
-- Harry and Meghan among millions whose passport data may have been breached - Reuters
-- "Man-eater" tiger in India hit by tranquilizer dart, still manages to escape - CBS News
-- Hemp industry calls ban that takes effect Friday devastating as hope dims for a last-minute deal - AP News
-- Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider - CNBC
-- Jensen Huang had another bad day in Congress - TechCrunch
-- Maryland Declares Emergency Amid Cyberattack on Unemployment Systems - The New York Times
-- House House Co-Founder Says To Cancel Game Pass Subscription, Boycott Xbox During Big Walk Acceptance Speech - Game Informer
-- Google says you need these updates to use Android Auto redesign, no widgets yet - 9to5Google
+- Shooter kills 1 person and wounds another in “targeted attack” at Milwaukee Islamic center - CNN
+- Senate passes funding bill to avert US government shutdown - BBC
+- Major explosion in Serbia: Hundreds injured, village evacuated - Euronews.com
+- Nationwide rallies planned for Liang Jie Cai, chef who died after Brooklyn subway beating - NBC News
+- Netanyahu Vows to Fight Israel’s New Government. It Might Be His Last Stand. - The New York Times
+- Live Results: Louisiana runoff election for U.S. House seats - PBS
+- Defying voters, Congress fails to block Iran war funding - Responsible Statecraft
+- GOP senators don’t expect WH to assert executive privilege over Lutnick’s testimony - Politico
+- Russia's Putin agrees to a holiday ceasefire in Ukraine - Reuters
+- Appeals court rules Pentagon can’t punish Mark Kelly for urging troops to refuse illegal orders - AP News
+- A pro-business mayor is shaking up France’s presidential race - CNBC
+- Modi kicks off trip to repair Canada ties, boost trade with Toronto mega rally - Reuters
+- Yemen's Houthis threaten attacks on Riyadh financial district, Jeddah port - Reuters
+- Supreme Court temporarily halts order that could reinstate deportation protections for Venezuelans - AP News
+- Trump team on Nvidia CEO Jensen Huang: ‘Don’t ask, don’t tell’ - The Independent
+- 'Just terrifying': Customers are furious about cyber incident locking down Principal retirement accounts - Business Insider
+- Elon Musk Broke His Silence on the Failed Tesla-SpaceX Merger With a 9-Word Joke. Shareholders of Both Stocks Shouldn't Laugh It Off. - The Motley Fool
+- SoftBank Sold Data-Center Startup Over Possible Alice Huang Link - WSJ
+- Google’s SynthID Detector is checking for C2PA metadata now - The Verge
+- Threads gets its own version of Instagram’s ‘Close Friends’ - TechCrunch
