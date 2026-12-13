@@ -1,24 +1,24 @@
 # Top News Headlines
 
-_Updated: 2026-12-13 05:17_
+_Updated: 2026-12-13 20:26_
 
-- Live results: Louisana holds House runoff for redistricted Fields seat - The Hill
-- Mosque shooting victim was working his first day as a volunteer security guard - The Washington Post
-- ‘I could be Jacky’: Thousands march for Liang Jie Cai, chef who died after Brooklyn subway beating - NBC News
-- Vance tells Fortune 100 CEOs that Trump ‘won the argument’ on immigration - AP News
-- Mark Carney Beats Donald Trump to Landmark Free Trade Deal With India - Newsweek
-- White House lowers expectations for Trump-Xi meeting in Miami - Politico
-- Trump signs funding bill to avoid government shutdown - CNBC
-- Federal prosecutors seek life sentence for Luigi Mangione, liken UnitedHealthcare CEO murder to terrorism - CBS News
-- Social Security Administration cuts off some computer connections from states amid cyberattacks - PBS
-- 13-year-old accused of stomping man to death sparks calls for harsher penalties for children - The Washington Post
-- Huge blasts level Serbian explosives factory, killing at least 11 and injuring more than 1,770 - AP News
-- 30 arrested as right-wing protest blocks Tel Aviv highway for 5 hours; Netanyahu: ‘We’re just getting started’ - The Times of Israel
-- Pregnant woman and husband among nine killed in Israeli attacks on Gaza - Al Jazeera
-- Japan fans mourn death of Punch, the lonely monkey, with flowers - Reuters
-- Customers locked out of their retirement accounts for more than a week after cyber incident at major 401(k) provider - WCVB
-- Is Nvidia Stock a Buy After Jensen Huang's Testimony to Congress? - The Motley Fool
-- Stock selloff is 'a feature, not a bug' of rate hikes as the Fed needs negative wealth effects - Fortune
-- Nvidia’s Jensen Huang frustrates Congress again. Is there a way Washington can oust him? - MarketWatch
-- Researchers derailed AI cyberattacks with video games - The Verge
-- Wordle today: The answer and hints for December 12, 2026 - Mashable
+- To influence diplomacy in the Trump era, nothing beats a trip to Florida - The Washington Post
+- US mosque gunman ‘inspired by Rupert Lowe report on grooming gangs’ - The Guardian
+- A monstrous El Niño is peaking soon and steering winter's forecast - USA Today
+- NYC mayor says there’s been ‘no evidence’ to suggest subway attack on chef was a hate crime - NBC News
+- Sen. John Kennedy says more Trump administration officials may be asked to testify about Nvidia scandal - NBC News
+- Judge blocks Trump’s DC golf course redo in latest setback for the president’s Washington revamp - AP News
+- Trump Says Putin Will ‘Zoom’ Into G20, Sidelining Zelenskyy - Bloomberg.com
+- ‘The first major clip election’: Democrats race to build out digital operations for 2028 - Politico
+- 'Era of globalism is over,' Vance tells CEOs as he warns of rising worker discontent - Reuters
+- Two landscapers vanish from Oregon rental home, leaving phones, dog behind before woman's body washes ashore - Fox News
+- Death toll from Serbia factory explosion rises to 13; more than 1,700 injured - The Washington Post
+- Netanyahu says 'We've only just begun' after protest ends in violence - Reuters
+- "Man-eater" tiger captured in India after 8-day search - CBS News
+- Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz - CNBC
+- Banks scramble to block a credit card rate cap as Washington eyes a crackdown - AP News
+- AI is changing how shoppers find gifts this holiday season - CNBC
+- Prediction: A $10,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027 - The Motley Fool
+- Dutch Bros CEO says Gen Z and Alpha staffers don’t want to be ‘micromanaged by 1,000 little rules’ - Fortune
+- Boox’s Picco takes the tiny e-reader crown - The Verge
+- Why I’m returning the hottest cameras of the year - The Verge
