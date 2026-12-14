@@ -1,24 +1,24 @@
 # Top News Headlines
 
-_Updated: 2026-12-13 20:26_
+_Updated: 2026-12-14 10:15_
 
-- To influence diplomacy in the Trump era, nothing beats a trip to Florida - The Washington Post
-- US mosque gunman ‘inspired by Rupert Lowe report on grooming gangs’ - The Guardian
-- A monstrous El Niño is peaking soon and steering winter's forecast - USA Today
-- NYC mayor says there’s been ‘no evidence’ to suggest subway attack on chef was a hate crime - NBC News
-- Sen. John Kennedy says more Trump administration officials may be asked to testify about Nvidia scandal - NBC News
-- Judge blocks Trump’s DC golf course redo in latest setback for the president’s Washington revamp - AP News
-- Trump Says Putin Will ‘Zoom’ Into G20, Sidelining Zelenskyy - Bloomberg.com
-- ‘The first major clip election’: Democrats race to build out digital operations for 2028 - Politico
-- 'Era of globalism is over,' Vance tells CEOs as he warns of rising worker discontent - Reuters
-- Two landscapers vanish from Oregon rental home, leaving phones, dog behind before woman's body washes ashore - Fox News
-- Death toll from Serbia factory explosion rises to 13; more than 1,700 injured - The Washington Post
-- Netanyahu says 'We've only just begun' after protest ends in violence - Reuters
-- "Man-eater" tiger captured in India after 8-day search - CBS News
-- Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz - CNBC
-- Banks scramble to block a credit card rate cap as Washington eyes a crackdown - AP News
-- AI is changing how shoppers find gifts this holiday season - CNBC
-- Prediction: A $10,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027 - The Motley Fool
-- Dutch Bros CEO says Gen Z and Alpha staffers don’t want to be ‘micromanaged by 1,000 little rules’ - Fortune
-- Boox’s Picco takes the tiny e-reader crown - The Verge
-- Why I’m returning the hottest cameras of the year - The Verge
+- His power waning, Trump summons world leaders to his golf resort for G20 - USA Today
+- Milwaukee Islamic center shooting survivor felt ‘excruciating pain’ after being shot - The Washington Post
+- Democrats Choose Philadelphia to Host 2028 National Convention - The New York Times
+- Earthquake in northwest China kills at least 61, damages thousands of houses - Reuters
+- ‘We need justice’: Mother mourns daughter killed by off-duty federal officer in San Francisco - Los Angeles Times
+- Prva Iskra explosives factory blast: What drives Serbia’s arms trade? - Al Jazeera
+- Nithya Raman to Los Angeles: ‘Raise your expectations’ - Politico
+- College Mall shooting in Bloomington, Indiana kills 1 at Foot Locker at 2894 E. 3rd St. near Indiana University; shooter at large - ABC7 Chicago
+- Russia pitches joint fund for Ukraine rebuild with US - Politico
+- South Florida under impact weather as storms bring damaging winds, possible tornado - WPBF
+- Netanyahu, now ex-prime minister, rallies supporters against Israel’s new leader - The Washington Post
+- After 8 days on the lam in an Indian forest, an escaped tiger has been captured - NPR
+- Iran says mines hit five tankers in Strait of Hormuz, US denies any ships hit - Reuters
+- Canada's former Prime Minister Paul Martin dies aged 88 - BBC
+- Asia stocks rally into rate decisions, Nvidia test - Reuters
+- Anthropic CEO Says None of Its Models Are Too Risky to Release - Bloomberg.com
+- Documents show Vietnamese authorities have approved plans for a $920 million Trump Tower in Hanoi - AP News
+- Credit card bills might go up for millions: ‘Unwelcome news’ - Cleveland.com
+- Exclusive: Google is giving Pixel's Now Playing a major upgrade, and we've got an early look - Android Authority
+- Apple Watch May Receive 'Full Redesign' Alongside 'Major Changes' to watchOS 28 Next Year - MacRumors
