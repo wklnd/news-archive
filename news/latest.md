@@ -1,24 +1,24 @@
 # Top News Headlines
 
-_Updated: 2026-12-16 23:55_
+_Updated: 2026-12-17 04:48_
 
-- Minnesota seeks arrest of immigration agent charged over Alex Pretti's death - BBC
-- SCOTUS takes up Trump's bid to overturn E. Jean Carroll defamation judgment - Axios
-- China says Trump pledged chips, slammed Taiwan during Xi dinner - Politico
-- China got Nvidia chips. From Lutnick, senators want to know how it happened. - The Christian Science Monitor
-- Los Altos murder-suicide leaves 26-year-old daughter to bury her parents, sister - San Francisco Chronicle
-- Trump envoys oversee war’s largest prisoner swap even as U.S. warmth with Russia dismays Ukraine - NBC News
-- Victim of road rage shooting ‘struggled’ with ‘psychological challenges,’ family says - NBC News
-- Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken - CNBC
+- No Trump Official Has Faced the Grilling Lutnick Is About to Get - The New York Times
+- US immigration agent charged in Alex Pretti's death continues to avoid arrest - BBC
+- World Leaders Push Back on Trump Policies at G20 Summit - The New York Times
+- Doomed Learjet plummeted over 50,000 feet per minute in horrifying Florida crash that killed 9: NTSB - New York Post
+- Ethics panel finds Rep. Henry Cuellar violated House rules for accepting $600,000 in "impermissible gifts" - CBS News
+- 'I'm going to kill you!' Video showing Olivia Kim Quinn shooting sparks debate: Was it justified? - Los Angeles Times
+- Prosecutors Use Federal Law to Intervene in Subway Attacks, Following Jacky Liang’s Death - The New York Times
 - ‘Trump’s new battleship? Are you kidding me?’: Dems ready attack as defense bill falls - Politico
-- Federal charges announced in two violent NYC subway attacks as officials vow to crack down on repeat offenders - CNN
-- Israeli fire kills at least four UN peacekeepers in southern Syria - Al Jazeera
-- 5 dead after eating hippo meat contaminated with anthrax in Kenya - CBS News
-- Putin gets a platform, Trump comes under scrutiny over G20 at Doral - USA Today
-- Saudi Arabia intercepts Houthi missile and drones headed for Riyadh, and other Mideast news - AP News
-- States sue OpenAI, Anthropic, other labs to halt frontier AI development - Axios
-- If Wall Street Is Right, Nvidia Stock Will Be Worth This Much in 2027 - The Motley Fool
+- Child dies after crawling into St. Louis school's HVAC system - USA Today
+- Congress urged to grill Musk over surge in hate speech on X after mosque attack - The Guardian
+- Ukraine war briefing: US envoys Witkoff and Kushner travel to Belarus to witness prisoner exchange - The Guardian
+- 5 dead after eating anthrax-infected hippo meat, dozens hospitalized - USA Today
+- Iran Widens Strikes to Hit Vessels Carrying Everything From Gas to Goats - WSJ
+- Macron rebukes Trump over his Ukraine remarks as Zelenskyy seeks missile defense help in Paris - PBS
+- Justice Department breached as part of AI-powered hacking wave - CNBC
 - EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement - Reuters
-- Justice Department Hit In Massive AI-Powered Cyberattack Wave - Forbes
-- Apple Scales Back Vision Pro Sales, Raising Doubts About Headset’s Future - Bloomberg
-- OpenAI’s Skydive hailed as new breakthrough in consumer AI - Financial Times
+- 4 states sue AI companies to require safety measures before release of ‘high-risk’ models - AP News
+- For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year - MarketWatch
+- Apple Vision Pro availability has reportedly dried up at most of Apple’s stores - The Verge
+- At up to $2,500 off, this TV is the best gift you can give this Christmas - Yahoo Tech
