@@ -1,50 +1,50 @@
 # Latest News - All Topics
 
-_Updated: 2026-12-17 08:24_
+_Updated: 2026-12-17 15:38_
 
 ## Top Stories
 
-- DN Direkt – Trump använde veto mot Epstein-förslag - Dagens Nyheter
-- M störst i ny mätning - Göteborgs-Posten
-- Åt smittat flodhästkött – fem döda - Göteborgs-Posten
-- Saudiarabien: Skjutit ned robotar - Göteborgs-Posten
-- DIREKT: Sydsvenskan Direkt – det senaste från Malmö, Lund och Skåne - Sydsvenskan
-- Mår svenska barn sämre än danska? Allt fler får antidepressiva - Göteborgs-Posten
-- Teorin om Perijove: Forskarna söker ”patient noll” - Aftonbladet
-- Fortsatta problem i busstrafiken i Dalarna - SVT Nyheter
-- Vitost återkallas – risk för salmonella - Corren
-- Både hushåll och småföretag dukar under av de hutlösa elpriserna - Göteborgs-Posten
-- DN Direkt – Uppgifter: Nvidias styrelse ska utredas - Dagens Nyheter
-- FN misslyckades enas om ny chef för elfte gången - Göteborgs-Posten
-- Zelenskyj om Trump: Tar Rysslands parti - Hufvudstadsbladet – HBL
-- Kristersson går emot Stubb om AI - Hufvudstadsbladet – HBL
-- Facket om elkrisen: Jobben kan hamna utomlands - Sydsvenskan
-- Lokföraren Peter körde 70 tons lok utan bromsar - Dagens Nyheter
-- Ryskt stridsflyg görs av svenska verktyg - Expressen
-- Elpriser pressar brf:er inför 2027 - Svenska Dagbladet
-- Apples 27.3-uppdateringar släppta till iPhone, iPad, Watch och TV - Ljud & Bild
-- Läckt information om iPhone 20 Pro: helt eliminera den fysiska SIM-kortplatsen, använda 100 % eSIM på alla marknader senast 2027. - Vietnam.vn
+- Två personer skadade efter misstänkt grovt rån i Tyresö - SVT Nyheter
+- Så jobbar polisen mot de grova kryptorånen - SVT Nyheter
+- Dom meddelas i ärende om mord i Norrköping och Oslo - Via TT
+- Åtalade i Sigtunafallet släpps från häktet - Dagens Nyheter
+- Sista rättegångsdagen: ”Absolut värsta som kan hända en förälder” - Mitt i Stockholm
+- Hittades styckad på koloni i Malmö – identifierad efter 23 år - Sydsvenskan
+- Facket om elkrisen: Jobben kan hamna utomlands - Göteborgs-Posten
+- Kristersson besöker svenska soldater i Polen - Västerbottens-Kuriren
+- Efter svåra bussolyckan – föraren frias helt - Corren
+- Höga halter skadliga ämnen i cheddarosten - Dagens Nyheter
+- Gratis kollektivtrafik och mobilförbud – Andy Burnham gör upp med Thatcher-eran - Dagens Nyheter
+- Trump lägger in veto mot fler Epsteinfiler - Dagens Nyheter
+- Flickor gromas av Ryssland för att mörda ukrainska soldater - Dagens Nyheter
+- Elitskolans elever i uppror mot AI: ”Minskar en hel generations kreativitet” - Dagens Nyheter
+- EU bötfäller TikTok med 1,9 miljarder euro: ”Enarmad bandit” - SVT Nyheter
+- Efter prischocken – får hjälp fram till maj - Jönköpings-Posten
+- Statens intressekonflikter i Stegra - Affärsvärlden
+- Bakslag för Fastator: Betalar inte räntan före jul - Affärsvärlden
+- Nästa TV-skandal? Tillverkare ser ut att fuska i Rtings tester - SweClockers
+- macOS 27.4 beta 1 släppt för utvecklare: Lösenord och den nya Siri AI-röst är mycket efterlängtade. - Vietnam.vn
 
 ## World News
 
-- Kane hoppfull kring comeback under Global Series - NHL.com
 - Blackhawks fokuserar på sig själva inför Global Series - NHL.com
+- Kane hoppfull kring comeback under Global Series - NHL.com
 - För första gången är Vietnam värd för WAN-IFRA International AI Forum: Shaping the Future of Journalism in the Digital Age. - Vietnam.vn
-- What failure of COP31 reveals about a divided world - BBC
+- Sweden’s Global Reputation Remains Strong in a Turbulent World - Global Soft Power Index 2026 confirms Sweden’s stable and attractive international standing - NewsMachine AB
 - PRESS RELEASE: Global Finance Names The World’s 50 Safest Commercial Banks 2026 - Global Finance Magazine
 - UNESCO statement on Ukraine - UNESCO
-- Sweden’s Global Reputation Remains Strong in a Turbulent World - Global Soft Power Index 2026 confirms Sweden’s stable and attractive international standing - NewsMachine AB
-- UNDP lanserar läromedel om global utveckling - United Nations Development Programme
+- What failure of COP31 reveals about a divided world - BBC
 - “Healing Journey Thailand” – TAT Prepares Global Campaign to Position Thailand as a World-Class Healing Destination - Via TT
+- UNDP lanserar läromedel om global utveckling - United Nations Development Programme
 - Trump: USA helt emot global tillsyn av AI - DI
+- Kvarnholmen Utveckling tecknar avtal med global hotelloperatör i Nacka - Cision News
 - Sweden's Foreign Minister hardens tone on USA: 'I do not want to live in a world where there are great powers that do as they please' - Sveriges Radio
 - Booking satsar på AI och B2B i ny global division (Finwire News) - Aktiellt
 - BBC fyller 100 år – äldsta public service i världen - Omni – Alla nyheter. Alla perspektiv.
-- Kan Sheikh Hasina verkligen återvända till Bangladesh? - sydasien.se
+- Bildextra: NHL Global series med Icelandair - travelnews-se
 - Fler sport- och hd-kanaler när de nya sändningstillstånden för marknätet meddelas - Via TT
-- Global Series stort för Karlsson: ”Fantastiskt” - NHL.com
-- Juniper Networks Becomes Global Sponsor of World Robot Olympiad - Via TT
 - Daly om OS, Global Series och World Cup: "Bra för alla" - NHL.com
+- Global Series stort för Karlsson: ”Fantastiskt” - NHL.com
 - Forsberg om Global Series: “En oförglömlig upplevelse” - NHL.com
 - Ögonblick vi minns från Global Series i Sverige - NHL.com
 
@@ -64,12 +64,12 @@ _Updated: 2026-12-17 08:24_
 - Abozar Nasirahmadi, professor i digitalisering med inriktning mot jordbrukets teknologi - SLU
 - Excellenskluster för banbrytande teknik - Vinnova
 - Timnit Gebru - Right Livelihood
-- Net Health NEXT 2026 Sets the Stage for AI-Powered, Human-Centered Care (PR Newswire) - Aktiellt
 - Skolelever med koncentrationsproblem uppskattar AI-stöd mest - Computer Sweden
+- Net Health NEXT 2026 Sets the Stage for AI-Powered, Human-Centered Care (PR Newswire) - Aktiellt
 - Hitachi Energy and EcoDataCenter join forces to fast-track development of sustainable high-voltage electrical infrastructure for data centers - Mynewsdesk
-- Allt mer forskning på att förstå ”maskinmedvetande” - Omni – Alla nyheter. Alla perspektiv.
+- Källor: Deepseek värderas till 470 miljarder i ny runda - Omni – Alla nyheter. Alla perspektiv.
 - Stockholm Tech Show 2025: Atos and Microsoft Hackathon – A Collaboration for Future Innovation - Mynewsdesk
-- Litar du på AI? Över hälften av användarna gör inte det - Computer Sweden
+- Allt mer forskning på att förstå ”maskinmedvetande” - Omni – Alla nyheter. Alla perspektiv.
 
 ## Business
 
@@ -104,9 +104,8 @@ _Updated: 2026-12-17 08:24_
 - SIHI Sweden Konferens 2024 – Centrum för hälsa och hållbarhet - Uppsala universitet
 - Vi presenterar HealthBench - OpenAI
 - Standarder för medicinskt innehåll hos Kantesti - Kantesti - AI Blood Test Analyzer
-- Låt Sil bli kärnan i framtidens kunskaps- och beslutsstöd - Läkartidningen
-- Thai Nguyen University of Medicine and Pharmacy inviger ett center för medicinsk kompetensträning och samhällsvård i Lao Cai. - Vietnam.vn
 - Kunskapsgrunden för kvaliteten på utbildningen behöver stärkas - Läkartidningen
+- Thai Nguyen University of Medicine and Pharmacy inviger ett center för medicinsk kompetensträning och samhällsvård i Lao Cai. - Vietnam.vn
 - Hormonspiral förbättrar livskvaliteten hos kvinnor med riklig mens - Mynewsdesk
 
 ## Science
@@ -116,7 +115,6 @@ _Updated: 2026-12-17 08:24_
 - När praktisk problemlösning blir ett sätt att forska - Chalmers tekniska högskola
 - NESS activities for the public – Department of Earth Sciences - Uppsala universitet
 - Från vetenskaplig forskning till kommersialisering: Att utnyttja värdet av immateriella rättigheter inom innovation. - Vietnam.vn
-- 2026-10-20 Seminarium på KSLA: Forskning och innovation, hur motståndskraftiga grödor bidrar till global livsmedelsförsörjning - Mynewsdesk
 - Forskare: Skattepengar ska inte gå till oseriösa tester - Omni – Alla nyheter. Alla perspektiv.
 - Täta band mellan turism och forskning på Svalbard - SLU
 - Registrering av forskning baserad på nationella hälsoregister - Läkartidningen
@@ -131,11 +129,11 @@ _Updated: 2026-12-17 08:24_
 - ”Dagens peer review-system är inte värt att bevara” - Forskning & Framsteg
 - SciLifeLab Science Summit; Cancer research: translating life science discoveries to clinical breakthroughs - Uppsala universitet
 - Forskning på uppfattningar om kunskapens förflutna, nutid och framtid - Stockholms universitet
+- Mötet mellan konst och vetenskap i tidigmodern tid - Stockholms universitet
 
 ## Jordbruk
 
 - Jordbruket har en nyckelroll för att rädda klimatet - Land.se
-- Forskare och praktiker uppmärksammas av KSLA - Mynewsdesk
 - Sveriges förändrade lantbruk - SLU
 - Lantbrukslogik – nu och i framtiden - SLU
 - Odlingslandskapet - Naturvårdsverket
@@ -147,10 +145,11 @@ _Updated: 2026-12-17 08:24_
 - Continental Farmers Group - jätten inom ukrainskt jordbruk - trotsar kriget - ATL
 - Brittiska bönder i massiv protest mot arvsskatten - Jordbruksaktuellt
 - Svenskt lantbruk – Ekonomi, strukturomvandling och självbild efter EU-inträdet - SLU
+- Dubbel seger för CLAAS när JAGUAR 1200 och CEMOS AUTO CHOPPING belönas med i FARM MACHINE AWARDS. - Mynewsdesk
 - 5 fonder och ETF:er inom jordbruk att överväga - Morningstar
 - Bröderna Erik och Martin bygger ett grönskande lantbruk för framtiden - Dala-Demokraten
-- Dubbel seger för CLAAS när JAGUAR 1200 och CEMOS AUTO CHOPPING belönas med i FARM MACHINE AWARDS. - Mynewsdesk
+- De gick från reko till eko - ST-tidningen
 - Här är världens största jordbruk - ATL
 - Visning av uppkomst efter direktsådd - Land.se
+- Mistra Food Futures får fortsatt finansiering – forskning om ett hållbart och resilient livsmedelssystem - Mynewsdesk
 - Agri Venture Sweden vill visa upp innovationer inom lantbruket - Land.se
-- Ny rapport: Ekologiskt jordbruk bidrar till bättre miljö - Land.se
