@@ -1,24 +1,24 @@
 # Top News Headlines
 
-_Updated: 2026-12-17 12:32_
+_Updated: 2026-12-17 18:56_
 
-- Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law - The New York Times
-- 'I'm going to kill you!' Video showing Olivia Kim Quinn shooting sparks debate: Was it justified? - Los Angeles Times
-- Live: Philippines Vice President Sara Duterte convicted in impeachment trial and removed from office - Reuters
-- Trump confirms interest in Red Cross headquarters, possibly for ‘Trump library museum’ - The Washington Post
-- Speaker Johnson strikes last-minute deal with Democrats on US spy powers — as conservatives revolt - CNN
-- 4 takeaways from G20 hosted by Trump - PBS
-- Lutnick to face tough questions from senators as Nvidia scandal threatens Trump’s second-term agenda - NBC News
-- Aviation safety reform bill based on the DC midair collision passes House, heads to President Trump - AP News
-- US House rejects $1.15 trillion defence bill for third time - Al Jazeera
-- Mamdani administration takes law-and-order tack in partnership with Trump justice officials - Politico
-- UK's Burnham to unveil sweeping 10-year plan to reshape Britain - Reuters
-- Iran Widens Strikes to Hit Vessels Carrying Everything From Gas to Goats - WSJ
-- Ukraine and Russia swap 1,000 more prisoners under gaze of Witkoff and Kushner - Reuters
-- A ‘lone wolf’ who plotted to behead King Charles III sentenced to 20 years - AP News
-- Stock market today: Dow, S&P 500, Nasdaq rise for second day with Lutnick hearing, Micron earnings on deck - Yahoo Finance
-- US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI - BBC
-- Asian stocks rally as AI trades roar back, central banks loom - Reuters
-- Justice Department breached as part of AI-powered hacking wave - CNBC
-- LG caught cheating in RTINGS TV testing by applying test-specific optimizations - GSMArena.com news - GSMArena.com
-- Apple Home Collection Officially Launches December 16 - Hypebeast
+- House overrides Trump's veto of Epstein transparency bill, setting up Senate vote - NPR
+- Howard Lutnick prepares to face tough questions from senators as Nvidia scandal threatens Trump’s agenda - NBC News
+- US Supreme Court to review DOJ push to shield Trump from defamation verdict - Al Jazeera
+- How Nvidia’s Secretive, High-Pressure Influence Campaign Reshaped A.I. Rules - The New York Times
+- Philippine senators remove Vice President Sara Duterte from office over unexplained wealth - AP News
+- US House rejects defense policy bill, raising prospect of its first-ever failure - The Guardian
+- Immigration officer in fatal Alex Pretti shooting likely in hiding, former US marshal says - The Hill
+- U.S. Population Grows at Lowest Rate in History, Census Numbers Show - The New York Times
+- Dashcam shows one side of Olivia Kim Quinn shooting. What happened off camera? - Mission Local
+- Venezuela’s Nicolás Maduro returns to US court to press immunity claim - The Guardian
+- U.K. leader Andy Burnham announces plan to abolish House of Lords - CBS News
+- Deadly Israeli strike on UN peacekeepers in Syria prompts mounting calls for probe - Reuters
+- Ebola Inches Toward a Megacity, and a Nightmare Scenario Looms - The New York Times
+- Iran hits at least eight oil tankers in a day, sources say - Reuters
+- Amazon CEO Andy Jassy says Mamdani-backed delivery bill makes doing business in NYC ‘untenable’ - Yahoo Finance
+- S&P 500, Nasdaq jump 2% as chips extend rally; Lutnick testimony in focus - Reuters
+- TikTok Fined a Record $2 Billion in Europe Over ‘Addictive Design’ - The New York Times
+- Congress passes bill banning Chinese vehicles in U.S., sends to Trump - CNBC
+- Leaked Lenovo Legion 7n Is Reportedly The Company’s First NVIDIA RTX Spark-Based Gaming Laptop That Reuses Legion 7a 15 Design With 128 GB Unified Memory - Wccftech
+- Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app - Ars Technica
