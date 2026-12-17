@@ -1,24 +1,24 @@
 # Top News Headlines
 
-_Updated: 2026-12-17 18:56_
+_Updated: 2026-12-17 23:29_
 
-- House overrides Trump's veto of Epstein transparency bill, setting up Senate vote - NPR
-- Howard Lutnick prepares to face tough questions from senators as Nvidia scandal threatens Trump’s agenda - NBC News
-- US Supreme Court to review DOJ push to shield Trump from defamation verdict - Al Jazeera
-- How Nvidia’s Secretive, High-Pressure Influence Campaign Reshaped A.I. Rules - The New York Times
-- Philippine senators remove Vice President Sara Duterte from office over unexplained wealth - AP News
-- US House rejects defense policy bill, raising prospect of its first-ever failure - The Guardian
+- Epstein Files Live Updates: In Rebuke to Trump, Congress Votes Overwhelmingly to Override Veto - The New York Times
+- Lutnick defends Commerce's pace on restricting chip sales to Megaspeed: Live updates - CNBC
+- U.S. population growth slows sharply as 17 states and Washington, D.C. see declines - NPR
+- Jacky Liang case: Judge weighs release of 15-year-old girl - ABC7 New York
+- Andy Burnham says UK will abolish Parliament's unelected House of Lords before 2030 - PBS
+- Pilot of missing plane hacked company while working for Massport - WCVB
+- 5 charged in massive scheme to sell access to U.S. national security clearances - NBC News
+- Killing of Olivia Kim Quinn: A shocking dash-cam video sparks national debate - Los Angeles Times
+- Venezuela's Maduro urges US judge to dismiss criminal case, citing sovereign immunity - Reuters
 - Immigration officer in fatal Alex Pretti shooting likely in hiding, former US marshal says - The Hill
-- U.S. Population Grows at Lowest Rate in History, Census Numbers Show - The New York Times
-- Dashcam shows one side of Olivia Kim Quinn shooting. What happened off camera? - Mission Local
-- Venezuela’s Nicolás Maduro returns to US court to press immunity claim - The Guardian
-- U.K. leader Andy Burnham announces plan to abolish House of Lords - CBS News
-- Deadly Israeli strike on UN peacekeepers in Syria prompts mounting calls for probe - Reuters
-- Ebola Inches Toward a Megacity, and a Nightmare Scenario Looms - The New York Times
-- Iran hits at least eight oil tankers in a day, sources say - Reuters
-- Amazon CEO Andy Jassy says Mamdani-backed delivery bill makes doing business in NYC ‘untenable’ - Yahoo Finance
-- S&P 500, Nasdaq jump 2% as chips extend rally; Lutnick testimony in focus - Reuters
-- TikTok Fined a Record $2 Billion in Europe Over ‘Addictive Design’ - The New York Times
-- Congress passes bill banning Chinese vehicles in U.S., sends to Trump - CNBC
-- Leaked Lenovo Legion 7n Is Reportedly The Company’s First NVIDIA RTX Spark-Based Gaming Laptop That Reuses Legion 7a 15 Design With 128 GB Unified Memory - Wccftech
-- Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app - Ars Technica
+- EU adopts new Russia sanctions package targeting athletes and crypto - Reuters
+- Israeli strike kills at least four Nepalese peacekeepers at UN facility in Syria - CNBC
+- Sara Duterte convicted in Philippines impeachment trial, will be removed from office - The Washington Post
+- Trump thanks Putin, Zelensky, envoys for largest prisoner swap of Ukraine war - The Hill
+- US set to ban Chinese cars despite fears it will backfire - Reuters
+- Stock Market Today: Dow, Nasdaq Jump on Tech Optimism — Live Updates - WSJ
+- TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app - The Guardian
+- Google coughs up $1B payout after switching Gemini on for kids - The Register
+- iOS 27.3 gives iCloud+ subscribers two new benefits - 9to5Mac
+- Spotify now lets users upload and stream their own audio across devices - TechCrunch
