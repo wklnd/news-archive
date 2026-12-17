@@ -1,66 +1,65 @@
 # Latest News - All Topics
 
-_Updated: 2026-12-17 21:12_
+_Updated: 2026-12-18 00:58_
 
 ## Top Stories
 
-- DN Direkt – Klart: Fler Epsteinfiler ska släppas – trots Trumps veto - Dagens Nyheter
-- Stugor står i vatten – ispropp orsakar översvämning i Idre: ”Aldrig sett något liknande” - SVT Nyheter
-- Trots familjens vädjan – Viaplay gör dokumentär om Rönningemordet - Dagens Nyheter
-- Grannarna skakade av rånet: ”Kryper nära inpå” - Sveriges Radio
-- Kristersson går emot Stubb om AI - Hufvudstadsbladet – HBL
-- Rawan, 25, dog – påkörd på cykeln - Aftonbladet
+- Thand Ringqvist om väljarflykten: Det var väntat - Västerbottens-Kuriren
+- Ja till att upphäva Trumps veto - SVT Nyheter
+- Stor insats i Linköping – maskin brinner - Sveriges Radio
+- Viaplay går emot familjens vilja – släpper dokumentär om Rönningemordet - Omni – Alla nyheter. Alla perspektiv.
+- Burnham vill avskaffa House of Lords - Göteborgs-Posten
+- Baltic Star är sålt – fartyget ska lämna Lunde hamn - Sveriges Radio
 - DN Direkt – Landsbygdsministern: Legalisera cannabis - Dagens Nyheter
-- Man död i trafikolycka på E45 - Göteborgs-Posten
-- Uppgifter: Nebels raderade filer kan ge svar om motiv - SVT Nyheter
-- En stillastående lastbil ger ett körfält blockerat på E4 - UNT
-- DN Direkt – Fransk lag skrivs om: Sex inget krav i äktenskap - Dagens Nyheter
-- Flickor gromas av Ryssland för att mörda ukrainska soldater - Dagens Nyheter
-- Putins lögner är alltmer uppenbara - Sveriges Radio
-- Ukraina får öppna sista förhandlingarna med EU - Göteborgs-Posten
-- Därför kommer elstödet göra många besvikna - Göteborgs-Posten
-- EU bötfäller TikTok med 1,9 miljarder euro: ”Enarmad bandit” - SVT Nyheter
-- Högsta domstolen har meddelat dom som rör grov oredlighet mot borgenärer - Via TT
-- USA:s kongress förbjuder kinesiska bilar - Kvartal
+- Ispropp orsakade översvämning på camping: ”Chockad” - Dagens Nyheter
+- Snabbmatskedja drabbad av dataintrång - Corren
+- Man död i trafikolycka på E45 - Västerbottens-Kuriren
+- Fransk lag skrivs om: Sex inget krav i äktenskap - Göteborgs-Posten
+- Därför enas inte FN om nästa chef efter Guterres - Göteborgs-Posten
+- Ukraina får öppna sista förhandlingarna med EU - Västerbottens-Kuriren
+- Zelenskyj tackar EU: ”Historiskt steg” – Sörjande samlas i Kiev efter nattens attack – över 20 dödade - SVT Nyheter
+- Högsta domstolen har meddelat dom som rör grov oredlighet mot borgenärer | Ekobrottsmyndigheten - Via TT
+- Elstödet beslutat – boende med gemensam el står utanför - Fastighetstidningen
+- Tandborstsäljaren berättar inifrån: ”Uppbyggt för att luras” - Dagens Nyheter
+- Torsten Jansson ger sig in i elprisdebatten - Bohusläningen
+- Åtta års jobb hackades med AI på tre veckor - Svenska Dagbladet
 - Ny AI uppges pussla ihop strimlade dokument - Omni – Alla nyheter. Alla perspektiv.
-- Vad kan Siri AI göra på vietnamesiska? - Vietnam.vn
 
 ## World News
 
+- Zetterlund tar rygg på vännen Stützle under Global Series - NHL.com
 - Blackhawks fokuserar på sig själva inför Global Series - NHL.com
-- Kane hoppfull kring comeback under Global Series - NHL.com
 - För första gången är Vietnam värd för WAN-IFRA International AI Forum: Shaping the Future of Journalism in the Digital Age. - Vietnam.vn
-- What failure of COP31 reveals about a divided world - BBC
+- Kane hoppfull kring comeback under Global Series - NHL.com
+- Sweden’s Global Reputation Remains Strong in a Turbulent World - Global Soft Power Index 2026 confirms Sweden’s stable and attractive international standing - NewsMachine AB
 - PRESS RELEASE: Global Finance Names The World’s 50 Safest Commercial Banks 2026 - Global Finance Magazine
 - UNESCO statement on Ukraine - UNESCO
-- Europe's record heatwave shifts east, death toll tops 1,300 - Euronews.com
-- Sweden’s Global Reputation Remains Strong in a Turbulent World - Global Soft Power Index 2026 confirms Sweden’s stable and attractive international standing - NewsMachine AB
-- Trump: USA helt emot global tillsyn av AI - DI
-- UNDP lanserar läromedel om global utveckling - United Nations Development Programme
+- What failure of COP31 reveals about a divided world - BBC
 - “Healing Journey Thailand” – TAT Prepares Global Campaign to Position Thailand as a World-Class Healing Destination - Via TT
+- UNDP lanserar läromedel om global utveckling - United Nations Development Programme
+- Trump: USA helt emot global tillsyn av AI - DI
+- Kvarnholmen Utveckling tecknar avtal med global hotelloperatör i Nacka - Cision News
+- Europe's record heatwave shifts east, death toll tops 1,300 - Euronews.com
 - Sweden's Foreign Minister hardens tone on USA: 'I do not want to live in a world where there are great powers that do as they please' - Sveriges Radio
 - Booking satsar på AI och B2B i ny global division (Finwire News) - Aktiellt
-- BBC fyller 100 år – äldsta public service i världen - Omni – Alla nyheter. Alla perspektiv.
 - Fler sport- och hd-kanaler när de nya sändningstillstånden för marknätet meddelas - Via TT
 - Global Series stort för Karlsson: ”Fantastiskt” - NHL.com
-- Zetterlund tar rygg på vännen Stützle under Global Series - NHL.com
 - Daly om OS, Global Series och World Cup: "Bra för alla" - NHL.com
 - Forsberg om Global Series: “En oförglömlig upplevelse” - NHL.com
 - Ögonblick vi minns från Global Series i Sverige - NHL.com
 
 ## Technology
 
-- Nationalförsamlingens ordförande Tran Thanh Man besöker Alem.ai International Center for Artificial Intelligence i Kazakstan. - Vietnam.vn
-- Senaste nytt om AI-förordningen och ändringar genom digital omnibus - Legal 500
 - 7 sätt att använda AI i den fysiska världen - Computer Sweden
-- Vietnam och Sydkorea främjar samarbete inom utbildning av mänskliga resurser inom AI och halvledare. - Vietnam.vn
+- Senaste nytt om AI-förordningen och ändringar genom digital omnibus - Legal 500
 - Tech CEOs Expect Growth Surge in 2026 as AI Drives Revenues - Techarenan News
 - Kina utökar övervakning i realtid av invånarna - Omni – Alla nyheter. Alla perspektiv.
+- Vietnam och Sydkorea främjar samarbete inom utbildning av mänskliga resurser inom AI och halvledare. - Vietnam.vn
 - Data Centre Expo Sweden - Mynewsdesk
+- Smart Sprayer Study Confirms AI's Cost-Cutting Capabilities (PR Newswire) - Aktiellt
 - Öppet seminarium: Vem bestämmer? Mänskliga och maskinella bedömningar i krig - Försvarshögskolan
 - Victor Galaz: AI and Climate Change – the Good, the Bad, the Ugly - Institutet för framtidsstudier
 - AI Can Make Society Richer—If Politics Doesn’t Get in the Way - ekonomistas.se
-- Smart Sprayer Study Confirms AI's Cost-Cutting Capabilities (PR Newswire) - Aktiellt
 - Abozar Nasirahmadi, professor i digitalisering med inriktning mot jordbrukets teknologi - SLU
 - Excellenskluster för banbrytande teknik - Vinnova
 - Timnit Gebru - Right Livelihood
@@ -70,6 +69,7 @@ _Updated: 2026-12-17 21:12_
 - Källor: Deepseek värderas till 470 miljarder i ny runda - Omni – Alla nyheter. Alla perspektiv.
 - Stockholm Tech Show 2025: Atos and Microsoft Hackathon – A Collaboration for Future Innovation - Mynewsdesk
 - Allt mer forskning på att förstå ”maskinmedvetande” - Omni – Alla nyheter. Alla perspektiv.
+- Litar du på AI? Över hälften av användarna gör inte det - Computer Sweden
 
 ## Business
 
@@ -124,16 +124,17 @@ _Updated: 2026-12-17 21:12_
 - Sherry Nakhaeizadeh - Uppsala universitet
 - Andrea del Valle - Karolinska Institutet
 - En heldag för kvinnors hälsa i forskningen - Göteborgs universitet
+- Konung Carl XVI Gustafs 50-årsfond för vetenskap, teknik och miljö - Kungahuset
 - Registrering av forskning baserad på nationella hälsoregister - Läkartidningen
 - ”Dagens peer review-system är inte värt att bevara” - Forskning & Framsteg
 - 5 myter om öppen vetenskap - Läkartidningen
 - SciLifeLab Science Summit; Cancer research: translating life science discoveries to clinical breakthroughs - Uppsala universitet
-- Konung Carl XVI Gustafs 50-årsfond för vetenskap, teknik och miljö - Kungahuset
 - Forskning på uppfattningar om kunskapens förflutna, nutid och framtid - Stockholms universitet
 
 ## Jordbruk
 
 - Jordbruket har en nyckelroll för att rädda klimatet - Land.se
+- Mer med mindre – för ett rådigt lantbruk - Länsstyrelsen
 - Sveriges förändrade lantbruk - SLU
 - Lantbrukslogik – nu och i framtiden - SLU
 - Odlingslandskapet - Naturvårdsverket
@@ -141,15 +142,14 @@ _Updated: 2026-12-17 21:12_
 - Jord, kor och klimat - SLU
 - Framtidens jordbruk - European Commission
 - Panelsamtal: Hållbart lantbruk i världen - FUF.se
-- Klimatanpassning på gotländska gårdar - Länsstyrelsen
+- Continental Farmers Group - jätten inom ukrainskt jordbruk - trotsar kriget - ATL
 - Brittiska bönder i massiv protest mot arvsskatten - Jordbruksaktuellt
 - Svenskt lantbruk – Ekonomi, strukturomvandling och självbild efter EU-inträdet - SLU
 - Dubbel seger för CLAAS när JAGUAR 1200 och CEMOS AUTO CHOPPING belönas med i FARM MACHINE AWARDS. - Mynewsdesk
-- Här är världens största jordbruk - ATL
 - Bröderna Erik och Martin bygger ett grönskande lantbruk för framtiden - Dala-Demokraten
 - 5 fonder och ETF:er inom jordbruk att överväga - Morningstar
 - De gick från reko till eko - ST-tidningen
+- Klimatanpassning på gotländska gårdar - Länsstyrelsen
+- Här är världens största jordbruk - ATL
 - Visning av uppkomst efter direktsådd - Land.se
-- Mistra Food Futures får fortsatt finansiering – forskning om ett hållbart och resilient livsmedelssystem - Mynewsdesk
 - Agri Venture Sweden vill visa upp innovationer inom lantbruket - Land.se
-- Tio svenska ekoföretag satsar på den brittiska marknaden - Mynewsdesk
