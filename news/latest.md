@@ -1,24 +1,24 @@
 # Top News Headlines
 
-_Updated: 2026-12-17 04:48_
+_Updated: 2026-12-17 12:32_
 
-- No Trump Official Has Faced the Grilling Lutnick Is About to Get - The New York Times
-- US immigration agent charged in Alex Pretti's death continues to avoid arrest - BBC
-- World Leaders Push Back on Trump Policies at G20 Summit - The New York Times
-- Doomed Learjet plummeted over 50,000 feet per minute in horrifying Florida crash that killed 9: NTSB - New York Post
-- Ethics panel finds Rep. Henry Cuellar violated House rules for accepting $600,000 in "impermissible gifts" - CBS News
+- Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law - The New York Times
 - 'I'm going to kill you!' Video showing Olivia Kim Quinn shooting sparks debate: Was it justified? - Los Angeles Times
-- Prosecutors Use Federal Law to Intervene in Subway Attacks, Following Jacky Liang’s Death - The New York Times
-- ‘Trump’s new battleship? Are you kidding me?’: Dems ready attack as defense bill falls - Politico
-- Child dies after crawling into St. Louis school's HVAC system - USA Today
-- Congress urged to grill Musk over surge in hate speech on X after mosque attack - The Guardian
-- Ukraine war briefing: US envoys Witkoff and Kushner travel to Belarus to witness prisoner exchange - The Guardian
-- 5 dead after eating anthrax-infected hippo meat, dozens hospitalized - USA Today
+- Live: Philippines Vice President Sara Duterte convicted in impeachment trial and removed from office - Reuters
+- Trump confirms interest in Red Cross headquarters, possibly for ‘Trump library museum’ - The Washington Post
+- Speaker Johnson strikes last-minute deal with Democrats on US spy powers — as conservatives revolt - CNN
+- 4 takeaways from G20 hosted by Trump - PBS
+- Lutnick to face tough questions from senators as Nvidia scandal threatens Trump’s second-term agenda - NBC News
+- Aviation safety reform bill based on the DC midair collision passes House, heads to President Trump - AP News
+- US House rejects $1.15 trillion defence bill for third time - Al Jazeera
+- Mamdani administration takes law-and-order tack in partnership with Trump justice officials - Politico
+- UK's Burnham to unveil sweeping 10-year plan to reshape Britain - Reuters
 - Iran Widens Strikes to Hit Vessels Carrying Everything From Gas to Goats - WSJ
-- Macron rebukes Trump over his Ukraine remarks as Zelenskyy seeks missile defense help in Paris - PBS
+- Ukraine and Russia swap 1,000 more prisoners under gaze of Witkoff and Kushner - Reuters
+- A ‘lone wolf’ who plotted to behead King Charles III sentenced to 20 years - AP News
+- Stock market today: Dow, S&P 500, Nasdaq rise for second day with Lutnick hearing, Micron earnings on deck - Yahoo Finance
+- US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI - BBC
+- Asian stocks rally as AI trades roar back, central banks loom - Reuters
 - Justice Department breached as part of AI-powered hacking wave - CNBC
-- EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement - Reuters
-- 4 states sue AI companies to require safety measures before release of ‘high-risk’ models - AP News
-- For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year - MarketWatch
-- Apple Vision Pro availability has reportedly dried up at most of Apple’s stores - The Verge
-- At up to $2,500 off, this TV is the best gift you can give this Christmas - Yahoo Tech
+- LG caught cheating in RTINGS TV testing by applying test-specific optimizations - GSMArena.com news - GSMArena.com
+- Apple Home Collection Officially Launches December 16 - Hypebeast
