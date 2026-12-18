@@ -1,51 +1,51 @@
 # Latest News - All Topics
 
-_Updated: 2026-12-18 18:26_
+_Updated: 2026-12-18 22:43_
 
 ## Top Stories
 
-- Tidigare C-ledaren Annie Lööf opererad för bröstcancer - SVT Nyheter
-- Epsteindokument kopplade till sexbrott ska släppas helt – vad hände och vad händer nu? - Yle
-- Två misstänkta efter skjutning i Sätra – tonårstjej häktad - Sveriges Radio
-- Tåg kört på träd – passagerare fast i timmar - Göteborgs-Posten
-- Läkare larmar om vårdkaos lagom till ”Kalle Anka” - Dagens Nyheter
-- Mördades på bussen – skytt döms till livstid - Sydsvenskan
+- Olycka med flera bilar på E4 mot Arlanda - Sveriges Radio
+- Poliskällor: Kryptorån kopplas till läcka hos brittisk digitalbank - Dagens Nyheter
+- Stopp i tågtrafiken efter trädolycka – ersättningsbussar sätts in - SVT Nyheter
+- Mangione kan dömas till livstids fängelse - Göteborgs-Posten
+- Ingrid ska fira jul i mörkret: ”Ett straff att bo i södra Sverige” - Dagens Nyheter
+- Nu kan du titta in i den nya bussterminalen vid Slussen - Dagens Nyheter
 - DN Direkt – Liam Nebel häktad för terroristbrott efter Fagerstadådet - Dagens Nyheter
-- Magdalena Andersson: V-ledningens krav gjorde att förhandlingarna kraschade - Dagens Nyheter
-- Barnmorskan Agneta Bergenheim döms för brott mot patientsäkerhetslagen - Göteborgs-Posten
-- Trafikverket ser fram emot en lugnare jultrafik i år - Dagens Nyheter
-- ”Explosionen i Serbien måste utredas av internationella experter” - Dagens Nyheter
-- Tyska parlamentet vill utreda förbud mot AFD - Corren
-- Ukraina-kritiker vill ha EU-lån till försvaret - Göteborgs-Posten
+- Läkare larmar om vårdkaos lagom till ”Kalle Anka” - Dagens Nyheter
+- Andersson: V:s krav ledde till högerregering – Senaste nytt om valet 2026 - SVT Nyheter
+- Mördades på bussen – skytt döms till livstid - Göteborgs-Posten
 - Iran: Tankrar träffade av minor i Hormuz - Västerbottens-Kuriren
-- Henrik Vinge: SD stöttar inte Stegra med pengar - EFN
-- Lutnick öppen för utredning av Nvidias vd – pressades om chipexport till Kina - Affärsvärlden
-- Volvo Cars, Geely Holding och Geely Auto bildar joint venture för att utveckla Volvo Car Gent till en produktionsanläggning för flera bilmärken - Cision News
-- Stålproduktionen ökar trots höga elpriser - Metal Supply
-- Open AI:s nya AI-modell kan lista ut pinkoder genom att analysera fingerrörelser - Computer Sweden
+- Ryska i skolan och förbud mot regnbågsflaggor: Här är programmet som AfD vill genomföra - Altinget.se
+- Ukraina-kritiker vill ha EU-lån till försvaret - Göteborgs-Posten
+- Zelenskyj hoppas på förlängd vapenvila - Göteborgs-Posten
+- SD och L står inte bakom statlig investering i Stegra - Sveriges Radio
+- New York-börsen lyfter igen – optimism bland konsumenter - EFN
+- Domstol stoppar Haribo från att sälja juligt skumgodis - Omni – Alla nyheter. Alla perspektiv.
+- DN Direkt – Dödssiffran stiger efter explosioner i Serbien - Dagens Nyheter
+- Klart: Spelsuccén fortsätter – James Bond lever vidare i Malmö - Sydsvenskan
 - En månad med ”GTA VI” – så har det varit - Aftonbladet
 
 ## World News
 
+- Byram, Kane saknas för Blackhawks inför Global Series - NHL.com
 - Zetterlund tar rygg på vännen Stützle under Global Series - NHL.com
-- Blackhawks fokuserar på sig själva inför Global Series - NHL.com
 - För första gången är Vietnam värd för WAN-IFRA International AI Forum: Shaping the Future of Journalism in the Digital Age. - Vietnam.vn
-- Kane hoppfull kring comeback under Global Series - NHL.com
+- Blackhawks fokuserar på sig själva inför Global Series - NHL.com
 - Sweden’s Global Reputation Remains Strong in a Turbulent World - Global Soft Power Index 2026 confirms Sweden’s stable and attractive international standing - NewsMachine AB
 - PRESS RELEASE: Global Finance Names The World’s 50 Safest Commercial Banks 2026 - Global Finance Magazine
 - What failure of COP31 reveals about a divided world - BBC
 - “Healing Journey Thailand” – TAT Prepares Global Campaign to Position Thailand as a World-Class Healing Destination - Via TT
-- UNDP lanserar läromedel om global utveckling - United Nations Development Programme
-- Kvarnholmen Utveckling tecknar avtal med global hotelloperatör i Nacka - Cision News
+- Karolinska Universitetssjukhuset högt placerat i global rankning - Region Stockholm
 - Trump: USA helt emot global tillsyn av AI - DI
+- Kvarnholmen Utveckling tecknar avtal med global hotelloperatör i Nacka - Cision News
+- UNDP lanserar läromedel om global utveckling - United Nations Development Programme
 - Europe's record heatwave shifts east, death toll tops 1,300 - Euronews.com
 - Sweden's Foreign Minister hardens tone on USA: 'I do not want to live in a world where there are great powers that do as they please' - Sveriges Radio
-- Booking satsar på AI och B2B i ny global division (Finwire News) - Aktiellt
 - Fler sport- och hd-kanaler när de nya sändningstillstånden för marknätet meddelas - Via TT
 - Global Series stort för Karlsson: ”Fantastiskt” - NHL.com
-- Forsberg om Global Series: “En oförglömlig upplevelse” - NHL.com
-- Byram, Kane saknas för Blackhawks inför Global Series - NHL.com
+- Kane hoppfull kring comeback under Global Series - NHL.com
 - Daly om OS, Global Series och World Cup: "Bra för alla" - NHL.com
+- Forsberg om Global Series: “En oförglömlig upplevelse” - NHL.com
 - Ögonblick vi minns från Global Series i Sverige - NHL.com
 
 ## Technology
@@ -63,13 +63,13 @@ _Updated: 2026-12-18 18:26_
 - Abozar Nasirahmadi, professor i digitalisering med inriktning mot jordbrukets teknologi - SLU
 - Excellenskluster för banbrytande teknik - Vinnova
 - Timnit Gebru - Right Livelihood
+- The unprecedented convergence of disruptive technologies is creating a new era for investing - Avanzabloggen
 - Skolelever med koncentrationsproblem uppskattar AI-stöd mest - Computer Sweden
 - Net Health NEXT 2026 Sets the Stage for AI-Powered, Human-Centered Care (PR Newswire) - Aktiellt
 - Hitachi Energy and EcoDataCenter join forces to fast-track development of sustainable high-voltage electrical infrastructure for data centers - Mynewsdesk
 - Källor: Deepseek värderas till 470 miljarder i ny runda - Omni – Alla nyheter. Alla perspektiv.
 - Stockholm Tech Show 2025: Atos and Microsoft Hackathon – A Collaboration for Future Innovation - Mynewsdesk
 - Allt mer forskning på att förstå ”maskinmedvetande” - Omni – Alla nyheter. Alla perspektiv.
-- Litar du på AI? Över hälften av användarna gör inte det - Computer Sweden
 
 ## Business
 
@@ -96,22 +96,25 @@ _Updated: 2026-12-18 18:26_
 
 ## Health
 
+- Svenaeus Fredrik. The hermeneutics of medicine and the phenomenology of health. Steps towards a philosophy of medical practice - Läkartidningen
 - Vi presenterar OpenAI för hälso- och sjukvård - OpenAI
-- NEKO HEALTH ÖPPNAR I NEW YORK OCH TAR DEN MEST VÄRDEFULLA TIMMEN INOM HÄLSOVÅRDEN TILL USA - PR Newswire
-- PATH – E-hälsa och hälsodata – Institutionen för kvinnors och barns hälsa - Uppsala universitet
-- Generative AI to revolutionize Preventive Medicine | Werlabs - Mynewsdesk
-- Så kan vi arbeta med klimat och miljö i hälso- och sjukvården - Läkartidningen
 - SIHI Sweden Konferens 2024 – Centrum för hälsa och hållbarhet - Uppsala universitet
+- Generative AI to revolutionize Preventive Medicine | Werlabs - Mynewsdesk
 - Vi presenterar HealthBench - OpenAI
+- Patientrapporterade utfallsmått bör användas mer i vården - Läkartidningen
 - Standarder för medicinskt innehåll hos Kantesti - Kantesti - AI Blood Test Analyzer
-- Kunskapsgrunden för kvaliteten på utbildningen behöver stärkas - Läkartidningen
+- NEKO HEALTH ÖPPNAR I NEW YORK OCH TAR DEN MEST VÄRDEFULLA TIMMEN INOM HÄLSOVÅRDEN TILL USA - PR Newswire
+- Så kan vi arbeta med klimat och miljö i hälso- och sjukvården - Läkartidningen
+- Så påverkar klimat­förändringar folkhälsan i Sverige och världen - Läkartidningen
 - Hormonspiral förbättrar livskvaliteten hos kvinnor med riklig mens - Mynewsdesk
+- Dags att uppdatera riktlinjerna för medicinsk cannabis i Sverige - Läkartidningen
+- Kunskapsgrunden för kvaliteten på utbildningen behöver stärkas - Läkartidningen
 
 ## Science
 
 - Kan science fiction rädda klimatet? - Forskning & Framsteg
-- NPOF förvandlar misstag till vetenskaplig oredlighet - Läkartidningen
 - Öppen vetenskap vid SLU - SLU
+- NPOF förvandlar misstag till vetenskaplig oredlighet - Läkartidningen
 - När praktisk problemlösning blir ett sätt att forska - Chalmers tekniska högskola
 - NESS activities for the public – Department of Earth Sciences - Uppsala universitet
 - Från vetenskaplig forskning till kommersialisering: Att utnyttja värdet av immateriella rättigheter inom innovation. - Vietnam.vn
@@ -121,14 +124,14 @@ _Updated: 2026-12-18 18:26_
 - Mot ett nytt meriteringssystem för öppen vetenskap - Umeå universitet
 - Kurs: Open Science in the Swedish Context 2026 - Svensk nationell datatjänst
 - Sherry Nakhaeizadeh - Uppsala universitet
-- En heldag för kvinnors hälsa i forskningen - Göteborgs universitet
 - Andrea del Valle - Karolinska Institutet
+- En heldag för kvinnors hälsa i forskningen - Göteborgs universitet
+- Konung Carl XVI Gustafs 50-årsfond för vetenskap, teknik och miljö - Kungahuset
 - Registrering av forskning baserad på nationella hälsoregister - Läkartidningen
 - ”Dagens peer review-system är inte värt att bevara” - Forskning & Framsteg
 - 5 myter om öppen vetenskap - Läkartidningen
 - SciLifeLab Science Summit; Cancer research: translating life science discoveries to clinical breakthroughs - Uppsala universitet
-- Forskning på uppfattningar om kunskapens förflutna, nutid och framtid - Stockholms universitet
-- Konung Carl XVI Gustafs 50-årsfond för vetenskap, teknik och miljö - Kungahuset
+- Mötet mellan konst och vetenskap i tidigmodern tid - Stockholms universitet
 
 ## Jordbruk
 
@@ -150,5 +153,5 @@ _Updated: 2026-12-18 18:26_
 - De gick från reko till eko - ST-tidningen
 - Klimatanpassning på gotländska gårdar - Länsstyrelsen
 - Visning av uppkomst efter direktsådd - Land.se
-- 2021-11-24 Håstadiusseminarium: Svensk sockerbetsodling – både hållbar och lönsam - Mynewsdesk
 - Agri Venture Sweden vill visa upp innovationer inom lantbruket - Land.se
+- Släktskapet mellan regenerativt, ekologiskt och andra berättelser om hållbart jordbruk - SLU
