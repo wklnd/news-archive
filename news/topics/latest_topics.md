@@ -1,27 +1,27 @@
 # Latest News - All Topics
 
-_Updated: 2026-12-18 00:58_
+_Updated: 2026-12-18 04:36_
 
 ## Top Stories
 
-- Thand Ringqvist om väljarflykten: Det var väntat - Västerbottens-Kuriren
-- Ja till att upphäva Trumps veto - SVT Nyheter
-- Stor insats i Linköping – maskin brinner - Sveriges Radio
-- Viaplay går emot familjens vilja – släpper dokumentär om Rönningemordet - Omni – Alla nyheter. Alla perspektiv.
-- Burnham vill avskaffa House of Lords - Göteborgs-Posten
-- Baltic Star är sålt – fartyget ska lämna Lunde hamn - Sveriges Radio
+- DN Direkt – Trump efter nedröstade vetot: Har inget att dölja - Dagens Nyheter
+- Thand Ringqvist om väljarflykten: Det var väntat - Göteborgs-Posten
+- Nämnde inte Sverige – men ordern var tydlig - Aftonbladet
+- Iran: Tankrar exploderade i Hormuz - Göteborgs-Posten
+- Tre lastbilar i krock – E6 avstängd - Sveriges Radio
+- Burnham vill ersätta ”House of Lords” med folkvald senat - SVT Nyheter
+- Brand i industribyggnad i Linköping - SVT Nyheter
+- En stillastående lastbil ger ett körfält blockerat på E4 - UNT
 - DN Direkt – Landsbygdsministern: Legalisera cannabis - Dagens Nyheter
-- Ispropp orsakade översvämning på camping: ”Chockad” - Dagens Nyheter
-- Snabbmatskedja drabbad av dataintrång - Corren
-- Man död i trafikolycka på E45 - Västerbottens-Kuriren
-- Fransk lag skrivs om: Sex inget krav i äktenskap - Göteborgs-Posten
+- Både hushåll och småföretag dukar under av de hutlösa elpriserna - Göteborgs-Posten
+- ANDREAS WESTERBERG: Skellefteå har inte råd med ett AI-fiasko - Norran
+- Zelenskyj tackar EU: ”Historiskt steg” – Sörjande samlas i Kiev efter nattens attack – över 20 dödade - SVT Nyheter
 - Därför enas inte FN om nästa chef efter Guterres - Göteborgs-Posten
 - Ukraina får öppna sista förhandlingarna med EU - Västerbottens-Kuriren
-- Zelenskyj tackar EU: ”Historiskt steg” – Sörjande samlas i Kiev efter nattens attack – över 20 dödade - SVT Nyheter
+- Pressad Trump-minister pekar ut Vita huset - DI
+- Regeringen lovar utbetalningar för höga elpriser i december - Jordbruksaktuellt
 - Högsta domstolen har meddelat dom som rör grov oredlighet mot borgenärer | Ekobrottsmyndigheten - Via TT
-- Elstödet beslutat – boende med gemensam el står utanför - Fastighetstidningen
-- Tandborstsäljaren berättar inifrån: ”Uppbyggt för att luras” - Dagens Nyheter
-- Torsten Jansson ger sig in i elprisdebatten - Bohusläningen
+- Lutnick vill inte att Huang åtalas – Nvidias aktie rusade - Omni – Alla nyheter. Alla perspektiv.
 - Åtta års jobb hackades med AI på tre veckor - Svenska Dagbladet
 - Ny AI uppges pussla ihop strimlade dokument - Omni – Alla nyheter. Alla perspektiv.
 
@@ -36,8 +36,8 @@ _Updated: 2026-12-18 00:58_
 - UNESCO statement on Ukraine - UNESCO
 - What failure of COP31 reveals about a divided world - BBC
 - “Healing Journey Thailand” – TAT Prepares Global Campaign to Position Thailand as a World-Class Healing Destination - Via TT
-- UNDP lanserar läromedel om global utveckling - United Nations Development Programme
 - Trump: USA helt emot global tillsyn av AI - DI
+- UNDP lanserar läromedel om global utveckling - United Nations Development Programme
 - Kvarnholmen Utveckling tecknar avtal med global hotelloperatör i Nacka - Cision News
 - Europe's record heatwave shifts east, death toll tops 1,300 - Euronews.com
 - Sweden's Foreign Minister hardens tone on USA: 'I do not want to live in a world where there are great powers that do as they please' - Sveriges Radio
@@ -48,41 +48,18 @@ _Updated: 2026-12-18 00:58_
 - Forsberg om Global Series: “En oförglömlig upplevelse” - NHL.com
 - Ögonblick vi minns från Global Series i Sverige - NHL.com
 
-## Technology
-
-- 7 sätt att använda AI i den fysiska världen - Computer Sweden
-- Senaste nytt om AI-förordningen och ändringar genom digital omnibus - Legal 500
-- Tech CEOs Expect Growth Surge in 2026 as AI Drives Revenues - Techarenan News
-- Kina utökar övervakning i realtid av invånarna - Omni – Alla nyheter. Alla perspektiv.
-- Vietnam och Sydkorea främjar samarbete inom utbildning av mänskliga resurser inom AI och halvledare. - Vietnam.vn
-- Data Centre Expo Sweden - Mynewsdesk
-- Smart Sprayer Study Confirms AI's Cost-Cutting Capabilities (PR Newswire) - Aktiellt
-- Öppet seminarium: Vem bestämmer? Mänskliga och maskinella bedömningar i krig - Försvarshögskolan
-- Victor Galaz: AI and Climate Change – the Good, the Bad, the Ugly - Institutet för framtidsstudier
-- AI Can Make Society Richer—If Politics Doesn’t Get in the Way - ekonomistas.se
-- Abozar Nasirahmadi, professor i digitalisering med inriktning mot jordbrukets teknologi - SLU
-- Excellenskluster för banbrytande teknik - Vinnova
-- Timnit Gebru - Right Livelihood
-- Skolelever med koncentrationsproblem uppskattar AI-stöd mest - Computer Sweden
-- Net Health NEXT 2026 Sets the Stage for AI-Powered, Human-Centered Care (PR Newswire) - Aktiellt
-- Hitachi Energy and EcoDataCenter join forces to fast-track development of sustainable high-voltage electrical infrastructure for data centers - Mynewsdesk
-- Källor: Deepseek värderas till 470 miljarder i ny runda - Omni – Alla nyheter. Alla perspektiv.
-- Stockholm Tech Show 2025: Atos and Microsoft Hackathon – A Collaboration for Future Innovation - Mynewsdesk
-- Allt mer forskning på att förstå ”maskinmedvetande” - Omni – Alla nyheter. Alla perspektiv.
-- Litar du på AI? Över hälften av användarna gör inte det - Computer Sweden
-
 ## Business
 
 - Lendo integrerar Kreddy under sitt varumärke – vässar erbjudandet som Sveriges största jämförelsetjänst för lån - Mynewsdesk
+- Airon tar in investering från Meanings Capital Partners för att accelerera utvecklingen av europeisk AI-infrastruktur - Mynewsdesk
 - 16 företag får utmärkelsen Sweden’s Best Managed Companies 2026 - Deloitte
 - Ukrainska borgmästare till finländska företag: Hjälp oss bygga upp landet - Yle
 - Vilken framtid arbetar du för? - EY
-- Airon tar in investering från Meanings Capital Partners för att accelerera utvecklingen av europeisk AI-infrastruktur - Mynewsdesk
-- Sambla Group stärker riskhanteringen med utnämningen av Thom Gustafsson till Chief Risk Officer - Mynewsdesk
+- Startupbolaget Abundry lanseras för att bygga intelligenslagret för energiomställningen - Mynewsdesk
 - 17 företag får utmärkelsen Sweden’s Best Managed Companies 2025 - Deloitte
 - Verkligt värde bortom tillväxtkurvorna – dags att omdefiniera framgång - EY
-- Startupbolaget Abundry lanseras för att bygga intelligenslagret för energiomställningen - Mynewsdesk
 - Ny hållbarhetsagenda inom EU – så förbereder du ditt företag - Deloitte
+- Sambla Group stärker riskhanteringen med utnämningen av Thom Gustafsson till Chief Risk Officer - Mynewsdesk
 - Sambla Group rekryterar Eveliina Hultén som Director of Product – stärker satsningen på att bli den trygga partnern för privatekonomi genom hela livet - Mynewsdesk
 - Sambla Group flyttar in i tidigare Spotifylokaler – ny techmiljö stärker tillväxtresan och framtida bankambitioner - Mynewsdesk
 - Sambla Group och Ikano Bank utökar samarbetet för att bredda tillgången till bostadsfinansiering - Mynewsdesk
@@ -92,7 +69,7 @@ _Updated: 2026-12-18 00:58_
 - Cormac Barry utsedd till ny styrelseordförande för Sambla Group - Mynewsdesk
 - ESS Group skänker pengar till UNHCR och uppmanar branschkollegorna att göra det samma - Mynewsdesk
 - Hans Skruvfors blir VD för Sambla Group - Mynewsdesk
-- Formue har ingått ett samarbete med BlackRock för att bredda sitt utbud av investeringsmöjligheter, erbjuda lägre kostnader och rusta sina kunder för en ny ekonomisk era - Mynewsdesk
+- Redpill Linpro och Berget AI inleder samarbete för suverän AI - Mynewsdesk
 
 ## Health
 
@@ -116,6 +93,7 @@ _Updated: 2026-12-18 00:58_
 - När praktisk problemlösning blir ett sätt att forska - Chalmers tekniska högskola
 - NESS activities for the public – Department of Earth Sciences - Uppsala universitet
 - Från vetenskaplig forskning till kommersialisering: Att utnyttja värdet av immateriella rättigheter inom innovation. - Vietnam.vn
+- Från AI till honungsbin – ForskarFredag väcker nyfikenhet hos unga - Mynewsdesk
 - Forskare: Skattepengar ska inte gå till oseriösa tester - Omni – Alla nyheter. Alla perspektiv.
 - Täta band mellan turism och forskning på Svalbard - SLU
 - Mot ett nytt meriteringssystem för öppen vetenskap - Umeå universitet
@@ -124,12 +102,11 @@ _Updated: 2026-12-18 00:58_
 - Sherry Nakhaeizadeh - Uppsala universitet
 - Andrea del Valle - Karolinska Institutet
 - En heldag för kvinnors hälsa i forskningen - Göteborgs universitet
-- Konung Carl XVI Gustafs 50-årsfond för vetenskap, teknik och miljö - Kungahuset
 - Registrering av forskning baserad på nationella hälsoregister - Läkartidningen
 - ”Dagens peer review-system är inte värt att bevara” - Forskning & Framsteg
 - 5 myter om öppen vetenskap - Läkartidningen
 - SciLifeLab Science Summit; Cancer research: translating life science discoveries to clinical breakthroughs - Uppsala universitet
-- Forskning på uppfattningar om kunskapens förflutna, nutid och framtid - Stockholms universitet
+- Konung Carl XVI Gustafs 50-årsfond för vetenskap, teknik och miljö - Kungahuset
 
 ## Jordbruk
 
