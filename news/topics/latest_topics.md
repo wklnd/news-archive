@@ -1,51 +1,51 @@
 # Latest News - All Topics
 
-_Updated: 2026-12-19 02:49_
+_Updated: 2026-12-19 08:47_
 
 ## Top Stories
 
-- Luigi Mangione döms för mord på vd i New York - SVT Nyheter
-- Olycka med flera bilar på E4 mot Arlanda - Sveriges Radio
-- Poliskällor: Kryptorån kopplas till läcka hos brittisk digitalbank - Dagens Nyheter
-- Häktas för terrorbrott efter Fagerstadådet - Svenska Dagbladet
+- Luigi Mangione döms till 35 års fängelse för mord på sjukförsäkrings-vd - Dagens Nyheter
+- Kinnunen (SD): ”Ingen indikation på att man har bestämt sig” – Senaste nytt om valet 2026 - SVT Nyheter
+- ”Elisabeth Thand Ringqvist ville alltid gå högerut” - Dagens Nyheter
+- Man död och tre skadade i Zaporizjza – Sörjande samlas i Kiev efter nattens attack – över 20 dödade - SVT Nyheter
+- Pontus bodde i en lastbil vid Chalmers – i fem år - Göteborgs-Posten
+- DN Direkt – Trump planerar möte med Kim Jong-Un - Dagens Nyheter
+- Just nu: Fordon stillastående på E4 – stopp i ett körfält - UNT
 - Trafikverket: Så ska du tänka i jultrafiken - Göteborgs-Posten
-- Tonårsflicka häktad efter skjutningen i Sätra - Gefle Dagblad
-- Läkare larmar om vårdkaos lagom till ”Kalle Anka” - Dagens Nyheter
-- Magdalena Andersson: V-ledningens krav gjorde att förhandlingarna kraschade - Dagens Nyheter
-- Trafiken påverkas av stillastående personbil på E4 – ett körfält blockerat - UNT
-- Vattenläcka i Tenhult – påverkar 3500 personer - SVT Nyheter
-- DN Direkt – Dödssiffran stiger efter explosioner i Serbien - Dagens Nyheter
-- Brandmän anlade dödsbränder – långa fängelsestraff - Göteborgs-Posten
-- Ryska i skolan och förbud mot regnbågsflaggor: Här är programmet som AfD vill genomföra - Altinget.se
-- Iran: Tankrar träffade av minor i Hormuz - Västerbottens-Kuriren
-- Professorns oro om Stegra: “Kasta goda pengar efter dåliga” - EFN
-- Ingrid ska fira jul i mörkret: ”Ett straff att bo i södra Sverige” - Dagens Nyheter
-- Säljstopp för Haribos julskum - Borås Tidning
-- Dataläcka hos Bianca Ingrossos Caia – varningen till kunderna - Expressen
+- Seriekrock på E4 mot Arlanda – en till sjukhus - SVT Nyheter
+- DN Direkt – Tonårsflicka häktas efter skjutning i Gävle - Dagens Nyheter
+- Direkt – Krisen i Mellanöstern – Iran: Tankrar träffade av minor i Hormuz - Dagens Nyheter
+- DN Direkt – Brandmän anlade dödsbränder – långa fängelsestraff - Dagens Nyheter
+- Soldat bettade på Maduros avsättning – döms - SVT Nyheter
+- Tyska parlamentet vill utreda förbud mot AFD - Corren
+- Hoppar av – och varnar för ”AI-Tjernobyl” - Aftonbladet
+- SD och L står inte bakom statlig investering i Stegra - Sveriges Radio
+- DEBATT: (S) i Kalmar län kräver åtgärder mot elpriserna - Västerviks-Tidningen
+- New York-börsen lyfter igen – optimism bland konsumenter - EFN
+- Lucka 19: Bli en hoppfull AI-amfetaminist - Svenska Dagbladet
 - Klart: Spelsuccén fortsätter – James Bond lever vidare i Malmö - Sydsvenskan
-- Pixel 11a råkar läcka ut. Bild från australisk butik avslöjar specifikationerna. - Feber
 
 ## World News
 
 - Frondell vinnare i Global Series – inför ögonen på sin farfar - NHL.com
 - Byram, Kane saknas för Blackhawks inför Global Series - NHL.com
-- För första gången är Vietnam värd för WAN-IFRA International AI Forum: Shaping the Future of Journalism in the Digital Age. - Vietnam.vn
 - Zetterlund tar rygg på vännen Stützle under Global Series - NHL.com
+- Kan Sheikh Hasina verkligen återvända till Bangladesh? - sydasien.se
 - Blackhawks fokuserar på sig själva inför Global Series - NHL.com
 - Sweden’s Global Reputation Remains Strong in a Turbulent World - Global Soft Power Index 2026 confirms Sweden’s stable and attractive international standing - NewsMachine AB
 - PRESS RELEASE: Global Finance Names The World’s 50 Safest Commercial Banks 2026 - Global Finance Magazine
 - What failure of COP31 reveals about a divided world - BBC
 - “Healing Journey Thailand” – TAT Prepares Global Campaign to Position Thailand as a World-Class Healing Destination - Via TT
-- Trump: USA helt emot global tillsyn av AI - Svenska Dagbladet
+- Kane hoppfull kring comeback under Global Series - NHL.com
 - Karolinska Universitetssjukhuset högt placerat i global rankning - Region Stockholm
 - Kvarnholmen Utveckling tecknar avtal med global hotelloperatör i Nacka - Cision News
 - UNDP lanserar läromedel om global utveckling - United Nations Development Programme
 - Europe's record heatwave shifts east, death toll tops 1,300 - Euronews.com
 - Sweden's Foreign Minister hardens tone on USA: 'I do not want to live in a world where there are great powers that do as they please' - Sveriges Radio
 - Global Series stort för Karlsson: ”Fantastiskt” - NHL.com
-- Kane hoppfull kring comeback under Global Series - NHL.com
 - Forsberg om Global Series: “En oförglömlig upplevelse” - NHL.com
 - Daly om OS, Global Series och World Cup: "Bra för alla" - NHL.com
+- Hurricanes mot Kraken i 2026 Global Series Finland - NHL.com
 - Ögonblick vi minns från Global Series i Sverige - NHL.com
 
 ## Technology
@@ -63,13 +63,13 @@ _Updated: 2026-12-19 02:49_
 - Abozar Nasirahmadi, professor i digitalisering med inriktning mot jordbrukets teknologi - SLU
 - Excellenskluster för banbrytande teknik - Vinnova
 - Timnit Gebru - Right Livelihood
+- The unprecedented convergence of disruptive technologies is creating a new era for investing - Avanzabloggen
 - Skolelever med koncentrationsproblem uppskattar AI-stöd mest - Computer Sweden
 - Net Health NEXT 2026 Sets the Stage for AI-Powered, Human-Centered Care (PR Newswire) - Aktiellt
 - Hitachi Energy and EcoDataCenter join forces to fast-track development of sustainable high-voltage electrical infrastructure for data centers - Mynewsdesk
 - Källor: Deepseek värderas till 470 miljarder i ny runda - Omni – Alla nyheter. Alla perspektiv.
 - Stockholm Tech Show 2025: Atos and Microsoft Hackathon – A Collaboration for Future Innovation - Mynewsdesk
 - Allt mer forskning på att förstå ”maskinmedvetande” - Omni – Alla nyheter. Alla perspektiv.
-- Litar du på AI? Över hälften av användarna gör inte det - Computer Sweden
 
 ## Business
 
@@ -118,8 +118,8 @@ _Updated: 2026-12-19 02:49_
 - NPOF förvandlar misstag till vetenskaplig oredlighet - Läkartidningen
 - När praktisk problemlösning blir ett sätt att forska - Chalmers tekniska högskola
 - NESS activities for the public – Department of Earth Sciences - Uppsala universitet
-- Från vetenskaplig forskning till kommersialisering: Att utnyttja värdet av immateriella rättigheter inom innovation. - Vietnam.vn
 - Från AI till honungsbin – ForskarFredag väcker nyfikenhet hos unga - Mynewsdesk
+- Hanois tekniska universitet och Rumänien främjar samarbete inom utbildning, forskning och innovation. - Vietnam.vn
 - Forskare: Skattepengar ska inte gå till oseriösa tester - Omni – Alla nyheter. Alla perspektiv.
 - Täta band mellan turism och forskning på Svalbard - SLU
 - Mot ett nytt meriteringssystem för öppen vetenskap - Umeå universitet
@@ -128,31 +128,31 @@ _Updated: 2026-12-19 02:49_
 - En heldag för kvinnors hälsa i forskningen - Göteborgs universitet
 - Andrea del Valle - Karolinska Institutet
 - Registrering av forskning baserad på nationella hälsoregister - Läkartidningen
+- Ny forskning ökar förståelsen för Titans plasmamiljö / New research advances our understanding of Titan’s plasma environment - Mynewsdesk
 - ”Dagens peer review-system är inte värt att bevara” - Forskning & Framsteg
 - 5 myter om öppen vetenskap - Läkartidningen
-- SciLifeLab Science Summit; Cancer research: translating life science discoveries to clinical breakthroughs - Uppsala universitet
 - Konung Carl XVI Gustafs 50-årsfond för vetenskap, teknik och miljö - Kungahuset
-- Mötet mellan konst och vetenskap i tidigmodern tid - Stockholms universitet
+- Nya medel föreslås till fyra strategiska forskningsområden vid Stockholms universitet - Stockholms universitet
 
 ## Jordbruk
 
 - Mer med mindre – för ett rådigt lantbruk - Länsstyrelsen
 - Lantbrukslogik – nu och i framtiden - SLU
 - Jord, kor och klimat - SLU
-- Producenterna slår larm om S-gruppens makt – här är alternativet från Sydkorea - Yle
-- Svenskt lantbruk – Ekonomi, strukturomvandling och självbild efter EU-inträdet - SLU
-- Framtidens jordbruk - European Commission
 - Odlingslandskapet - Naturvårdsverket
+- Producenterna slår larm om S-gruppens makt – här är alternativet från Sydkorea - Yle
+- Framtidens jordbruk - European Commission
+- Svenskt lantbruk – Ekonomi, strukturomvandling och självbild efter EU-inträdet - SLU
 - Jordbruket har en nyckelroll för att rädda klimatet - Land.se
 - Panelsamtal: Hållbart lantbruk i världen - FUF.se
+- Continental Farmers Group - jätten inom ukrainskt jordbruk - trotsar kriget - ATL
 - Brittiska bönder i massiv protest mot arvsskatten - Jordbruksaktuellt
 - Dubbel seger för CLAAS när JAGUAR 1200 och CEMOS AUTO CHOPPING belönas med i FARM MACHINE AWARDS. - Mynewsdesk
 - Bröderna Erik och Martin bygger ett grönskande lantbruk för framtiden - Dala-Demokraten
-- Här är världens största jordbruk - ATL
 - 5 fonder och ETF:er inom jordbruk att överväga - Morningstar
 - De gick från reko till eko - ST-tidningen
 - Klimatanpassning på gotländska gårdar - Länsstyrelsen
+- Här är världens största jordbruk - ATL
 - Visning av uppkomst efter direktsådd - Land.se
 - 2021-11-24 Håstadiusseminarium: Svensk sockerbetsodling – både hållbar och lönsam - Mynewsdesk
 - Agri Venture Sweden vill visa upp innovationer inom lantbruket - Land.se
-- Mistra Food Futures får fortsatt finansiering – forskning om ett hållbart och resilient livsmedelssystem - Mynewsdesk
