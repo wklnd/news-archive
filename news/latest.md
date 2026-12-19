@@ -1,24 +1,24 @@
 # Top News Headlines
 
-_Updated: 2026-12-19 10:34_
+_Updated: 2026-12-19 16:38_
 
-- Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO - Reuters
-- Who is the Brooklyn judge who released a 15-year-old suspect in the Jacky Liang murder case? - Fox News
-- House ethics panel refers Rep. Cory Mills for criminal investigation - NPR
-- Bessent seethes and makes a Mar-a-Lago visit after Lutnick blames him in Nvidia scandal - CNN
-- Judge Orders Trump Administration to Restore Billions in Grants to Blue States - The New York Times
-- What we know about a storm system brewing ahead of Christmas - The Washington Post
+- Luigi Mangione sentenced to 35 years in prison over killing of US healthcare executive - Euronews
+- Mike Waltz says if U.S. decides to intervene in Cuba, its people "will be far better for it" - CBS News
+- Trump presses South Korea on trade gap, troop costs at summit - Reuters
+- Secret Supreme Court Memo Shows Battle With Justice Dept. Over Dobbs Leak Inquiry - The New York Times
 - SFPD releases new details in off-duty federal officer’s fatal shooting of Olivia Kim Quinn - San Francisco Chronicle
-- US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster - BBC
-- Trump tells South Korean president US troops will be pulled unless trade deficit reduced - The Guardian
-- ‘We are Jacky’: Mourners pay tribute to Chinese immigrant chef fatally beaten in NYC subway attack - NBC News
-- Death toll at explosion-hit coal mine in eastern India rises to 42 - AP News
-- UK PM’s plan to scrap the House of Lords faces unusual palace response. What comes next? - CNN
-- Japan approves sweeping overhaul of its security policy - The Japan Times
-- Magnitude 7.2 earthquake strikes off northern Japan - Euronews.com
-- Nvidia offers new details of White House pressure campaign to reinstate CEO Jensen Huang - NBC News
-- U.S. Adds Dozens of Companies to Trade Blacklist - The New York Times
+- Soldier who wagered on Maduro raid acquitted on most charges - Politico
+- 17 states shrink amid Trump's immigration crackdown, the most since World War II - Axios
+- Vance tests 2028 message with young conservatives after Republican midterm losses - Reuters
+- 3 Kentucky inmates on work detail rescue family from burning home - CBS News
+- China pulls first screenings of ‘Dune: Part Three’ - Financial Times
+- 19 migrants dead after boat sinks off Italian island: "Small children lying lifeless on the beach" - CBS News
+- Retailers fear shopping disruption as France braces for pre-Christmas protests - CNN
+- Ukrainian Drones Reportedly Target Major Russian Helicopter Plant in Rostov-on-Don - The Moscow Times
+- Commerce Department blacklists dozens of foreign firms, including Megaspeed unit - The Hill
+- Column | 3 smart moves to copy from Warren Buffett’s $160 billion will - The Washington Post
 - Anthropic market cap tops $2 trillion as stock soars to record high - Yahoo Finance
-- Second Google engineer resigns publicly amid AI concerns - AP News
+- All kids want for Christmas … is a dumpling-shaped squishy - NPR
+- iOS 27.3’s redesigned Apple Health app requires newer iPhone model - 9to5Mac
 - Linux app support fixes one of the Googlebooks’ biggest problems - The Verge
-- Sam Altman Says Skydive Is the Next iPhone. I Tried It, and It's More Like the iPhone Duo - PCMag
+- 'Accidental hacker' took over Govee devices – could have controlled 37M of them - 9to5Mac
