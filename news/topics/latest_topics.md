@@ -1,29 +1,29 @@
 # Latest News - All Topics
 
-_Updated: 2026-12-19 15:29_
+_Updated: 2026-12-19 19:47_
 
 ## Top Stories
 
-- Stopp i tågtrafiken mellan Göteborg och Malmö – Senaste nytt om läget i jultrafiken – på vägarna, för tågen och flygen - SVT Nyheter
-- Christoffer dömdes till 28 års fängelse – benådas av regeringen - Dagens Nyheter
-- Misstänkt arbetsplatsolycka – man fick tungt föremål över sig - Sveriges Radio
-- Domen dröjer för Luigi Mangione i New York - Göteborgs-Posten
-- Flera döda i översvämning i Ecuador - Göteborgs-Posten
-- Tonåring släppts fri – begärdes häktad efter skjutning i Sätra - SVT Nyheter
-- Man attackerad i bostad - Göteborgs-Posten
-- DN Direkt – Mohamsson: Vill ha fördjupat samarbete med SD - Dagens Nyheter
-- Åklagaren: Rånarna i Tyresö var ute efter krypto - Västerbottens-Kuriren
+- Dousa: Ingen ny riktning i migrationspolitiken - Dagens Nyheter
+- Person till sjukhus efter arbetsplatsolycka - SVT Nyheter
+- Senaste nytt om läget i jultrafiken – på vägarna, för tågen och flygen - SVT Nyheter
 - Polisen varnar personer på läckta kryptolistor - SVT Nyheter
-- Nathan Shachar: Våldet i Israel vill undergräva regeringens legitimitet - Dagens Nyheter
-- Viktigast i veckan: Ukraina närmare EU – Tyskland utreder förbud mot AfD - Europaportalen
-- Soldat spelade på Maduros fall – döms - Västerbottens-Kuriren
-- DN Direkt – Dödssiffran stiger efter explosioner i Serbien - Dagens Nyheter
-- Värsta elpriset kan vara bakom oss - DI
-- Flytande datacenter på väg till Norge - Sydsvenskan
-- Svensk doldis: ”Inser att jag har ett stort ansvar” - Svenska Dagbladet
-- Johanna, 26, om personalflykten från Clas Ohlson: ”Domedagskänsla” - Aftonbladet
+- Så löser Danmark mat vid ett krig – saknas i Sverige - Göteborgs-Posten
+- Försvarsexpertens uppmaning till européerna: ”Slå ut bankomater och hissar i Moskva” - Dagens Nyheter
+- SMHI om julvädret: Grått och regnigt - Göteborgs-Posten
+- DN Direkt – Man attackerad i bostad – larm om försök till människorov - Dagens Nyheter
+- 19 december 08.42, Trafikolycka, Skellefteå - polisen.se
+- Tonåring frisläppt – begärdes häktad efter skjutning i Sätra - SVT Nyheter
+- Direkt – Krisen i Mellanöstern – Israel angriper mål i Libanon – trots vapenvila - Dagens Nyheter
+- Nu når frontens mest fruktade vapen Ukrainas näst största stad - Dagens Nyheter
+- Rumänien anklagar Ryssland för drönarattacker - Hufvudstadsbladet – HBL
+- Spaniens högergir: ”De vet inte vad en diktatur är” - Corren
+- Tre elbolag döms för vilseledande reklam - Svenska Dagbladet
+- Värsta elpriset kan vara bakom oss - Corren
+- Flytande datacenter på väg till Norge - TV4 Nyheterna
+- Fyrbodals företag behöver lägre elpriser nu - Bohusläningen
 - Efter över 5 miljoner sålda exemplar får 007 First Light en uppföljare - Sortir à Paris
-- Utvecklarna bakom PC-portningen av GTA 6 får krav på att upphöra när Take-Two skärper sina rättsliga krav - https://www.notebookcheck.se/Baerbara-datorer-laptops-tester-och-nyheter.69180.0.html
+- Läckage från Redmi Note 18 Pro Max avslöjar ett batteri på 10 080 mAh, 67 W laddning och vattentålighet enligt IP69K inför lanseringen den 22 december. - Vietnam.vn
 
 ## World News
 
@@ -50,16 +50,16 @@ _Updated: 2026-12-19 15:29_
 
 ## Technology
 
-- Senaste nytt om AI-förordningen och ändringar genom digital omnibus - Legal 500
 - 7 sätt att använda AI i den fysiska världen - Computer Sweden
-- Vietnam och Sydkorea främjar samarbete inom utbildning av mänskliga resurser inom AI och halvledare. - Vietnam.vn
+- Senaste nytt om AI-förordningen och ändringar genom digital omnibus - Legal 500
 - Tech CEOs Expect Growth Surge in 2026 as AI Drives Revenues - Techarenan News
 - Kina utökar övervakning i realtid av invånarna - Omni – Alla nyheter. Alla perspektiv.
+- Vietnam och Sydkorea främjar samarbete inom utbildning av mänskliga resurser inom AI och halvledare. - Vietnam.vn
 - Data Centre Expo Sweden - Mynewsdesk
+- Smart Sprayer Study Confirms AI's Cost-Cutting Capabilities (PR Newswire) - Aktiellt
 - Öppet seminarium: Vem bestämmer? Mänskliga och maskinella bedömningar i krig - Försvarshögskolan
 - Victor Galaz: AI and Climate Change – the Good, the Bad, the Ugly - Institutet för framtidsstudier
 - AI Can Make Society Richer—If Politics Doesn’t Get in the Way - ekonomistas.se
-- Smart Sprayer Study Confirms AI's Cost-Cutting Capabilities (PR Newswire) - Aktiellt
 - Abozar Nasirahmadi, professor i digitalisering med inriktning mot jordbrukets teknologi - SLU
 - Excellenskluster för banbrytande teknik - Vinnova
 - Timnit Gebru - Right Livelihood
@@ -73,16 +73,16 @@ _Updated: 2026-12-19 15:29_
 
 ## Business
 
-- Lendo integrerar Kreddy under sitt varumärke – vässar erbjudandet som Sveriges största jämförelsetjänst för lån - Mynewsdesk
-- Airon tar in investering från Meanings Capital Partners för att accelerera utvecklingen av europeisk AI-infrastruktur - Mynewsdesk
 - 16 företag får utmärkelsen Sweden’s Best Managed Companies 2026 - Deloitte
+- Lendo integrerar Kreddy under sitt varumärke – vässar erbjudandet som Sveriges största jämförelsetjänst för lån - Mynewsdesk
 - Ukrainska borgmästare till finländska företag: Hjälp oss bygga upp landet - Yle
 - Vilken framtid arbetar du för? - EY
-- Startupbolaget Abundry lanseras för att bygga intelligenslagret för energiomställningen - Mynewsdesk
+- Airon tar in investering från Meanings Capital Partners för att accelerera utvecklingen av europeisk AI-infrastruktur - Mynewsdesk
+- Sambla Group stärker riskhanteringen med utnämningen av Thom Gustafsson till Chief Risk Officer - Mynewsdesk
 - 17 företag får utmärkelsen Sweden’s Best Managed Companies 2025 - Deloitte
 - Verkligt värde bortom tillväxtkurvorna – dags att omdefiniera framgång - EY
+- Startupbolaget Abundry lanseras för att bygga intelligenslagret för energiomställningen - Mynewsdesk
 - Ny hållbarhetsagenda inom EU – så förbereder du ditt företag - Deloitte
-- Sambla Group stärker riskhanteringen med utnämningen av Thom Gustafsson till Chief Risk Officer - Mynewsdesk
 - Sambla Group rekryterar Eveliina Hultén som Director of Product – stärker satsningen på att bli den trygga partnern för privatekonomi genom hela livet - Mynewsdesk
 - Sambla Group flyttar in i tidigare Spotifylokaler – ny techmiljö stärker tillväxtresan och framtida bankambitioner - Mynewsdesk
 - Sambla Group och Ikano Bank utökar samarbetet för att bredda tillgången till bostadsfinansiering - Mynewsdesk
@@ -106,11 +106,11 @@ _Updated: 2026-12-19 15:29_
 - Patientrapporterade utfallsmått bör användas mer i vården - Läkartidningen
 - Standarder för medicinskt innehåll hos Kantesti - Kantesti - AI Blood Test Analyzer
 - Så kan vi arbeta med klimat och miljö i hälso- och sjukvården - Läkartidningen
-- Hälften av världens befolkning saknar tillgång till säker kirurgi - Läkartidningen
-- Hormonspiral förbättrar livskvaliteten hos kvinnor med riklig mens - Mynewsdesk
 - Så påverkar klimat­förändringar folkhälsan i Sverige och världen - Läkartidningen
+- Hormonspiral förbättrar livskvaliteten hos kvinnor med riklig mens - Mynewsdesk
 - Dags att uppdatera riktlinjerna för medicinsk cannabis i Sverige - Läkartidningen
 - Kunskapsgrunden för kvaliteten på utbildningen behöver stärkas - Läkartidningen
+- Förbättringskunskap behöver fortsatt tillämpas i sjukvården - Läkartidningen
 
 ## Science
 
@@ -138,16 +138,15 @@ _Updated: 2026-12-19 15:29_
 ## Jordbruk
 
 - Mer med mindre – för ett rådigt lantbruk - Länsstyrelsen
-- Sveriges förändrade lantbruk - SLU
 - Lantbrukslogik – nu och i framtiden - SLU
+- Jord, kor och klimat - SLU
 - Odlingslandskapet - Naturvårdsverket
 - Producenterna slår larm om S-gruppens makt – här är alternativet från Sydkorea - Yle
-- Jord, kor och klimat - SLU
 - Framtidens jordbruk - European Commission
+- Svenskt lantbruk – Ekonomi, strukturomvandling och självbild efter EU-inträdet - SLU
 - Jordbruket har en nyckelroll för att rädda klimatet - Land.se
 - Continental Farmers Group - jätten inom ukrainskt jordbruk - trotsar kriget - ATL
 - Brittiska bönder i massiv protest mot arvsskatten - Jordbruksaktuellt
-- Svenskt lantbruk – Ekonomi, strukturomvandling och självbild efter EU-inträdet - SLU
 - Dubbel seger för CLAAS när JAGUAR 1200 och CEMOS AUTO CHOPPING belönas med i FARM MACHINE AWARDS. - Mynewsdesk
 - Bröderna Erik och Martin bygger ett grönskande lantbruk för framtiden - Dala-Demokraten
 - 5 fonder och ETF:er inom jordbruk att överväga - Morningstar
@@ -155,5 +154,6 @@ _Updated: 2026-12-19 15:29_
 - Klimatanpassning på gotländska gårdar - Länsstyrelsen
 - Här är världens största jordbruk - ATL
 - Agri Venture Sweden vill visa upp innovationer inom lantbruket - Land.se
-- Visning av uppkomst efter direktsådd - Land.se
+- 2021-11-24 Håstadiusseminarium: Svensk sockerbetsodling – både hållbar och lönsam - Mynewsdesk
 - Släktskapet mellan regenerativt, ekologiskt och andra berättelser om hållbart jordbruk - SLU
+- Visning av uppkomst efter direktsådd - Land.se
