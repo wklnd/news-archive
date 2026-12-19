@@ -1,29 +1,29 @@
 # Latest News - All Topics
 
-_Updated: 2026-12-19 19:47_
+_Updated: 2026-12-19 23:35_
 
 ## Top Stories
 
-- Dousa: Ingen ny riktning i migrationspolitiken - Dagens Nyheter
-- Person till sjukhus efter arbetsplatsolycka - SVT Nyheter
-- Senaste nytt om läget i jultrafiken – på vägarna, för tågen och flygen - SVT Nyheter
+- Medieuppgifter: Ryssland bakom explosion i Serbien - Corren
+- DN Direkt – Nvidiastyrelsen: Därför återanställdes Huang - Dagens Nyheter
+- Tusentals demonstrerar mot Israels nya regering - Göteborgs-Posten
+- Brand i lägenhetshus i centrala Halmstad - Sveriges Radio
+- Epsteinfilerna: Teorierna flödar om vad Trump vill dölja - Dagens Nyheter
 - Polisen varnar personer på läckta kryptolistor - SVT Nyheter
-- Så löser Danmark mat vid ett krig – saknas i Sverige - Göteborgs-Posten
-- Försvarsexpertens uppmaning till européerna: ”Slå ut bankomater och hissar i Moskva” - Dagens Nyheter
-- SMHI om julvädret: Grått och regnigt - Göteborgs-Posten
-- DN Direkt – Man attackerad i bostad – larm om försök till människorov - Dagens Nyheter
-- 19 december 08.42, Trafikolycka, Skellefteå - polisen.se
+- SMHI om julvädret: Grått och regnigt - Västerbottens-Kuriren
+- Dousa: Ingen ny riktning i migrationspolitiken - Dagens Nyheter
+- Två stillastående personbilar på E4 – stopp i ett körfält - UNT
 - Tonåring frisläppt – begärdes häktad efter skjutning i Sätra - SVT Nyheter
-- Direkt – Krisen i Mellanöstern – Israel angriper mål i Libanon – trots vapenvila - Dagens Nyheter
 - Nu når frontens mest fruktade vapen Ukrainas näst största stad - Dagens Nyheter
-- Rumänien anklagar Ryssland för drönarattacker - Hufvudstadsbladet – HBL
-- Spaniens högergir: ”De vet inte vad en diktatur är” - Corren
-- Tre elbolag döms för vilseledande reklam - Svenska Dagbladet
+- Israel angriper mål i Libanon – trots vapenvila - Västerbottens-Kuriren
+- 60-årig kvinna död efter attack mot höghus – Senaste nytt om kriget i Ukraina - SVT Nyheter
+- Försvarsexpertens uppmaning till européerna: ”Slå ut bankomater och hissar i Moskva” - Dagens Nyheter
+- Elbolag fälls för vilseledande marknadsföring - Sveriges Radio
+- Ekonom: Det naturliga vore att låta Stegra gå i konkurs - Omni – Alla nyheter. Alla perspektiv.
 - Värsta elpriset kan vara bakom oss - Corren
-- Flytande datacenter på väg till Norge - TV4 Nyheterna
 - Fyrbodals företag behöver lägre elpriser nu - Bohusläningen
+- Axel Schylström är tillbaka efter utmattningen: ”Jag kraschade” - Aftonbladet
 - Efter över 5 miljoner sålda exemplar får 007 First Light en uppföljare - Sortir à Paris
-- Läckage från Redmi Note 18 Pro Max avslöjar ett batteri på 10 080 mAh, 67 W laddning och vattentålighet enligt IP69K inför lanseringen den 22 december. - Vietnam.vn
 
 ## World News
 
@@ -34,19 +34,19 @@ _Updated: 2026-12-19 19:47_
 - Kan Sheikh Hasina verkligen återvända till Bangladesh? - sydasien.se
 - Blackhawks fokuserar på sig själva inför Global Series - NHL.com
 - Sweden’s Global Reputation Remains Strong in a Turbulent World - Global Soft Power Index 2026 confirms Sweden’s stable and attractive international standing - NewsMachine AB
+- Välkommen till Global Dialogue Garden under Almedalsveckan 2026 - UNHCR - The UN Refugee Agency
 - PRESS RELEASE: Global Finance Names The World’s 50 Safest Commercial Banks 2026 - Global Finance Magazine
 - What failure of COP31 reveals about a divided world - BBC
 - “Healing Journey Thailand” – TAT Prepares Global Campaign to Position Thailand as a World-Class Healing Destination - Via TT
 - Karolinska Universitetssjukhuset högt placerat i global rankning - Region Stockholm
 - Kvarnholmen Utveckling tecknar avtal med global hotelloperatör i Nacka - Cision News
-- UNDP lanserar läromedel om global utveckling - United Nations Development Programme
 - Europe's record heatwave shifts east, death toll tops 1,300 - Euronews.com
 - Global Series stort för Karlsson: ”Fantastiskt” - NHL.com
 - Forsberg om Global Series: “En oförglömlig upplevelse” - NHL.com
 - Kane hoppfull kring comeback under Global Series - NHL.com
 - Daly om OS, Global Series och World Cup: "Bra för alla" - NHL.com
 - Hurricanes mot Kraken i 2026 Global Series Finland - NHL.com
-- Ögonblick vi minns från Global Series i Sverige - NHL.com
+- Senators mot Blackhawks i 2026 NHL Global Series Germany - NHL.com
 
 ## Technology
 
@@ -106,8 +106,9 @@ _Updated: 2026-12-19 19:47_
 - Patientrapporterade utfallsmått bör användas mer i vården - Läkartidningen
 - Standarder för medicinskt innehåll hos Kantesti - Kantesti - AI Blood Test Analyzer
 - Så kan vi arbeta med klimat och miljö i hälso- och sjukvården - Läkartidningen
-- Så påverkar klimat­förändringar folkhälsan i Sverige och världen - Läkartidningen
+- Hälften av världens befolkning saknar tillgång till säker kirurgi - Läkartidningen
 - Hormonspiral förbättrar livskvaliteten hos kvinnor med riklig mens - Mynewsdesk
+- Så påverkar klimat­förändringar folkhälsan i Sverige och världen - Läkartidningen
 - Dags att uppdatera riktlinjerna för medicinsk cannabis i Sverige - Läkartidningen
 - Kunskapsgrunden för kvaliteten på utbildningen behöver stärkas - Läkartidningen
 - Förbättringskunskap behöver fortsatt tillämpas i sjukvården - Läkartidningen
@@ -133,7 +134,7 @@ _Updated: 2026-12-19 19:47_
 - ”Dagens peer review-system är inte värt att bevara” - Forskning & Framsteg
 - 5 myter om öppen vetenskap - Läkartidningen
 - Konung Carl XVI Gustafs 50-årsfond för vetenskap, teknik och miljö - Kungahuset
-- SciLifeLab Science Summit; Cancer research: translating life science discoveries to clinical breakthroughs - Uppsala universitet
+- Science fiction i verkligheten - Forskning & Framsteg
 
 ## Jordbruk
 
