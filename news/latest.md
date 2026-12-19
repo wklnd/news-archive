@@ -1,24 +1,24 @@
 # Top News Headlines
 
-_Updated: 2026-12-19 16:38_
+_Updated: 2026-12-19 20:49_
 
-- Luigi Mangione sentenced to 35 years in prison over killing of US healthcare executive - Euronews
-- Mike Waltz says if U.S. decides to intervene in Cuba, its people "will be far better for it" - CBS News
-- Trump presses South Korea on trade gap, troop costs at summit - Reuters
-- Secret Supreme Court Memo Shows Battle With Justice Dept. Over Dobbs Leak Inquiry - The New York Times
-- SFPD releases new details in off-duty federal officer’s fatal shooting of Olivia Kim Quinn - San Francisco Chronicle
-- Soldier who wagered on Maduro raid acquitted on most charges - Politico
+- Brooks and Capehart the political consequences of Trump's Epstein files veto - PBS
 - 17 states shrink amid Trump's immigration crackdown, the most since World War II - Axios
-- Vance tests 2028 message with young conservatives after Republican midterm losses - Reuters
-- 3 Kentucky inmates on work detail rescue family from burning home - CBS News
-- China pulls first screenings of ‘Dune: Part Three’ - Financial Times
-- 19 migrants dead after boat sinks off Italian island: "Small children lying lifeless on the beach" - CBS News
-- Retailers fear shopping disruption as France braces for pre-Christmas protests - CNN
-- Ukrainian Drones Reportedly Target Major Russian Helicopter Plant in Rostov-on-Don - The Moscow Times
-- Commerce Department blacklists dozens of foreign firms, including Megaspeed unit - The Hill
+- Luigi Mangione sentenced to 35 years in prison over killing of US healthcare executive - Euronews.com
+- Putin’s Vast Overstatements About Russia’s Gains in Ukraine War - The New York Times
+- As in-laws take their property, these widows have no time to mourn - NPR
+- Congress passes first farm bill in eight years, updating subsidies for farmers - NPR
+- US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others - Al Jazeera
+- A year after ICE killings in Minneapolis shocked the US, justice remains elusive - The Guardian
+- Trump says he’ll meet with Kim Jong Un ‘sometime next year,’ threatens to pull troops from South Korea - NBC News
+- A coming storm system could impact preholiday travel: See a day-by-day forecast - The Washington Post
+- France deploys 70,000 police nationwide ahead of cost-of-living protests - Al Jazeera
+- Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti - The New York Times
+- U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions - The New York Times
+- Ukraine charges suspect for car bomb that killed military commander in Kyiv - CBS News
+- Nvidia board consulted US national security officials before Huang's return - Reuters
 - Column | 3 smart moves to copy from Warren Buffett’s $160 billion will - The Washington Post
-- Anthropic market cap tops $2 trillion as stock soars to record high - Yahoo Finance
-- All kids want for Christmas … is a dumpling-shaped squishy - NPR
-- iOS 27.3’s redesigned Apple Health app requires newer iPhone model - 9to5Mac
-- Linux app support fixes one of the Googlebooks’ biggest problems - The Verge
-- 'Accidental hacker' took over Govee devices – could have controlled 37M of them - 9to5Mac
+- Commerce Department blacklists dozens of foreign firms, including Megaspeed unit - The Hill
+- "AI Chernobyl": Inside the safety brain drain hitting OpenAI, Anthropic and Google - Axios
+- Are TV companies cheating on benchmarks? - The Verge
+- Moto Razr Flex pictured next to iPhone Duo, vivo S70 arrives, Week 51 in review - GSMArena.com news - GSMArena.com
