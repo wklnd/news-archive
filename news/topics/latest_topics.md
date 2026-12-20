@@ -1,35 +1,35 @@
 # Latest News - All Topics
 
-_Updated: 2026-12-19 23:35_
+_Updated: 2026-12-20 03:18_
 
 ## Top Stories
 
-- Medieuppgifter: Ryssland bakom explosion i Serbien - Corren
-- DN Direkt – Nvidiastyrelsen: Därför återanställdes Huang - Dagens Nyheter
-- Tusentals demonstrerar mot Israels nya regering - Göteborgs-Posten
+- DN Direkt – Kubas ledare om USA-hot: Helvetet väntar - Dagens Nyheter
+- Tusentals demonstrerar i Tel Aviv – Netanyahu: ”Stolt” - SVT Nyheter
+- SMHI om julvädret: ”Det låter skånskt” - Sydsvenskan
+- Medieuppgifter: Ryssland bakom explosion i Serbien - Västerbottens-Kuriren
 - Brand i lägenhetshus i centrala Halmstad - Sveriges Radio
-- Epsteinfilerna: Teorierna flödar om vad Trump vill dölja - Dagens Nyheter
-- Polisen varnar personer på läckta kryptolistor - SVT Nyheter
-- SMHI om julvädret: Grått och regnigt - Västerbottens-Kuriren
-- Dousa: Ingen ny riktning i migrationspolitiken - Dagens Nyheter
+- Melania går till rasande motangrepp - Expressen
+- Polisen skickar varnings-sms till kryptoinnehavare - Omni – Alla nyheter. Alla perspektiv.
 - Två stillastående personbilar på E4 – stopp i ett körfält - UNT
 - Tonåring frisläppt – begärdes häktad efter skjutning i Sätra - SVT Nyheter
-- Nu når frontens mest fruktade vapen Ukrainas näst största stad - Dagens Nyheter
+- Dousa: Ingen ny riktning i migrationspolitiken - Dagens Nyheter
 - Israel angriper mål i Libanon – trots vapenvila - Västerbottens-Kuriren
-- 60-årig kvinna död efter attack mot höghus – Senaste nytt om kriget i Ukraina - SVT Nyheter
-- Försvarsexpertens uppmaning till européerna: ”Slå ut bankomater och hissar i Moskva” - Dagens Nyheter
-- Elbolag fälls för vilseledande marknadsföring - Sveriges Radio
-- Ekonom: Det naturliga vore att låta Stegra gå i konkurs - Omni – Alla nyheter. Alla perspektiv.
-- Värsta elpriset kan vara bakom oss - Corren
+- Fransk polis skingrar demonstranter i Paris - Västerbottens-Kuriren
+- Huthirörelsen: Minst 10 döda i saudiska attacker – Senaste nytt om kriget mellan Iran, USA och Israel - SVT Nyheter
+- Rumänien anklagar Ryssland för drönarattacker - Hufvudstadsbladet – HBL
+- Staten in i Stegra sågas: ”Svårt att förstå” - Svenska Dagbladet
+- Elpriserna kan ha nått vinterns topp - Kvartal
 - Fyrbodals företag behöver lägre elpriser nu - Bohusläningen
+- New York-börsen lyfter igen – optimism bland konsumenter - EFN
 - Axel Schylström är tillbaka efter utmattningen: ”Jag kraschade” - Aftonbladet
 - Efter över 5 miljoner sålda exemplar får 007 First Light en uppföljare - Sortir à Paris
 
 ## World News
 
 - Frondell vinnare i Global Series – inför ögonen på sin farfar - NHL.com
-- Zetterlund tar rygg på vännen Stützle under Global Series - NHL.com
 - Byram, Kane saknas för Blackhawks inför Global Series - NHL.com
+- Zetterlund tar rygg på vännen Stützle under Global Series - NHL.com
 - För första gången är Vietnam värd för WAN-IFRA International AI Forum: Shaping the Future of Journalism in the Digital Age. - Vietnam.vn
 - Kan Sheikh Hasina verkligen återvända till Bangladesh? - sydasien.se
 - Blackhawks fokuserar på sig själva inför Global Series - NHL.com
@@ -37,10 +37,10 @@ _Updated: 2026-12-19 23:35_
 - Välkommen till Global Dialogue Garden under Almedalsveckan 2026 - UNHCR - The UN Refugee Agency
 - PRESS RELEASE: Global Finance Names The World’s 50 Safest Commercial Banks 2026 - Global Finance Magazine
 - What failure of COP31 reveals about a divided world - BBC
+- Samsung Galaxy S26 Ultra utsedd till “Best in Show” vid Global Mobile Awards på Mobile World Congress 2026 - samsung.com
 - “Healing Journey Thailand” – TAT Prepares Global Campaign to Position Thailand as a World-Class Healing Destination - Via TT
 - Karolinska Universitetssjukhuset högt placerat i global rankning - Region Stockholm
 - Kvarnholmen Utveckling tecknar avtal med global hotelloperatör i Nacka - Cision News
-- Europe's record heatwave shifts east, death toll tops 1,300 - Euronews.com
 - Global Series stort för Karlsson: ”Fantastiskt” - NHL.com
 - Forsberg om Global Series: “En oförglömlig upplevelse” - NHL.com
 - Kane hoppfull kring comeback under Global Series - NHL.com
@@ -118,13 +118,13 @@ _Updated: 2026-12-19 23:35_
 - Kan science fiction rädda klimatet? - Forskning & Framsteg
 - Öppen vetenskap vid SLU - SLU
 - NPOF förvandlar misstag till vetenskaplig oredlighet - Läkartidningen
-- När praktisk problemlösning blir ett sätt att forska - Chalmers tekniska högskola
 - NESS activities for the public – Department of Earth Sciences - Uppsala universitet
 - Från AI till honungsbin – ForskarFredag väcker nyfikenhet hos unga - Mynewsdesk
 - Hanois tekniska universitet och Rumänien främjar samarbete inom utbildning, forskning och innovation. - Vietnam.vn
 - Forskare: Skattepengar ska inte gå till oseriösa tester - Omni – Alla nyheter. Alla perspektiv.
 - Täta band mellan turism och forskning på Svalbard - SLU
 - Mot ett nytt meriteringssystem för öppen vetenskap - Umeå universitet
+- När praktisk problemlösning blir ett sätt att forska - Chalmers tekniska högskola
 - Kurs: Open Science in the Swedish Context 2026 - Svensk nationell datatjänst
 - Sherry Nakhaeizadeh - Uppsala universitet
 - En heldag för kvinnors hälsa i forskningen - Göteborgs universitet
@@ -134,7 +134,7 @@ _Updated: 2026-12-19 23:35_
 - ”Dagens peer review-system är inte värt att bevara” - Forskning & Framsteg
 - 5 myter om öppen vetenskap - Läkartidningen
 - Konung Carl XVI Gustafs 50-årsfond för vetenskap, teknik och miljö - Kungahuset
-- Science fiction i verkligheten - Forskning & Framsteg
+- Mötet mellan konst och vetenskap i tidigmodern tid - Stockholms universitet
 
 ## Jordbruk
 
