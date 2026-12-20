@@ -1,24 +1,24 @@
 # Top News Headlines
 
-_Updated: 2026-12-20 20:49_
+_Updated: 2026-12-21 00:49_
 
-- JD Vance Is Jeered During Speech at Conservative Conference - The New York Times
-- Huge storm threatening Christmas travel on US East Coast: What to know - Al Jazeera
-- Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent - Reuters
-- Senate burns the midnight oil in last gasp of 119th Congress - NPR
-- Destroyed Serbian TNT Maker Was Among Russia’s Potential Targets - Bloomberg
-- Diplomats sounded alarms months before Commerce added suspect firm to official chip smuggling blacklist - CBS News
-- Defense bill fails to advance despite a six-decade streak of passage in Congress - AP News
-- Haley Stevens says she would consider working for Trump despite being a Democrat - The Guardian
-- Senator-elect Adam Hamilton on "knocking holes in the darkness" - CBS News
+- A storm sweeping the country could disrupt Christmas travel - CNN
+- Tim Scott says he’s unsure Howard Lutnick gave ‘the whole truth’ at hearing on chip diversion to China - NBC News
+- Israel’s prime minister condemns anti-government protest that turned violent - AP News
+- U.S. spy powers set for temporary extension, but defense bill fails to advance - NBC News
+- Hezbollah supporters stream into Beirut for anti-government protest - NPR
+- Vance calls out hecklers at conservative event, lambastes illegal immigrants, corporate America - CNBC
+- US defense spending bill stalls in Senate, leaving it for Democratic-controlled Congress - Reuters
+- Trump claims US report on election fraud and foreign interference submitted - The Guardian
+- Senate confirms more than 100 Trump nominees in one of the Republican majority's final acts - AP News
 - New details emerge after off-duty CBP agent fatally shot teacher in ‘road rage’ case - The Independent
-- Hezbollah rallies near government HQ as Lebanon power struggle intensifies - Al Jazeera
-- New Ukrainian Strikes Halt Transport Across Crimean Bridge, Kyiv Says - The Moscow Times
+- Ukraine Launches Fresh Strikes on Key Crimean Bridge - The New York Times
 - Iran orders government shutdown on Tuesday to save energy as U.S. sanctions tighten - CBS News
-- Pope welcomes Christmas ceasefire in Ukraine, Cuba prisoner release in pre-holiday address - Fox News
-- Chips Export Controls Pass Senate, Head to House for Votes - Bloomberg
-- What time will SpaceX launch Starship Flight 16 double landing test on Dec. 20? (Full timeline) - Space
-- WellSky locks customers out of some healthcare platforms after detecting 'suspicious activity' - Business Insider
-- OpenAI faces harsher demands from lenders as doubts about its future grow - Financial Times
-- The security nightmare hiding inside OpenAI's Skydive - Axios
-- Top Stories: iOS 27.3 Released, iOS 27.4 Beta, Apple Watch Redesigns, and More - MacRumors
+- Pakistan says four nationals killed in Iran - Reuters
+- Serbia seeks international help investigating factory blast amid reports of Russian involvement - CNN
+- Senate approves AI chip export control bills amid Nvidia scandal, sends to House - CNBC
+- SpaceX Starship Flight 16 live updates: Starship launch now set for Dec. 21 after abort - Space
+- The Forbes 2027 Watch Guide - Forbes
+- 'Holiday lights after all': Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness - Yahoo Finance
+- SVT-AV2 Available For Testing As First Open-Source AV2 Encoder - Phoronix
+- Google launches Gemini Helium AI model that can cut coding costs - CNBC
