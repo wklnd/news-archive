@@ -1,37 +1,38 @@
 # Latest News - All Topics
 
-_Updated: 2026-12-20 15:39_
+_Updated: 2026-12-20 20:43_
 
 ## Top Stories
 
-- Trump: Vi har lämnat in en rapport om valfusk - Hufvudstadsbladet – HBL
-- Statsministern i sitt jultal: ”En svår tid” - Göteborgs-Posten
-- DN Direkt – Många inblandade i våldsamt slagsmål på Hisingen i natt - Dagens Nyheter
 - Man död i arbetsplatsolycka utanför Växjö efter olycka med höbal - SVT Nyheter
-- Medieuppgifter: Ryssland bakom explosion i Serbien - Hufvudstadsbladet – HBL
-- Skådespelaren Anna Dahlén: Så lyckas du som tomte - Sveriges Radio
-- Privat klinik kastas ut – ägaren betalade patientavgifter från eget konto - Dagens Nyheter
-- Rikspolischefen: Lyckats reducera gängen kraftigt - Svenska Epoch Times
+- DN Direkt – Politiker ”mejlbombas” om elskatten - Dagens Nyheter
+- Frälsningsarméns julfest samlade 300 utsatta barnfamiljer - Sveriges Radio
+- Smygstart på jultrafiken genom Falun – ”Ville ha några extra skiddagar” - SVT Nyheter
+- ”AFD har förstått något om östtyskarna” - Svenska Dagbladet
+- Lastbil brinner på E4 – delar av vägen avstängd - Omni – Alla nyheter. Alla perspektiv.
+- DN Direkt – Dadgostar i jultal: Vi krävde respekt av C - Dagens Nyheter
+- Rusning efter covidtest – slut på många apotek - Corren
+- Tre allvarligt skadade i storbråk i Göteborg - Göteborgs-Posten
 - Just nu: Ett körfält blockerat på grund av en stillastående personbil på E4 - UNT
-- Just nu: Varning för rådjur på vägen på E18 - UNT
-- Så rekryterar Ryssland fattiga afrikaner till fronten i Ukraina - Dagens Nyheter
+- Bästa skidsäsongen på tio år hotas av Hizbollah - Dagens Nyheter
+- Medieuppgifter: Ryssland bakom explosion i Serbien - Göteborgs-Posten
 - Ny attack mot Krimbron – ”200 projektiler” - Hufvudstadsbladet – HBL
-- Våldsam protest i Israel – över 40 poliser skadade - Västerbottens-Kuriren
-- Dödstalet stiger i Gaza: ”Ignorerar vapenvilan” - Corren
+- Våldsam protest i Israel – över 40 poliser skadade - Corren
+- ”Dagens elstöd är långt ifrån tillräckligt för Helsingborgs och Skånes behov.” - HD
 - Ekonom: Det naturliga vore att låta Stegra gå i konkurs - Omni – Alla nyheter. Alla perspektiv.
-- Energimarknadsinspektionen granskar Dala Energi om fasta avgifter - Sveriges Radio
-- Unga julshoppar – för pengar de inte har: ”Vill inte snåla” - Expressen
-- Tre elbolag döms för vilseledande reklam - Sydsvenskan
-- Förbluffade forskare: Ett av världens märkligaste djur har haft en stor hemlighet - Illustrerad Vetenskap
-- Utvecklarna bakom PC-portningen av GTA 6 får krav på att upphöra när Take-Two skärper sina rättsliga krav - https://www.notebookcheck.se/Baerbara-datorer-laptops-tester-och-nyheter.69180.0.html
+- Volvo krisar: Så påverkas underleverantören i Åmål - Provinstidningen Dalsland
+- Över 100 sajter kapade – kortet stjäls medan du betalar - Dagens PS
+- (+) Sensationella fyndet chockar rymdforskare: ”Hela rummet grät” - Aftonbladet
+- IO Interactive bekräftar en uppföljare till 007 First Light - Varvat
 
 ## World News
 
+- Frondell, Blackhawks stärkta av Global Series - NHL.com
 - Frondell vinnare i Global Series – inför ögonen på sin farfar - NHL.com
 - Byram, Kane saknas för Blackhawks inför Global Series - NHL.com
-- Zetterlund tar rygg på vännen Stützle under Global Series - NHL.com
 - För första gången är Vietnam värd för WAN-IFRA International AI Forum: Shaping the Future of Journalism in the Digital Age. - Vietnam.vn
 - Kan Sheikh Hasina verkligen återvända till Bangladesh? - sydasien.se
+- Zetterlund tar rygg på vännen Stützle under Global Series - NHL.com
 - Sweden’s Global Reputation Remains Strong in a Turbulent World - Global Soft Power Index 2026 confirms Sweden’s stable and attractive international standing - NewsMachine AB
 - Välkommen till Global Dialogue Garden under Almedalsveckan 2026 - UNHCR - The UN Refugee Agency
 - PRESS RELEASE: Global Finance Names The World’s 50 Safest Commercial Banks 2026 - Global Finance Magazine
@@ -40,13 +41,12 @@ _Updated: 2026-12-20 15:39_
 - Global health challenges in focus when WHO Regional Director for Europe visited Uppsala University - Uppsala universitet
 - “Healing Journey Thailand” – TAT Prepares Global Campaign to Position Thailand as a World-Class Healing Destination - Via TT
 - Karolinska Universitetssjukhuset högt placerat i global rankning - Region Stockholm
-- Kvarnholmen Utveckling tecknar avtal med global hotelloperatör i Nacka - Cision News
 - Global Series stort för Karlsson: ”Fantastiskt” - NHL.com
 - Forsberg om Global Series: “En oförglömlig upplevelse” - NHL.com
 - Kane hoppfull kring comeback under Global Series - NHL.com
 - Daly om OS, Global Series och World Cup: "Bra för alla" - NHL.com
+- Zetterlund om Global Series: ”Kommit ihop som grupp” - NHL.com
 - Hurricanes mot Kraken i 2026 Global Series Finland - NHL.com
-- Senators mot Blackhawks i 2026 NHL Global Series Germany - NHL.com
 
 ## Technology
 
@@ -73,16 +73,15 @@ _Updated: 2026-12-20 15:39_
 
 ## Business
 
-- 16 företag får utmärkelsen Sweden’s Best Managed Companies 2026 - Deloitte
-- Framtidens värdeskapande kräver resiliens - EY
 - Lendo integrerar Kreddy under sitt varumärke – vässar erbjudandet som Sveriges största jämförelsetjänst för lån - Mynewsdesk
-- Ukrainska borgmästare till finländska företag: Hjälp oss bygga upp landet - Yle
 - Airon tar in investering från Meanings Capital Partners för att accelerera utvecklingen av europeisk AI-infrastruktur - Mynewsdesk
-- Sambla Group stärker riskhanteringen med utnämningen av Thom Gustafsson till Chief Risk Officer - Mynewsdesk
-- 17 företag får utmärkelsen Sweden’s Best Managed Companies 2025 - Deloitte
+- 16 företag får utmärkelsen Sweden’s Best Managed Companies 2026 - Deloitte
+- Ukrainska borgmästare till finländska företag: Hjälp oss bygga upp landet - Yle
 - Verkligt värde bortom tillväxtkurvorna – dags att omdefiniera framgång - EY
 - Startupbolaget Abundry lanseras för att bygga intelligenslagret för energiomställningen - Mynewsdesk
+- 17 företag får utmärkelsen Sweden’s Best Managed Companies 2025 - Deloitte
 - Ny hållbarhetsagenda inom EU – så förbereder du ditt företag - Deloitte
+- Sambla Group stärker riskhanteringen med utnämningen av Thom Gustafsson till Chief Risk Officer - Mynewsdesk
 - Sambla Group rekryterar Eveliina Hultén som Director of Product – stärker satsningen på att bli den trygga partnern för privatekonomi genom hela livet - Mynewsdesk
 - Sambla Group flyttar in i tidigare Spotifylokaler – ny techmiljö stärker tillväxtresan och framtida bankambitioner - Mynewsdesk
 - Sambla Group och Ikano Bank utökar samarbetet för att bredda tillgången till bostadsfinansiering - Mynewsdesk
@@ -93,18 +92,20 @@ _Updated: 2026-12-20 15:39_
 - ESS Group skänker pengar till UNHCR och uppmanar branschkollegorna att göra det samma - Mynewsdesk
 - Hans Skruvfors blir VD för Sambla Group - Mynewsdesk
 - Redpill Linpro och Berget AI inleder samarbete för suverän AI - Mynewsdesk
+- Formue har ingått ett samarbete med BlackRock för att bredda sitt utbud av investeringsmöjligheter, erbjuda lägre kostnader och rusta sina kunder för en ny ekonomisk era - Mynewsdesk
 
 ## Health
 
 - Svenaeus Fredrik. The hermeneutics of medicine and the phenomenology of health. Steps towards a philosophy of medical practice - Läkartidningen
 - Vi presenterar OpenAI för hälso- och sjukvård - OpenAI
 - NEKO HEALTH ÖPPNAR I NEW YORK OCH TAR DEN MEST VÄRDEFULLA TIMMEN INOM HÄLSOVÅRDEN TILL USA - PR Newswire
-- PATH – E-hälsa och hälsodata – Institutionen för kvinnors och barns hälsa - Uppsala universitet
-- Generative AI to revolutionize Preventive Medicine | Werlabs - Mynewsdesk
 - SIHI Sweden Konferens 2024 – Centrum för hälsa och hållbarhet - Uppsala universitet
+- Generative AI to revolutionize Preventive Medicine | Werlabs - Mynewsdesk
+- “He went back into the closet” - The Nordic Co-operation
+- PATH – E-hälsa och hälsodata – Institutionen för kvinnors och barns hälsa - Uppsala universitet
 - Vi presenterar HealthBench - OpenAI
-- Patientrapporterade utfallsmått bör användas mer i vården - Läkartidningen
 - Standarder för medicinskt innehåll hos Kantesti - Kantesti - AI Blood Test Analyzer
+- Patientrapporterade utfallsmått bör användas mer i vården - Läkartidningen
 - Så kan vi arbeta med klimat och miljö i hälso- och sjukvården - Läkartidningen
 - Hälften av världens befolkning saknar tillgång till säker kirurgi - Läkartidningen
 - Hormonspiral förbättrar livskvaliteten hos kvinnor med riklig mens - Mynewsdesk
@@ -116,25 +117,25 @@ _Updated: 2026-12-20 15:39_
 ## Science
 
 - Kan science fiction rädda klimatet? - Forskning & Framsteg
-- Öppen vetenskap vid SLU - SLU
 - NPOF förvandlar misstag till vetenskaplig oredlighet - Läkartidningen
+- Öppen vetenskap vid SLU - SLU
+- När praktisk problemlösning blir ett sätt att forska - Chalmers tekniska högskola
 - NESS activities for the public – Department of Earth Sciences - Uppsala universitet
 - Från AI till honungsbin – ForskarFredag väcker nyfikenhet hos unga - Mynewsdesk
-- Hanois tekniska universitet och Rumänien främjar samarbete inom utbildning, forskning och innovation. - Vietnam.vn
 - Forskare: Skattepengar ska inte gå till oseriösa tester - Omni – Alla nyheter. Alla perspektiv.
+- Hanois tekniska universitet och Rumänien främjar samarbete inom utbildning, forskning och innovation. - Vietnam.vn
 - Täta band mellan turism och forskning på Svalbard - SLU
 - Mot ett nytt meriteringssystem för öppen vetenskap - Umeå universitet
-- När praktisk problemlösning blir ett sätt att forska - Chalmers tekniska högskola
 - Kurs: Open Science in the Swedish Context 2026 - Svensk nationell datatjänst
 - Sherry Nakhaeizadeh - Uppsala universitet
-- En heldag för kvinnors hälsa i forskningen - Göteborgs universitet
 - Andrea del Valle - Karolinska Institutet
+- En heldag för kvinnors hälsa i forskningen - Göteborgs universitet
 - Registrering av forskning baserad på nationella hälsoregister - Läkartidningen
-- Ny forskning ökar förståelsen för Titans plasmamiljö / New research advances our understanding of Titan’s plasma environment - Mynewsdesk
 - ”Dagens peer review-system är inte värt att bevara” - Forskning & Framsteg
+- Ny forskning ökar förståelsen för Titans plasmamiljö / New research advances our understanding of Titan’s plasma environment - Mynewsdesk
 - 5 myter om öppen vetenskap - Läkartidningen
-- Konung Carl XVI Gustafs 50-årsfond för vetenskap, teknik och miljö - Kungahuset
-- Science fiction i verkligheten - Forskning & Framsteg
+- Sverige siktar mot världstoppen - 45 projekt inleder satsning på framtidens teknik - Vinnova
+- Mötet mellan konst och vetenskap i tidigmodern tid - Stockholms universitet
 
 ## Jordbruk
 
