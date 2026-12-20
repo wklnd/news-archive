@@ -1,46 +1,46 @@
 # Latest News - All Topics
 
-_Updated: 2026-12-20 03:18_
+_Updated: 2026-12-20 08:55_
 
 ## Top Stories
 
-- DN Direkt – Kubas ledare om USA-hot: Helvetet väntar - Dagens Nyheter
-- Tusentals demonstrerar i Tel Aviv – Netanyahu: ”Stolt” - SVT Nyheter
-- SMHI om julvädret: ”Det låter skånskt” - Sydsvenskan
-- Medieuppgifter: Ryssland bakom explosion i Serbien - Västerbottens-Kuriren
-- Brand i lägenhetshus i centrala Halmstad - Sveriges Radio
-- Melania går till rasande motangrepp - Expressen
-- Polisen skickar varnings-sms till kryptoinnehavare - Omni – Alla nyheter. Alla perspektiv.
+- Stora demonstrationer i Israel mot nya regeringen - Göteborgs-Posten
+- DN Direkt – Många inblandade i våldsamt slagsmål på Hisingen i natt - Dagens Nyheter
+- Smällen för Andersson: ”Dramatiskt tapp” - Svenska Dagbladet
+- Kubas ledare om USA-hot: Helvetet väntar - Västerbottens-Kuriren
+- Så rekryterar Ryssland fattiga afrikaner till fronten i Ukraina - Dagens Nyheter
+- Här kan du räkna med en vit jul - Sveriges Radio
+- Misstänkt mordförsök i Vara – stickskadad man till sjukhus - SVT Nyheter
+- Naturjulkalendern 2026: Maya Eriksson - Natursidan
 - Två stillastående personbilar på E4 – stopp i ett körfält - UNT
-- Tonåring frisläppt – begärdes häktad efter skjutning i Sätra - SVT Nyheter
-- Dousa: Ingen ny riktning i migrationspolitiken - Dagens Nyheter
-- Israel angriper mål i Libanon – trots vapenvila - Västerbottens-Kuriren
-- Fransk polis skingrar demonstranter i Paris - Västerbottens-Kuriren
-- Huthirörelsen: Minst 10 döda i saudiska attacker – Senaste nytt om kriget mellan Iran, USA och Israel - SVT Nyheter
-- Rumänien anklagar Ryssland för drönarattacker - Hufvudstadsbladet – HBL
-- Staten in i Stegra sågas: ”Svårt att förstå” - Svenska Dagbladet
+- 20 december 07.20, Sammanfattning natt, Södermanlands län - polisen.se
+- Krismöten i FN – har ingen ny ledare - Göteborgs-Posten
+- USA:s underrättelsetjänst: Ryssland bakom explosionen i Serbien - SVT Nyheter
+- Dödssiffran stiger i Gaza - Västerbottens-Kuriren
+- Ny attack mot Krimbron – ”200 projektiler” - Västerbottens-Kuriren
+- DEBATT: Pausad effektavgift löser inte huvudfrågan om elnätspriset - Dala-Demokraten
 - Elpriserna kan ha nått vinterns topp - Kvartal
+- Ekonom: Det naturliga vore att låta Stegra gå i konkurs - Omni – Alla nyheter. Alla perspektiv.
 - Fyrbodals företag behöver lägre elpriser nu - Bohusläningen
-- New York-börsen lyfter igen – optimism bland konsumenter - EFN
+- Iran förbjuder GTA 6 - Sveriges Radio
 - Axel Schylström är tillbaka efter utmattningen: ”Jag kraschade” - Aftonbladet
-- Efter över 5 miljoner sålda exemplar får 007 First Light en uppföljare - Sortir à Paris
 
 ## World News
 
 - Frondell vinnare i Global Series – inför ögonen på sin farfar - NHL.com
 - Byram, Kane saknas för Blackhawks inför Global Series - NHL.com
 - Zetterlund tar rygg på vännen Stützle under Global Series - NHL.com
-- För första gången är Vietnam värd för WAN-IFRA International AI Forum: Shaping the Future of Journalism in the Digital Age. - Vietnam.vn
 - Kan Sheikh Hasina verkligen återvända till Bangladesh? - sydasien.se
-- Blackhawks fokuserar på sig själva inför Global Series - NHL.com
 - Sweden’s Global Reputation Remains Strong in a Turbulent World - Global Soft Power Index 2026 confirms Sweden’s stable and attractive international standing - NewsMachine AB
 - Välkommen till Global Dialogue Garden under Almedalsveckan 2026 - UNHCR - The UN Refugee Agency
 - PRESS RELEASE: Global Finance Names The World’s 50 Safest Commercial Banks 2026 - Global Finance Magazine
 - What failure of COP31 reveals about a divided world - BBC
 - Samsung Galaxy S26 Ultra utsedd till “Best in Show” vid Global Mobile Awards på Mobile World Congress 2026 - samsung.com
 - “Healing Journey Thailand” – TAT Prepares Global Campaign to Position Thailand as a World-Class Healing Destination - Via TT
+- Global health challenges in focus when WHO Regional Director for Europe visited Uppsala University - Uppsala universitet
 - Karolinska Universitetssjukhuset högt placerat i global rankning - Region Stockholm
 - Kvarnholmen Utveckling tecknar avtal med global hotelloperatör i Nacka - Cision News
+- Blackhawks fokuserar på sig själva inför Global Series - NHL.com
 - Global Series stort för Karlsson: ”Fantastiskt” - NHL.com
 - Forsberg om Global Series: “En oförglömlig upplevelse” - NHL.com
 - Kane hoppfull kring comeback under Global Series - NHL.com
@@ -118,13 +118,13 @@ _Updated: 2026-12-20 03:18_
 - Kan science fiction rädda klimatet? - Forskning & Framsteg
 - Öppen vetenskap vid SLU - SLU
 - NPOF förvandlar misstag till vetenskaplig oredlighet - Läkartidningen
+- När praktisk problemlösning blir ett sätt att forska - Chalmers tekniska högskola
 - NESS activities for the public – Department of Earth Sciences - Uppsala universitet
 - Från AI till honungsbin – ForskarFredag väcker nyfikenhet hos unga - Mynewsdesk
 - Hanois tekniska universitet och Rumänien främjar samarbete inom utbildning, forskning och innovation. - Vietnam.vn
 - Forskare: Skattepengar ska inte gå till oseriösa tester - Omni – Alla nyheter. Alla perspektiv.
 - Täta band mellan turism och forskning på Svalbard - SLU
 - Mot ett nytt meriteringssystem för öppen vetenskap - Umeå universitet
-- När praktisk problemlösning blir ett sätt att forska - Chalmers tekniska högskola
 - Kurs: Open Science in the Swedish Context 2026 - Svensk nationell datatjänst
 - Sherry Nakhaeizadeh - Uppsala universitet
 - En heldag för kvinnors hälsa i forskningen - Göteborgs universitet
@@ -133,8 +133,8 @@ _Updated: 2026-12-20 03:18_
 - Ny forskning ökar förståelsen för Titans plasmamiljö / New research advances our understanding of Titan’s plasma environment - Mynewsdesk
 - ”Dagens peer review-system är inte värt att bevara” - Forskning & Framsteg
 - 5 myter om öppen vetenskap - Läkartidningen
-- Konung Carl XVI Gustafs 50-årsfond för vetenskap, teknik och miljö - Kungahuset
-- Mötet mellan konst och vetenskap i tidigmodern tid - Stockholms universitet
+- Framsteg inom vetenskap och matematik med GPT-5.2 - OpenAI
+- Nya medel föreslås till fyra strategiska forskningsområden vid Stockholms universitet - Stockholms universitet
 
 ## Jordbruk
 
@@ -143,18 +143,18 @@ _Updated: 2026-12-20 03:18_
 - Jord, kor och klimat - SLU
 - Odlingslandskapet - Naturvårdsverket
 - Producenterna slår larm om S-gruppens makt – här är alternativet från Sydkorea - Yle
+- Rätt foder ger jakthunden kraft genom hela säsongen - Mynewsdesk
 - Framtidens jordbruk - European Commission
 - Svenskt lantbruk – Ekonomi, strukturomvandling och självbild efter EU-inträdet - SLU
 - Jordbruket har en nyckelroll för att rädda klimatet - Land.se
 - Continental Farmers Group - jätten inom ukrainskt jordbruk - trotsar kriget - ATL
 - Brittiska bönder i massiv protest mot arvsskatten - Jordbruksaktuellt
-- Dubbel seger för CLAAS när JAGUAR 1200 och CEMOS AUTO CHOPPING belönas med i FARM MACHINE AWARDS. - Mynewsdesk
 - Bröderna Erik och Martin bygger ett grönskande lantbruk för framtiden - Dala-Demokraten
 - 5 fonder och ETF:er inom jordbruk att överväga - Morningstar
 - De gick från reko till eko - ST-tidningen
 - Klimatanpassning på gotländska gårdar - Länsstyrelsen
+- Dubbel seger för CLAAS när JAGUAR 1200 och CEMOS AUTO CHOPPING belönas med i FARM MACHINE AWARDS. - Mynewsdesk
 - Här är världens största jordbruk - ATL
 - Agri Venture Sweden vill visa upp innovationer inom lantbruket - Land.se
-- 2021-11-24 Håstadiusseminarium: Svensk sockerbetsodling – både hållbar och lönsam - Mynewsdesk
 - Släktskapet mellan regenerativt, ekologiskt och andra berättelser om hållbart jordbruk - SLU
 - Visning av uppkomst efter direktsådd - Land.se
