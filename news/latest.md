@@ -1,24 +1,24 @@
 # Top News Headlines
 
-_Updated: 2026-12-20 03:26_
+_Updated: 2026-12-20 09:05_
 
-- JD Vance booed and heckled at Turning Point conference - Politico
-- 'Pack your patience,' DOT says, as storms threaten holiday travel - NPR
-- 3 people rescued after U.S. strike on alleged drug boat near Colombia - CBS News
+- Vance defiant as hecklers try to overtake Turning Point speech - The Washington Post
+- Thousands join Israel’s biggest protest yet against new government - Al Jazeera
+- Powerful Christmas week storm threatens holiday travel for millions with snow, severe storms and flooding - FOX Weather
+- A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know - NPR
 - Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise - Al Jazeera
-- Sweden's immigration U-turn yields results after decades of open-door policies - Fox News
+- Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept. - The New York Times
 - Witness called 911 and reported threat made by San Francisco driver in fatal road rage shooting - NBC News
+- 3 people survive US military strike on alleged drug-smuggling vessel in eastern Pacific - AP News
+- Trump officials approve $6B arms sale to Israel over Democratic objections - The Washington Post
 - ICE prepares for nationwide arrests of Somali refugees following Rubio directive - CBS News
-- New York Subway Killing Case Puts Spotlight on Youth Offender Laws - WSJ
-- Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel - BBC
-- 'We loved you back’: Large crowd turns out for slain Chinese chef who family says loved NYC - Gothamist
-- Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent - Reuters
-- Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti - The New York Times
+- US intelligence sees Russian involvement in Serbian factory explosion: Report - The Hill
+- Jordan to execute three men for deadly church attack, state media say - Al Jazeera
 - France deploys 70,000 police to stanch protests over high costs - The Washington Post
-- Serbia seeks international help to investigate blasts at an explosives factory - AP News
-- The last Saturday before Christmas means it’s time for millions of people to go shopping - AP News
-- The AI Trade May Have Bottomed- 3 Stocks I’m Buying (NASDAQ:SMH) - Seeking Alpha
+- Death toll at explosion-hit coal mine in eastern India rises to 42 - AP News
+- The Streets at Southpoint crowded with last-minute holiday shoppers on Super Saturday - WRAL
 - New details emerge about Trump administration’s role in Nvidia CEO’s reinstatement - MS NOW
-- The Top Stocks to Double Up on for 2027 - The Motley Fool
+- Nvidia Stock Is at $141. Can It Get Back to $240 in 2027? - The Motley Fool
+- Amazon warns NYC delivery law could cost 5,000 jobs, add $5 per order - NewsNation
+- Motorola Razr Flex 27's new live images give us our best look at it yet, US price surfaces - GSMArena.com news - GSMArena.com
 - Christmas Countdown 19 – Wallpapers from Astartes II - Warhammer Community
-- Jenny McCarthy says she ‘almost died’ after wellness treatment caused ‘severe diarrhea’ - New York Post
