@@ -1,46 +1,46 @@
 # Latest News - All Topics
 
-_Updated: 2026-12-20 08:55_
+_Updated: 2026-12-20 15:39_
 
 ## Top Stories
 
-- Stora demonstrationer i Israel mot nya regeringen - Göteborgs-Posten
+- Trump: Vi har lämnat in en rapport om valfusk - Hufvudstadsbladet – HBL
+- Statsministern i sitt jultal: ”En svår tid” - Göteborgs-Posten
 - DN Direkt – Många inblandade i våldsamt slagsmål på Hisingen i natt - Dagens Nyheter
-- Smällen för Andersson: ”Dramatiskt tapp” - Svenska Dagbladet
-- Kubas ledare om USA-hot: Helvetet väntar - Västerbottens-Kuriren
+- Man död i arbetsplatsolycka utanför Växjö efter olycka med höbal - SVT Nyheter
+- Medieuppgifter: Ryssland bakom explosion i Serbien - Hufvudstadsbladet – HBL
+- Skådespelaren Anna Dahlén: Så lyckas du som tomte - Sveriges Radio
+- Privat klinik kastas ut – ägaren betalade patientavgifter från eget konto - Dagens Nyheter
+- Rikspolischefen: Lyckats reducera gängen kraftigt - Svenska Epoch Times
+- Just nu: Ett körfält blockerat på grund av en stillastående personbil på E4 - UNT
+- Just nu: Varning för rådjur på vägen på E18 - UNT
 - Så rekryterar Ryssland fattiga afrikaner till fronten i Ukraina - Dagens Nyheter
-- Här kan du räkna med en vit jul - Sveriges Radio
-- Misstänkt mordförsök i Vara – stickskadad man till sjukhus - SVT Nyheter
-- Naturjulkalendern 2026: Maya Eriksson - Natursidan
-- Två stillastående personbilar på E4 – stopp i ett körfält - UNT
-- 20 december 07.20, Sammanfattning natt, Södermanlands län - polisen.se
-- Krismöten i FN – har ingen ny ledare - Göteborgs-Posten
-- USA:s underrättelsetjänst: Ryssland bakom explosionen i Serbien - SVT Nyheter
-- Dödssiffran stiger i Gaza - Västerbottens-Kuriren
-- Ny attack mot Krimbron – ”200 projektiler” - Västerbottens-Kuriren
-- DEBATT: Pausad effektavgift löser inte huvudfrågan om elnätspriset - Dala-Demokraten
-- Elpriserna kan ha nått vinterns topp - Kvartal
+- Ny attack mot Krimbron – ”200 projektiler” - Hufvudstadsbladet – HBL
+- Våldsam protest i Israel – över 40 poliser skadade - Västerbottens-Kuriren
+- Dödstalet stiger i Gaza: ”Ignorerar vapenvilan” - Corren
 - Ekonom: Det naturliga vore att låta Stegra gå i konkurs - Omni – Alla nyheter. Alla perspektiv.
-- Fyrbodals företag behöver lägre elpriser nu - Bohusläningen
-- Iran förbjuder GTA 6 - Sveriges Radio
-- Axel Schylström är tillbaka efter utmattningen: ”Jag kraschade” - Aftonbladet
+- Energimarknadsinspektionen granskar Dala Energi om fasta avgifter - Sveriges Radio
+- Unga julshoppar – för pengar de inte har: ”Vill inte snåla” - Expressen
+- Tre elbolag döms för vilseledande reklam - Sydsvenskan
+- Förbluffade forskare: Ett av världens märkligaste djur har haft en stor hemlighet - Illustrerad Vetenskap
+- Utvecklarna bakom PC-portningen av GTA 6 får krav på att upphöra när Take-Two skärper sina rättsliga krav - https://www.notebookcheck.se/Baerbara-datorer-laptops-tester-och-nyheter.69180.0.html
 
 ## World News
 
 - Frondell vinnare i Global Series – inför ögonen på sin farfar - NHL.com
 - Byram, Kane saknas för Blackhawks inför Global Series - NHL.com
 - Zetterlund tar rygg på vännen Stützle under Global Series - NHL.com
+- För första gången är Vietnam värd för WAN-IFRA International AI Forum: Shaping the Future of Journalism in the Digital Age. - Vietnam.vn
 - Kan Sheikh Hasina verkligen återvända till Bangladesh? - sydasien.se
 - Sweden’s Global Reputation Remains Strong in a Turbulent World - Global Soft Power Index 2026 confirms Sweden’s stable and attractive international standing - NewsMachine AB
 - Välkommen till Global Dialogue Garden under Almedalsveckan 2026 - UNHCR - The UN Refugee Agency
 - PRESS RELEASE: Global Finance Names The World’s 50 Safest Commercial Banks 2026 - Global Finance Magazine
 - What failure of COP31 reveals about a divided world - BBC
 - Samsung Galaxy S26 Ultra utsedd till “Best in Show” vid Global Mobile Awards på Mobile World Congress 2026 - samsung.com
-- “Healing Journey Thailand” – TAT Prepares Global Campaign to Position Thailand as a World-Class Healing Destination - Via TT
 - Global health challenges in focus when WHO Regional Director for Europe visited Uppsala University - Uppsala universitet
+- “Healing Journey Thailand” – TAT Prepares Global Campaign to Position Thailand as a World-Class Healing Destination - Via TT
 - Karolinska Universitetssjukhuset högt placerat i global rankning - Region Stockholm
 - Kvarnholmen Utveckling tecknar avtal med global hotelloperatör i Nacka - Cision News
-- Blackhawks fokuserar på sig själva inför Global Series - NHL.com
 - Global Series stort för Karlsson: ”Fantastiskt” - NHL.com
 - Forsberg om Global Series: “En oförglömlig upplevelse” - NHL.com
 - Kane hoppfull kring comeback under Global Series - NHL.com
@@ -74,9 +74,9 @@ _Updated: 2026-12-20 08:55_
 ## Business
 
 - 16 företag får utmärkelsen Sweden’s Best Managed Companies 2026 - Deloitte
+- Framtidens värdeskapande kräver resiliens - EY
 - Lendo integrerar Kreddy under sitt varumärke – vässar erbjudandet som Sveriges största jämförelsetjänst för lån - Mynewsdesk
 - Ukrainska borgmästare till finländska företag: Hjälp oss bygga upp landet - Yle
-- Vilken framtid arbetar du för? - EY
 - Airon tar in investering från Meanings Capital Partners för att accelerera utvecklingen av europeisk AI-infrastruktur - Mynewsdesk
 - Sambla Group stärker riskhanteringen med utnämningen av Thom Gustafsson till Chief Risk Officer - Mynewsdesk
 - 17 företag får utmärkelsen Sweden’s Best Managed Companies 2025 - Deloitte
@@ -118,13 +118,13 @@ _Updated: 2026-12-20 08:55_
 - Kan science fiction rädda klimatet? - Forskning & Framsteg
 - Öppen vetenskap vid SLU - SLU
 - NPOF förvandlar misstag till vetenskaplig oredlighet - Läkartidningen
-- När praktisk problemlösning blir ett sätt att forska - Chalmers tekniska högskola
 - NESS activities for the public – Department of Earth Sciences - Uppsala universitet
 - Från AI till honungsbin – ForskarFredag väcker nyfikenhet hos unga - Mynewsdesk
 - Hanois tekniska universitet och Rumänien främjar samarbete inom utbildning, forskning och innovation. - Vietnam.vn
 - Forskare: Skattepengar ska inte gå till oseriösa tester - Omni – Alla nyheter. Alla perspektiv.
 - Täta band mellan turism och forskning på Svalbard - SLU
 - Mot ett nytt meriteringssystem för öppen vetenskap - Umeå universitet
+- När praktisk problemlösning blir ett sätt att forska - Chalmers tekniska högskola
 - Kurs: Open Science in the Swedish Context 2026 - Svensk nationell datatjänst
 - Sherry Nakhaeizadeh - Uppsala universitet
 - En heldag för kvinnors hälsa i forskningen - Göteborgs universitet
@@ -133,8 +133,8 @@ _Updated: 2026-12-20 08:55_
 - Ny forskning ökar förståelsen för Titans plasmamiljö / New research advances our understanding of Titan’s plasma environment - Mynewsdesk
 - ”Dagens peer review-system är inte värt att bevara” - Forskning & Framsteg
 - 5 myter om öppen vetenskap - Läkartidningen
-- Framsteg inom vetenskap och matematik med GPT-5.2 - OpenAI
-- Nya medel föreslås till fyra strategiska forskningsområden vid Stockholms universitet - Stockholms universitet
+- Konung Carl XVI Gustafs 50-årsfond för vetenskap, teknik och miljö - Kungahuset
+- Science fiction i verkligheten - Forskning & Framsteg
 
 ## Jordbruk
 
