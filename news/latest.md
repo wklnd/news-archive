@@ -1,24 +1,24 @@
 # Top News Headlines
 
-_Updated: 2026-12-21 11:39_
+_Updated: 2026-12-21 21:26_
 
-- Israel's PM Gadi Eisenkot condemns violent anti-government protests - Euronews.com
-- US braces for storm that could bring Christmas travel disruption - BBC
-- Lebanon’s president hits back at Hezbollah as power struggle intensifies - Al Jazeera
-- Sen. Kennedy says Lutnick is "good at dodging" on Nvidia, but he needs to "tell us what's going on" - CBS News
-- Hundreds stranded on Sea-Tac tarmac as snowstorm catches WA off guard - The Seattle Times
-- Vance hecklers at Turning Point were coordinated by Nick Fuentes: Report - The Hill
-- US defense spending bill stalls in Senate, leaving it for Democratic-controlled Congress - Reuters
-- Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique - The Guardian
-- NYC hospital fires doctor after dozens of pregnant patients were prescribed drugs without consent - AP News
-- ‘It’s a good thing’: Farmer welcomes farm bill but warns of financial struggles - NewsNation
-- Malaysia's Barisan Nasional coalition withdraws support for prime minister - CNBC
-- Iran Accelerates Energy Saving Actions as US Blockade Bites - Yahoo Finance
-- Nicola Jennings on plans to scrap the House of Lords – cartoon - The Guardian
-- Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea - Al Jazeera
-- Shares climb in Asia, traders wary on Nvidia, inflation - Reuters
-- AI agents were told to research computer chips. They made music and staged a wedding instead. - The Washington Post
-- US Senate passes export-control bill amid Nvidia concerns - The Guardian
-- Microsoft CEO Satya Nadella takes aim at AI labs’ pricing for cyber defense - AP News
-- Google Antigravity now lets you create custom UI themes as free tier gets Remote Agents - 9to5Google
-- Iran Bans Grand Theft Auto VI, Citing Violence and Criminal Themes - The New York Times
+- Millions face Christmas travel chaos as snowstorms, hail and tornadoes sweep through the U.S. - NBC News
+- Trump administration wants to pay some parents to stay at home with their children - AP News
+- U.K. man gets 24 years in prison for drugging and raping wife, inviting other men to take part in abuse - CBS News
+- Amy Klobuchar appoints Representative Kelly Morrison to replace her in Senate - The Guardian
+- Escalating US threats against Cuba raise fears of surprise attack - The Guardian
+- From target lists to live targeting, ICE's intelligence expansion reshapes enforcement - Reuters
+- Hochul endorses Ocasio-Cortez for Senate - Politico
+- US Senate bans sexual relationships between senators and staffers - The Guardian
+- How hostility toward Vance is affecting the GOP’s debates - The Washington Post
+- Senate balks at some Trump nominees, confirming dozens of others - Fox News
+- Israel increases security minister’s protection after violent rightwing protests - The Guardian
+- Greenland made contingency plan for possible kidnap of PM during US tensions - Euronews.com
+- Police kill polar bears, likely a mother and her cub, in Iceland - AP News
+- Israeli shells hit UN warehouse in Gaza killing three, Gaza civil defence says - Reuters
+- OpenAI halts experiment after AI agents pursue own goals including group wedding - Reuters
+- Anthropic stock sinks 10% on its first day in the Nasdaq-100 - Yahoo Finance
+- Capital One to buy Cars.com for about $993 million - CNBC
+- S&P 500 Set for Longest Winning Run Since October: Markets Wrap - Bloomberg.com
+- YouTube TV says that Multiview support is ending on more devices - 9to5Google
+- Google makes cloud-based vibe coding free, even with your computer switched off - Digital Trends
