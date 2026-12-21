@@ -1,13 +1,35 @@
 # Latest News - All Topics
 
-_Updated: 2026-12-21 04:29_
+_Updated: 2026-12-21 11:26_
+
+## Top Stories
+
+- Julen kan regna bort – men här finns snöchans - Sveriges Radio
+- DN Direkt – Uppgifter: Serbiska fabriken fanns på rysk lista - Dagens Nyheter
+- Video uppges visa attack mot Kertjbron – Senaste nytt om kriget i Ukraina - SVT Nyheter
+- Skånske ministern vill bli ihågkommen för annat än hasch - Sydsvenskan
+- Flera döda i skjutning i Colombia - Svenska Dagbladet
+- ”Folk stack ut huvudena och bara skrek” - Svenska Dagbladet
+- Rekordmånga barn får obesitasläkemedel - Dagens Nyheter
+- Barn blev beskjuta med fyrverkerier i Lidköping - Sveriges Radio
+- Dadgostar i jultal: Vi krävde respekt av C - Göteborgs-Posten
+- Rusning efter covidtest – slut på många apotek - Corren
+- DN Direkt – 250 migranter funna efter flykt från läger - Dagens Nyheter
+- De var på väg mot Ryssland för att strida – men stoppades - Dagens Nyheter
+- Två fartyg i Hormuzsundet träffade av projektil - Corren
+- Expert: Kuba ”svårare nöt att knäcka” - Göteborgs-Posten
+- AI-agenter började följa egna mål – Open AI stoppar experiment - nyteknik
+- MKB inför eget elstöd till 2 000 hyresgäster - Bostadspolitik
+- Norske förvaltaren köper Kinnevik och ser 50% uppsida i uran - Affärsvärlden
+- FDA-bakslag sänker läkemedelsduon – börsen lyfter - EFN
+- Skaraborgs Sjukhus först i Västra Götalandsregionen med ny genriktad ALS-behandling - Via TT
+- Två läsare, ett par veckor vid skrivbordet och ärliga omdömen - Feber
 
 ## World News
 
+- Fem saker vi tar med oss från Global Series i Tyskland - NHL.com
 - Frondell, Blackhawks stärkta av Global Series - NHL.com
-- Zetterlund om Global Series: ”Kommit ihop som grupp” - NHL.com
 - Frondell vinnare i Global Series – inför ögonen på sin farfar - NHL.com
-- För första gången är Vietnam värd för WAN-IFRA International AI Forum: Shaping the Future of Journalism in the Digital Age. - Vietnam.vn
 - Kan Sheikh Hasina verkligen återvända till Bangladesh? - sydasien.se
 - Zetterlund tar rygg på vännen Stützle under Global Series - NHL.com
 - Sweden’s Global Reputation Remains Strong in a Turbulent World - Global Soft Power Index 2026 confirms Sweden’s stable and attractive international standing - NewsMachine AB
@@ -17,32 +39,33 @@ _Updated: 2026-12-21 04:29_
 - Byram, Kane saknas för Blackhawks inför Global Series - NHL.com
 - Samsung Galaxy S26 Ultra utsedd till “Best in Show” vid Global Mobile Awards på Mobile World Congress 2026 - samsung.com
 - Global health challenges in focus when WHO Regional Director for Europe visited Uppsala University - Uppsala universitet
-- “Healing Journey Thailand” – TAT Prepares Global Campaign to Position Thailand as a World-Class Healing Destination - Via TT
 - Karolinska Universitetssjukhuset högt placerat i global rankning - Region Stockholm
+- “Healing Journey Thailand” – TAT Prepares Global Campaign to Position Thailand as a World-Class Healing Destination - Via TT
 - Kvarnholmen Utveckling tecknar avtal med global hotelloperatör i Nacka - Cision News
 - Global Series stort för Karlsson: ”Fantastiskt” - NHL.com
 - Forsberg om Global Series: “En oförglömlig upplevelse” - NHL.com
+- Zetterlund om Global Series: ”Kommit ihop som grupp” - NHL.com
 - Daly om OS, Global Series och World Cup: "Bra för alla" - NHL.com
 - Hurricanes mot Kraken i 2026 Global Series Finland - NHL.com
 
 ## Technology
 
-- 7 sätt att använda AI i den fysiska världen - Computer Sweden
 - Senaste nytt om AI-förordningen och ändringar genom digital omnibus - Legal 500
+- 7 sätt att använda AI i den fysiska världen - Computer Sweden
 - Tech CEOs Expect Growth Surge in 2026 as AI Drives Revenues - Techarenan News
 - Kina utökar övervakning i realtid av invånarna - Omni – Alla nyheter. Alla perspektiv.
-- Vietnam och Sydkorea främjar samarbete inom utbildning av mänskliga resurser inom AI och halvledare. - Vietnam.vn
-- Data Centre Expo Sweden - Mynewsdesk
-- Victor Galaz: AI and Climate Change – the Good, the Bad, the Ugly - Institutet för framtidsstudier
 - Öppet seminarium: Vem bestämmer? Mänskliga och maskinella bedömningar i krig - Försvarshögskolan
+- Victor Galaz: AI and Climate Change – the Good, the Bad, the Ugly - Institutet för framtidsstudier
+- Data Centre Expo Sweden - Mynewsdesk
 - AI Can Make Society Richer—If Politics Doesn’t Get in the Way - ekonomistas.se
 - Net Health NEXT 2026 Sets the Stage for AI-Powered, Human-Centered Care (PR Newswire) - Aktiellt
-- Excellenskluster för banbrytande teknik - Vinnova
 - Abozar Nasirahmadi, professor i digitalisering med inriktning mot jordbrukets teknologi - SLU
+- Excellenskluster för banbrytande teknik - Vinnova
 - Timnit Gebru - Right Livelihood
 - The unprecedented convergence of disruptive technologies is creating a new era for investing - Avanzabloggen
-- Hitachi Energy and EcoDataCenter join forces to fast-track development of sustainable high-voltage electrical infrastructure for data centers - Mynewsdesk
+- Supertips: Sex bortglömda aktier i AI-boomen - Dagens PS
 - Skolelever med koncentrationsproblem uppskattar AI-stöd mest - Computer Sweden
+- Hitachi Energy and EcoDataCenter join forces to fast-track development of sustainable high-voltage electrical infrastructure for data centers - Mynewsdesk
 - Källor: Deepseek värderas till 470 miljarder i ny runda - Omni – Alla nyheter. Alla perspektiv.
 - 290 million for digitalisation of Swedish industry - Vinnova
 - Stockholm Tech Show 2025: Atos and Microsoft Hackathon – A Collaboration for Future Innovation - Mynewsdesk
@@ -79,6 +102,7 @@ _Updated: 2026-12-21 04:29_
 - PATH – E-hälsa och hälsodata – Institutionen för kvinnors och barns hälsa - Uppsala universitet
 - Generative AI to revolutionize Preventive Medicine | Werlabs - Mynewsdesk
 - SIHI Sweden Konferens 2024 – Centrum för hälsa och hållbarhet - Uppsala universitet
+- “He went back into the closet” - The Nordic Co-operation
 - Vi presenterar HealthBench - OpenAI
 - Patientrapporterade utfallsmått bör användas mer i vården - Läkartidningen
 - Standarder för medicinskt innehåll hos Kantesti - Kantesti - AI Blood Test Analyzer
@@ -97,19 +121,19 @@ _Updated: 2026-12-21 04:29_
 - NPOF förvandlar misstag till vetenskaplig oredlighet - Läkartidningen
 - NESS activities for the public – Department of Earth Sciences - Uppsala universitet
 - Från AI till honungsbin – ForskarFredag väcker nyfikenhet hos unga - Mynewsdesk
-- Hanois tekniska universitet och Rumänien främjar samarbete inom utbildning, forskning och innovation. - Vietnam.vn
 - Forskare: Skattepengar ska inte gå till oseriösa tester - Omni – Alla nyheter. Alla perspektiv.
 - Täta band mellan turism och forskning på Svalbard - SLU
 - 2026-10-20 Seminarium på KSLA: Forskning och innovation, hur motståndskraftiga grödor bidrar till global livsmedelsförsörjning - Mynewsdesk
 - När praktisk problemlösning blir ett sätt att forska - Chalmers tekniska högskola
 - Mot ett nytt meriteringssystem för öppen vetenskap - Umeå universitet
+- Urskogar lagrar betydligt mer kol än brukade skogar - Forskning & Framsteg
 - Kurs: Open Science in the Swedish Context 2026 - Svensk nationell datatjänst
 - Sherry Nakhaeizadeh - Uppsala universitet
-- En heldag för kvinnors hälsa i forskningen - Göteborgs universitet
 - Registrering av forskning baserad på nationella hälsoregister - Läkartidningen
-- ”Dagens peer review-system är inte värt att bevara” - Forskning & Framsteg
+- Wallenberg Initiative Materials Science for Sustainability - Umeå universitet
 - 5 myter om öppen vetenskap - Läkartidningen
 - Ny forskning ökar förståelsen för Titans plasmamiljö / New research advances our understanding of Titan’s plasma environment - Mynewsdesk
+- ”Dagens peer review-system är inte värt att bevara” - Forskning & Framsteg
 - Framsteg inom vetenskap och matematik med GPT-5.2 - OpenAI
 - Andrea del Valle - Karolinska Institutet
 
@@ -118,15 +142,15 @@ _Updated: 2026-12-21 04:29_
 - Mer med mindre – för ett rådigt lantbruk - Länsstyrelsen
 - Sveriges förändrade lantbruk - SLU
 - Lantbrukslogik – nu och i framtiden - SLU
-- Odlingslandskapet - Naturvårdsverket
 - Producenterna slår larm om S-gruppens makt – här är alternativet från Sydkorea - Yle
 - Rätt foder ger jakthunden kraft genom hela säsongen - Mynewsdesk
-- Framtidens jordbruk - European Commission
 - Jord, kor och klimat - SLU
+- Svenskt lantbruk – Ekonomi, strukturomvandling och självbild efter EU-inträdet - SLU
+- Framtidens jordbruk - European Commission
+- Odlingslandskapet - Naturvårdsverket
 - Jordbruket har en nyckelroll för att rädda klimatet - Land.se
 - Continental Farmers Group - jätten inom ukrainskt jordbruk - trotsar kriget - ATL
 - Brittiska bönder i massiv protest mot arvsskatten - Jordbruksaktuellt
-- Svenskt lantbruk – Ekonomi, strukturomvandling och självbild efter EU-inträdet - SLU
 - Bröderna Erik och Martin bygger ett grönskande lantbruk för framtiden - Dala-Demokraten
 - 5 fonder och ETF:er inom jordbruk att överväga - Morningstar
 - Klimatanpassning på gotländska gårdar - Länsstyrelsen
