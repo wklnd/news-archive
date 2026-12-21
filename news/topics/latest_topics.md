@@ -1,29 +1,29 @@
 # Latest News - All Topics
 
-_Updated: 2026-12-21 11:26_
+_Updated: 2026-12-21 21:19_
 
 ## Top Stories
 
-- Julen kan regna bort – men här finns snöchans - Sveriges Radio
-- DN Direkt – Uppgifter: Serbiska fabriken fanns på rysk lista - Dagens Nyheter
-- Video uppges visa attack mot Kertjbron – Senaste nytt om kriget i Ukraina - SVT Nyheter
-- Skånske ministern vill bli ihågkommen för annat än hasch - Sydsvenskan
-- Flera döda i skjutning i Colombia - Svenska Dagbladet
-- ”Folk stack ut huvudena och bara skrek” - Svenska Dagbladet
-- Rekordmånga barn får obesitasläkemedel - Dagens Nyheter
-- Barn blev beskjuta med fyrverkerier i Lidköping - Sveriges Radio
-- Dadgostar i jultal: Vi krävde respekt av C - Göteborgs-Posten
-- Rusning efter covidtest – slut på många apotek - Corren
-- DN Direkt – 250 migranter funna efter flykt från läger - Dagens Nyheter
-- De var på väg mot Ryssland för att strida – men stoppades - Dagens Nyheter
-- Två fartyg i Hormuzsundet träffade av projektil - Corren
-- Expert: Kuba ”svårare nöt att knäcka” - Göteborgs-Posten
+- Man begärs häktad efter rånet i Tyresö - SVT Nyheter
+- Michael Winiarski: Stärkta misstankar om ryskt sabotage i Serbien - Dagens Nyheter
+- JP-Direkt: Lastbil och personbil i krock på E4 - Jönköpings-Posten
+- Direkt – Kriget i Ukraina – Zelenskyj utlovar bättre luftförsvar efter ryska attacker - Dagens Nyheter
+- Eli Göndör: Upploppen i Tel Aviv - Fokus - Sveriges nyhetsmagasin
+- Avinash fick inbrott i sin lägenhet – mitt på dagen - Göteborgs-Posten
+- Polischefen om Brattåsmorden: ”Svårt att komma vidare” - Dagens Nyheter
+- DN Direkt – Kronofogden: Ali ska betala alla sina skulder - Dagens Nyheter
+- Kycklingbaguette kan innehålla räkor – återkallas - Göteborgs-Posten
+- Så blir jultrafiken: ”Förhoppningsvis lite lugnare” - Corren
+- Make får livstids fängelse i brittiskt ”Pelicot-fall” - HD
+- Grav kopplad till Ramses II hittad i Egypten - Göteborgs-Posten
+- Så förlorade de politiska jättarna i Tyskland sin dominans - Dagens Nyheter
+- Mexikos president motsätter sig Kubaintervention - Göteborgs-Posten
+- Efter razzian – nu vill EBM att aktieägarna ska kompenseras - Affärsvärlden
 - AI-agenter började följa egna mål – Open AI stoppar experiment - nyteknik
-- MKB inför eget elstöd till 2 000 hyresgäster - Bostadspolitik
-- Norske förvaltaren köper Kinnevik och ser 50% uppsida i uran - Affärsvärlden
-- FDA-bakslag sänker läkemedelsduon – börsen lyfter - EFN
-- Skaraborgs Sjukhus först i Västra Götalandsregionen med ny genriktad ALS-behandling - Via TT
-- Två läsare, ett par veckor vid skrivbordet och ärliga omdömen - Feber
+- Industriarbetsgivarna har växlat yrkanden med Pappers – vill se ökad flexibilitet och mer tillgänglig arbetstid - Via TT
+- Lyx i kris: Gucci blöder medan Kina storsatsar - Svenska Dagbladet
+- Lång intervju med Will Smith och hans bror. "AI is the future of humanity". - Feber
+- (+) TEST: Bästa nya tv-spelen att ge i julklapp 2026 - Aftonbladet
 
 ## World News
 
@@ -31,58 +31,58 @@ _Updated: 2026-12-21 11:26_
 - Frondell, Blackhawks stärkta av Global Series - NHL.com
 - Frondell vinnare i Global Series – inför ögonen på sin farfar - NHL.com
 - Kan Sheikh Hasina verkligen återvända till Bangladesh? - sydasien.se
-- Zetterlund tar rygg på vännen Stützle under Global Series - NHL.com
+- Zetterlund om Global Series: ”Kommit ihop som grupp” - NHL.com
 - Sweden’s Global Reputation Remains Strong in a Turbulent World - Global Soft Power Index 2026 confirms Sweden’s stable and attractive international standing - NewsMachine AB
-- Välkommen till Global Dialogue Garden under Almedalsveckan 2026 - UNHCR - The UN Refugee Agency
 - PRESS RELEASE: Global Finance Names The World’s 50 Safest Commercial Banks 2026 - Global Finance Magazine
 - What failure of COP31 reveals about a divided world - BBC
 - Byram, Kane saknas för Blackhawks inför Global Series - NHL.com
-- Samsung Galaxy S26 Ultra utsedd till “Best in Show” vid Global Mobile Awards på Mobile World Congress 2026 - samsung.com
-- Global health challenges in focus when WHO Regional Director for Europe visited Uppsala University - Uppsala universitet
 - Karolinska Universitetssjukhuset högt placerat i global rankning - Region Stockholm
-- “Healing Journey Thailand” – TAT Prepares Global Campaign to Position Thailand as a World-Class Healing Destination - Via TT
 - Kvarnholmen Utveckling tecknar avtal med global hotelloperatör i Nacka - Cision News
+- UNDP lanserar läromedel om global utveckling - United Nations Development Programme
+- “Healing Journey Thailand” – TAT Prepares Global Campaign to Position Thailand as a World-Class Healing Destination - Via TT
+- Zetterlund tar rygg på vännen Stützle under Global Series - NHL.com
 - Global Series stort för Karlsson: ”Fantastiskt” - NHL.com
 - Forsberg om Global Series: “En oförglömlig upplevelse” - NHL.com
-- Zetterlund om Global Series: ”Kommit ihop som grupp” - NHL.com
 - Daly om OS, Global Series och World Cup: "Bra för alla" - NHL.com
 - Hurricanes mot Kraken i 2026 Global Series Finland - NHL.com
+- Senators mot Blackhawks i 2026 NHL Global Series Germany - NHL.com
+- Europe's record heatwave shifts east, death toll tops 1,300 - Euronews.com
 
 ## Technology
 
-- Senaste nytt om AI-förordningen och ändringar genom digital omnibus - Legal 500
+- Hanoi påbörjar byggandet av AI-forskningskomplex och datacenter vid Hoa Lac High-Tech Park. - Vietnam.vn
 - 7 sätt att använda AI i den fysiska världen - Computer Sweden
 - Tech CEOs Expect Growth Surge in 2026 as AI Drives Revenues - Techarenan News
 - Kina utökar övervakning i realtid av invånarna - Omni – Alla nyheter. Alla perspektiv.
+- Hanoi vill skapa en digital dal i Hoa Lac. - Vietnam.vn
+- Data Centre Expo Sweden - Mynewsdesk
 - Öppet seminarium: Vem bestämmer? Mänskliga och maskinella bedömningar i krig - Försvarshögskolan
 - Victor Galaz: AI and Climate Change – the Good, the Bad, the Ugly - Institutet för framtidsstudier
-- Data Centre Expo Sweden - Mynewsdesk
 - AI Can Make Society Richer—If Politics Doesn’t Get in the Way - ekonomistas.se
 - Net Health NEXT 2026 Sets the Stage for AI-Powered, Human-Centered Care (PR Newswire) - Aktiellt
 - Abozar Nasirahmadi, professor i digitalisering med inriktning mot jordbrukets teknologi - SLU
 - Excellenskluster för banbrytande teknik - Vinnova
+- Senaste nytt om AI-förordningen och ändringar genom digital omnibus - Legal 500
 - Timnit Gebru - Right Livelihood
 - The unprecedented convergence of disruptive technologies is creating a new era for investing - Avanzabloggen
-- Supertips: Sex bortglömda aktier i AI-boomen - Dagens PS
 - Skolelever med koncentrationsproblem uppskattar AI-stöd mest - Computer Sweden
 - Hitachi Energy and EcoDataCenter join forces to fast-track development of sustainable high-voltage electrical infrastructure for data centers - Mynewsdesk
-- Källor: Deepseek värderas till 470 miljarder i ny runda - Omni – Alla nyheter. Alla perspektiv.
-- 290 million for digitalisation of Swedish industry - Vinnova
-- Stockholm Tech Show 2025: Atos and Microsoft Hackathon – A Collaboration for Future Innovation - Mynewsdesk
 - Allt mer forskning på att förstå ”maskinmedvetande” - Omni – Alla nyheter. Alla perspektiv.
+- Stockholm Tech Show 2025: Atos and Microsoft Hackathon – A Collaboration for Future Innovation - Mynewsdesk
+- Metas tidigare AI-chef slår Europarekord – tar in 9 miljarder - Computer Sweden
 
 ## Business
 
+- 16 företag får utmärkelsen Sweden’s Best Managed Companies 2026 - Deloitte
 - Lendo integrerar Kreddy under sitt varumärke – vässar erbjudandet som Sveriges största jämförelsetjänst för lån - Mynewsdesk
 - Framtidens värdeskapande kräver resiliens - EY
-- Airon tar in investering från Meanings Capital Partners för att accelerera utvecklingen av europeisk AI-infrastruktur - Mynewsdesk
-- 16 företag får utmärkelsen Sweden’s Best Managed Companies 2026 - Deloitte
 - Ukrainska borgmästare till finländska företag: Hjälp oss bygga upp landet - Yle
-- Startupbolaget Abundry lanseras för att bygga intelligenslagret för energiomställningen - Mynewsdesk
+- Airon tar in investering från Meanings Capital Partners för att accelerera utvecklingen av europeisk AI-infrastruktur - Mynewsdesk
+- Sambla Group stärker riskhanteringen med utnämningen av Thom Gustafsson till Chief Risk Officer - Mynewsdesk
 - 17 företag får utmärkelsen Sweden’s Best Managed Companies 2025 - Deloitte
 - Verkligt värde bortom tillväxtkurvorna – dags att omdefiniera framgång - EY
+- Startupbolaget Abundry lanseras för att bygga intelligenslagret för energiomställningen - Mynewsdesk
 - Ny hållbarhetsagenda inom EU – så förbereder du ditt företag - Deloitte
-- Sambla Group stärker riskhanteringen med utnämningen av Thom Gustafsson till Chief Risk Officer - Mynewsdesk
 - Sambla Group rekryterar Eveliina Hultén som Director of Product – stärker satsningen på att bli den trygga partnern för privatekonomi genom hela livet - Mynewsdesk
 - Sambla Group flyttar in i tidigare Spotifylokaler – ny techmiljö stärker tillväxtresan och framtida bankambitioner - Mynewsdesk
 - Sambla Group och Ikano Bank utökar samarbetet för att bredda tillgången till bostadsfinansiering - Mynewsdesk
@@ -104,15 +104,15 @@ _Updated: 2026-12-21 11:26_
 - SIHI Sweden Konferens 2024 – Centrum för hälsa och hållbarhet - Uppsala universitet
 - “He went back into the closet” - The Nordic Co-operation
 - Vi presenterar HealthBench - OpenAI
-- Patientrapporterade utfallsmått bör användas mer i vården - Läkartidningen
-- Standarder för medicinskt innehåll hos Kantesti - Kantesti - AI Blood Test Analyzer
 - Så kan vi arbeta med klimat och miljö i hälso- och sjukvården - Läkartidningen
+- Standarder för medicinskt innehåll hos Kantesti - Kantesti - AI Blood Test Analyzer
 - Hälften av världens befolkning saknar tillgång till säker kirurgi - Läkartidningen
 - Hormonspiral förbättrar livskvaliteten hos kvinnor med riklig mens - Mynewsdesk
 - Så påverkar klimat­förändringar folkhälsan i Sverige och världen - Läkartidningen
-- Dags att uppdatera riktlinjerna för medicinsk cannabis i Sverige - Läkartidningen
+- Sjukvård i gråzonen – hybridkrigets utmaningar för svensk akutsjukvård - Läkartidningen
 - Kunskapsgrunden för kvaliteten på utbildningen behöver stärkas - Läkartidningen
 - Förbättringskunskap behöver fortsatt tillämpas i sjukvården - Läkartidningen
+- Dags att uppdatera riktlinjerna för medicinsk cannabis i Sverige - Läkartidningen
 
 ## Science
 
@@ -142,20 +142,20 @@ _Updated: 2026-12-21 11:26_
 - Mer med mindre – för ett rådigt lantbruk - Länsstyrelsen
 - Sveriges förändrade lantbruk - SLU
 - Lantbrukslogik – nu och i framtiden - SLU
+- Odlingslandskapet - Naturvårdsverket
 - Producenterna slår larm om S-gruppens makt – här är alternativet från Sydkorea - Yle
 - Rätt foder ger jakthunden kraft genom hela säsongen - Mynewsdesk
-- Jord, kor och klimat - SLU
-- Svenskt lantbruk – Ekonomi, strukturomvandling och självbild efter EU-inträdet - SLU
 - Framtidens jordbruk - European Commission
-- Odlingslandskapet - Naturvårdsverket
+- Jord, kor och klimat - SLU
 - Jordbruket har en nyckelroll för att rädda klimatet - Land.se
 - Continental Farmers Group - jätten inom ukrainskt jordbruk - trotsar kriget - ATL
 - Brittiska bönder i massiv protest mot arvsskatten - Jordbruksaktuellt
+- Svenskt lantbruk – Ekonomi, strukturomvandling och självbild efter EU-inträdet - SLU
+- Svenska Bin ger ut boken Honung – En smakupplevelse - Mynewsdesk
 - Bröderna Erik och Martin bygger ett grönskande lantbruk för framtiden - Dala-Demokraten
 - 5 fonder och ETF:er inom jordbruk att överväga - Morningstar
 - Klimatanpassning på gotländska gårdar - Länsstyrelsen
-- Dubbel seger för CLAAS när JAGUAR 1200 och CEMOS AUTO CHOPPING belönas med i FARM MACHINE AWARDS. - Mynewsdesk
 - Här är världens största jordbruk - ATL
 - Agri Venture Sweden vill visa upp innovationer inom lantbruket - Land.se
-- Visning av uppkomst efter direktsådd - Land.se
+- Dubbel seger för CLAAS när JAGUAR 1200 och CEMOS AUTO CHOPPING belönas med i FARM MACHINE AWARDS. - Mynewsdesk
 - Släktskapet mellan regenerativt, ekologiskt och andra berättelser om hållbart jordbruk - SLU
