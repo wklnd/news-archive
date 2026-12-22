@@ -1,29 +1,29 @@
 # Latest News - All Topics
 
-_Updated: 2026-12-21 21:19_
+_Updated: 2026-12-22 03:44_
 
 ## Top Stories
 
-- Man begärs häktad efter rånet i Tyresö - SVT Nyheter
-- Michael Winiarski: Stärkta misstankar om ryskt sabotage i Serbien - Dagens Nyheter
-- JP-Direkt: Lastbil och personbil i krock på E4 - Jönköpings-Posten
-- Direkt – Kriget i Ukraina – Zelenskyj utlovar bättre luftförsvar efter ryska attacker - Dagens Nyheter
-- Eli Göndör: Upploppen i Tel Aviv - Fokus - Sveriges nyhetsmagasin
-- Avinash fick inbrott i sin lägenhet – mitt på dagen - Göteborgs-Posten
-- Polischefen om Brattåsmorden: ”Svårt att komma vidare” - Dagens Nyheter
-- DN Direkt – Kronofogden: Ali ska betala alla sina skulder - Dagens Nyheter
-- Kycklingbaguette kan innehålla räkor – återkallas - Göteborgs-Posten
-- Så blir jultrafiken: ”Förhoppningsvis lite lugnare” - Corren
-- Make får livstids fängelse i brittiskt ”Pelicot-fall” - HD
-- Grav kopplad till Ramses II hittad i Egypten - Göteborgs-Posten
-- Så förlorade de politiska jättarna i Tyskland sin dominans - Dagens Nyheter
+- DN Direkt – Tillförordnad generalsekreterare för FN utsedd - Dagens Nyheter
+- 21 december 18.04, Rån, Malmö - polisen.se
+- Hamilton Steiner: Rivalens återkomst är ett problem för Zelenskyj - Dagens Nyheter
+- Befäl inom militant islamistgrupp i Irak uppges dödat - Göteborgs-Posten
 - Mexikos president motsätter sig Kubaintervention - Göteborgs-Posten
+- Man begärd häktad för grovt rån och grov våldtäkt i Tyresö - Via TT
+- S-profilen döms för förtal - SVT Nyheter
+- 21 december 17.31, Trafikolycka, vilt, Västerbottens län - polisen.se
+- Brand i flerfamiljshus i Skutskär – polis utreder mordbrand - Sveriges Radio
+- Just nu: Trafiken påverkas av stillastående lastbil på E4 – ett körfält blockerat - NT
+- Zelenskyj förstärker försvaret i Zaporizjzja – Sörjande samlas i Kiev efter nattens attack – över 20 dödade - SVT Nyheter
+- Michael Winiarski: Stärkta misstankar om ryskt sabotage i Serbien - Dagens Nyheter
+- Mangroveskogen vid Hormuzsundet sårbar för attackerna mot oljetankers - SVT Nyheter
+- DN Direkt – Make får livstid i brittiska ”Pelicot-fallet” - Dagens Nyheter
 - Efter razzian – nu vill EBM att aktieägarna ska kompenseras - Affärsvärlden
-- AI-agenter började följa egna mål – Open AI stoppar experiment - nyteknik
-- Industriarbetsgivarna har växlat yrkanden med Pappers – vill se ökad flexibilitet och mer tillgänglig arbetstid - Via TT
-- Lyx i kris: Gucci blöder medan Kina storsatsar - Svenska Dagbladet
+- Bank-id fungerar igen efter överbelastningsattack - HD
+- Arbetsgivarna vill backa arbetstidsförkortningen - Lag & Avtal
+- Björn Jeffery: Nytt bakslag när H&M drar sig ur - Svenska Dagbladet
+- GTA 6 förbjuds i Iran: ”Med hänsyn till spelets innehåll” - Expressen
 - Lång intervju med Will Smith och hans bror. "AI is the future of humanity". - Feber
-- (+) TEST: Bästa nya tv-spelen att ge i julklapp 2026 - Aftonbladet
 
 ## World News
 
@@ -39,22 +39,21 @@ _Updated: 2026-12-21 21:19_
 - Karolinska Universitetssjukhuset högt placerat i global rankning - Region Stockholm
 - Kvarnholmen Utveckling tecknar avtal med global hotelloperatör i Nacka - Cision News
 - UNDP lanserar läromedel om global utveckling - United Nations Development Programme
-- “Healing Journey Thailand” – TAT Prepares Global Campaign to Position Thailand as a World-Class Healing Destination - Via TT
+- Europe's record heatwave shifts east, death toll tops 1,300 - Euronews.com
 - Zetterlund tar rygg på vännen Stützle under Global Series - NHL.com
 - Global Series stort för Karlsson: ”Fantastiskt” - NHL.com
 - Forsberg om Global Series: “En oförglömlig upplevelse” - NHL.com
 - Daly om OS, Global Series och World Cup: "Bra för alla" - NHL.com
 - Hurricanes mot Kraken i 2026 Global Series Finland - NHL.com
-- Senators mot Blackhawks i 2026 NHL Global Series Germany - NHL.com
-- Europe's record heatwave shifts east, death toll tops 1,300 - Euronews.com
+- Ögonblick vi minns från Global Series i Sverige - NHL.com
+- “Healing Journey Thailand” – TAT Prepares Global Campaign to Position Thailand as a World-Class Healing Destination - Via TT
 
 ## Technology
 
-- Hanoi påbörjar byggandet av AI-forskningskomplex och datacenter vid Hoa Lac High-Tech Park. - Vietnam.vn
 - 7 sätt att använda AI i den fysiska världen - Computer Sweden
+- Hanoi påbörjar byggandet av AI-forskningskomplex och datacenter vid Hoa Lac High-Tech Park. - Vietnam.vn
 - Tech CEOs Expect Growth Surge in 2026 as AI Drives Revenues - Techarenan News
 - Kina utökar övervakning i realtid av invånarna - Omni – Alla nyheter. Alla perspektiv.
-- Hanoi vill skapa en digital dal i Hoa Lac. - Vietnam.vn
 - Data Centre Expo Sweden - Mynewsdesk
 - Öppet seminarium: Vem bestämmer? Mänskliga och maskinella bedömningar i krig - Försvarshögskolan
 - Victor Galaz: AI and Climate Change – the Good, the Bad, the Ugly - Institutet för framtidsstudier
@@ -65,11 +64,12 @@ _Updated: 2026-12-21 21:19_
 - Senaste nytt om AI-förordningen och ändringar genom digital omnibus - Legal 500
 - Timnit Gebru - Right Livelihood
 - The unprecedented convergence of disruptive technologies is creating a new era for investing - Avanzabloggen
+- Investera i AI-aktier – Bästa bolagen & tipsen 2026 - Börskollen
 - Skolelever med koncentrationsproblem uppskattar AI-stöd mest - Computer Sweden
 - Hitachi Energy and EcoDataCenter join forces to fast-track development of sustainable high-voltage electrical infrastructure for data centers - Mynewsdesk
-- Allt mer forskning på att förstå ”maskinmedvetande” - Omni – Alla nyheter. Alla perspektiv.
+- Källor: Deepseek värderas till 470 miljarder i ny runda - Omni – Alla nyheter. Alla perspektiv.
 - Stockholm Tech Show 2025: Atos and Microsoft Hackathon – A Collaboration for Future Innovation - Mynewsdesk
-- Metas tidigare AI-chef slår Europarekord – tar in 9 miljarder - Computer Sweden
+- Allt mer forskning på att förstå ”maskinmedvetande” - Omni – Alla nyheter. Alla perspektiv.
 
 ## Business
 
@@ -87,19 +87,19 @@ _Updated: 2026-12-21 21:19_
 - Sambla Group flyttar in i tidigare Spotifylokaler – ny techmiljö stärker tillväxtresan och framtida bankambitioner - Mynewsdesk
 - Sambla Group och Ikano Bank utökar samarbetet för att bredda tillgången till bostadsfinansiering - Mynewsdesk
 - Sambla Group rekryterar Stina Granberg som ny operativ chef - Mynewsdesk
-- Kommentar med anledning av lagrådsremissen Stärkt konsumentskydd på kreditmarknaden - Mynewsdesk
 - Mässan Ekonomi & Företag skapar hållbar co-working med ny Partner Rekomo | Easyfairs Nordic - Mynewsdesk
 - Cormac Barry utsedd till ny styrelseordförande för Sambla Group - Mynewsdesk
 - ESS Group skänker pengar till UNHCR och uppmanar branschkollegorna att göra det samma - Mynewsdesk
 - Hans Skruvfors blir VD för Sambla Group - Mynewsdesk
 - Redpill Linpro och Berget AI inleder samarbete för suverän AI - Mynewsdesk
+- Formue har ingått ett samarbete med BlackRock för att bredda sitt utbud av investeringsmöjligheter, erbjuda lägre kostnader och rusta sina kunder för en ny ekonomisk era - Mynewsdesk
 
 ## Health
 
+- PATH – E-hälsa och hälsodata – Institutionen för kvinnors och barns hälsa - Uppsala universitet
 - Svenaeus Fredrik. The hermeneutics of medicine and the phenomenology of health. Steps towards a philosophy of medical practice - Läkartidningen
 - Vi presenterar OpenAI för hälso- och sjukvård - OpenAI
 - NEKO HEALTH ÖPPNAR I NEW YORK OCH TAR DEN MEST VÄRDEFULLA TIMMEN INOM HÄLSOVÅRDEN TILL USA - PR Newswire
-- PATH – E-hälsa och hälsodata – Institutionen för kvinnors och barns hälsa - Uppsala universitet
 - Generative AI to revolutionize Preventive Medicine | Werlabs - Mynewsdesk
 - SIHI Sweden Konferens 2024 – Centrum för hälsa och hållbarhet - Uppsala universitet
 - “He went back into the closet” - The Nordic Co-operation
@@ -107,8 +107,8 @@ _Updated: 2026-12-21 21:19_
 - Så kan vi arbeta med klimat och miljö i hälso- och sjukvården - Läkartidningen
 - Standarder för medicinskt innehåll hos Kantesti - Kantesti - AI Blood Test Analyzer
 - Hälften av världens befolkning saknar tillgång till säker kirurgi - Läkartidningen
-- Hormonspiral förbättrar livskvaliteten hos kvinnor med riklig mens - Mynewsdesk
 - Så påverkar klimat­förändringar folkhälsan i Sverige och världen - Läkartidningen
+- Hormonspiral förbättrar livskvaliteten hos kvinnor med riklig mens - Mynewsdesk
 - Sjukvård i gråzonen – hybridkrigets utmaningar för svensk akutsjukvård - Läkartidningen
 - Kunskapsgrunden för kvaliteten på utbildningen behöver stärkas - Läkartidningen
 - Förbättringskunskap behöver fortsatt tillämpas i sjukvården - Läkartidningen
@@ -120,19 +120,19 @@ _Updated: 2026-12-21 21:19_
 - Öppen vetenskap vid SLU - SLU
 - NPOF förvandlar misstag till vetenskaplig oredlighet - Läkartidningen
 - NESS activities for the public – Department of Earth Sciences - Uppsala universitet
-- Från AI till honungsbin – ForskarFredag väcker nyfikenhet hos unga - Mynewsdesk
+- 2026-10-20 Seminarium på KSLA: Forskning och innovation, hur motståndskraftiga grödor bidrar till global livsmedelsförsörjning - Mynewsdesk
 - Forskare: Skattepengar ska inte gå till oseriösa tester - Omni – Alla nyheter. Alla perspektiv.
 - Täta band mellan turism och forskning på Svalbard - SLU
-- 2026-10-20 Seminarium på KSLA: Forskning och innovation, hur motståndskraftiga grödor bidrar till global livsmedelsförsörjning - Mynewsdesk
 - När praktisk problemlösning blir ett sätt att forska - Chalmers tekniska högskola
 - Mot ett nytt meriteringssystem för öppen vetenskap - Umeå universitet
 - Urskogar lagrar betydligt mer kol än brukade skogar - Forskning & Framsteg
 - Kurs: Open Science in the Swedish Context 2026 - Svensk nationell datatjänst
 - Sherry Nakhaeizadeh - Uppsala universitet
+- En heldag för kvinnors hälsa i forskningen - Göteborgs universitet
 - Registrering av forskning baserad på nationella hälsoregister - Läkartidningen
 - Wallenberg Initiative Materials Science for Sustainability - Umeå universitet
-- 5 myter om öppen vetenskap - Läkartidningen
 - Ny forskning ökar förståelsen för Titans plasmamiljö / New research advances our understanding of Titan’s plasma environment - Mynewsdesk
+- 5 myter om öppen vetenskap - Läkartidningen
 - ”Dagens peer review-system är inte värt att bevara” - Forskning & Framsteg
 - Framsteg inom vetenskap och matematik med GPT-5.2 - OpenAI
 - Andrea del Valle - Karolinska Institutet
