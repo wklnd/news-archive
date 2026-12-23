@@ -1,24 +1,24 @@
 # Top News Headlines
 
-_Updated: 2026-12-23 00:26_
+_Updated: 2026-12-23 04:55_
 
-- Trump says government signed deal to sell Red Cross headquarters to his library foundation - CBS News
-- Trump to size up Eisenkot and his staying power at their first meeting - Axios
-- Forget impeachment. Dem’s bill would instantly boot 3 conservative Supreme Court justices - SILive.com
-- U.S. Ramps Up Planning for Possible Strikes on Cuba - The New York Times
-- Senate Armed Services to interrogate Hegseth on Iran war in January - Politico
-- California faces more destructive king tides, peaking over holiday weekend - The Guardian
-- Judge orders release of woman arrested by ICE on Seattle airport jet bridge - PBS
-- Trump bets old laws can contain new AI threats - Axios
-- The electoral weakness Buttigieg is working to shore up - Politico
-- Severe storms threaten to snarl holiday travel as Seattle faces lingering power outages - AP News
-- Iran says attack that killed Iranians in Iraq will not go unanswered - Reuters
-- Ukraine strikes Russia with domestically produced ballistic missile for the first time, Zelenskyy says - CBS News
-- Drones Appear to Have Ignited Serbian Arms Plant on Russian Orders - The New York Times
-- Europe brushes off Kushner’s Ukraine ultimatum as ‘hot air’ - POLITICO.eu
-- EU runs short of options to fend off US chip export curbs - POLITICO.eu
-- SpaceX Starship Flight 16 live updates: TOWER CATCH! SpaceX celebrates Starship double landing success - Space
-- Elon Musk just answered my biggest question about getting free SpaceX stock for my kids - Yahoo Finance
-- S&P downgrades Nvidia by one notch amid governance concerns, export scrutiny - Reuters
-- Microsoft Resolves Xbox Outage, Citing Server Issue - WSJ
-- Google is bringing 'Transitive Pairing' to Android, and we've dug into how it works - Android Authority
+- Oscar-winning director and actor Clint Eastwood dead at 96 - CBC
+- 'High-pressure tactics': Vancouver resident loses over $100K to scam days before Christmas - Daily Hive
+- Democrats outraged by Trump administration's plan to sell Red Cross building in D.C. for presidential library - CBC
+- Driver who killed father of 3 gets additional sentence for collision involving Premier Doug Ford - CP24
+- Quebec premier wants to replace ‘Je me souviens’ licence plate motto - CTV News
+- ‘Israel no longer gets a blank cheque’: Eisenkot to meet Trump in Florida - Al Jazeera
+- Hamilton police searching for suspect who allegedly punched cop, stole cruiser - CTV News
+- 'One hell of a storm, b'y:' Wind tears off part of St. John’s apartment roof - CBC
+- Quebec says municipal buildings cannot display menorahs - CBC
+- Toronto, southern Ontario under special weather statement with rain leading up to Christmas - CP24
+- U.S. military conducts exercises in Caribbean Sea amid worsening tensions with Cuba - CBC
+- Canada diversifies trade in tariff-free sectors, while manufacturers struggle - BNN Bloomberg
+- Security Council recommends top official Pollard as interim UN chief - Euronews
+- Chile charges Anglo American executives over copper mine river spill - The Guardian
+- OpenAI is launching a new office in Toronto. Experts are divided over what that means for digital sovereignty - CBC
+- Ottawa's AI course for average Canadians is the length of The Great Gatsby - CBC
+- B.C. man surprised by cash withdrawal limits after federal cyberattack warning - Global News
+- Bombardier cuts 2026 jet delivery target after labour disruptions - The Globe and Mail
+- BIV Forty Under 40 Awards: Shayne Daum - Business in Vancouver
+- Apple pushes iPhone security fix for ‘extremely sophisticated’ cyberattack - Global News
