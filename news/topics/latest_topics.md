@@ -1,29 +1,29 @@
 # Latest News - All Topics
 
-_Updated: 2026-12-23 12:41_
+_Updated: 2026-12-23 20:04_
 
 ## Top Stories
 
-- Över 300 000 Kyjivbor utan el efter attacker – Sörjande samlas i Kiev efter nattens attack – över 20 dödade - SVT Nyheter
-- 23 december 02.49, Brand, Älvkarleby - polisen.se
-- Ytterligare en man begärs häktad efter kryptorånet i Tyresö - Sveriges Radio
-- Så blir vädret under julen - Hudiksvalls Tidning
-- Ombyggt kylskåp bakom villabrand i Malmö i natt - Sydsvenskan
-- DN Direkt – Kvarlevor av människor hittade efter villabrand - Dagens Nyheter
-- DN Direkt – Rekord: 300 svenskar gripna utomlands i år - Dagens Nyheter
-- Då är vi oftast bakfulla – ”passar dåligt” - Dagens Nyheter
-- Myndigheter vill sänka farten i städer till 30 - Corren
-- Bråk i Lysekil – man misshandlad med tillhygge - Bohusläningen
-- Tiotals döda i nytt skred i regnigt Peru - Göteborgs-Posten
-- Direkt – Krisen i Mellanöstern – Eisenkot i Florida inför möte med Trump - Dagens Nyheter
-- Källor: Drönare inblandade i explosionen i Serbien - Hufvudstadsbladet – HBL
-- Mosaik hittad i antik skola – här undervisades Alexander den store av Aristoteles - Dagens Nyheter
-- Nibe handlas upp marginellt efter VD:ns bortgång - Placera.se
-- Energibidrag för småhus försenas – intresset för stort - Sveriges Radio
-- Elpriserna slår mot företagen – varslar om högre inflation - Omni – Alla nyheter. Alla perspektiv.
+- Teknikstrul för Bingolotto inför uppesittarkvällen - Omni – Alla nyheter. Alla perspektiv.
+- Finland har skjutit ner misstänkt drönare - Göteborgs-Posten
+- DN Direkt – Par döms för mord efter grannfejd - Dagens Nyheter
+- Jultrafiken tätnar: ”Börja firandet i bilen” - Svenska Dagbladet
+- Det var stopp i tågtrafiken mellan Kristianstad och Karlskrona - Sveriges Radio
+- Ryssland har attackerat Röda Korsets kontor i Kyjiv – Senaste nytt om kriget i Ukraina - SVT Nyheter
+- Utländsk medborgare häktad för förberedelse till sabotage - SVT Nyheter
+- Nordanstig får böta miljonbelopp efter dödsolycka i snögrottan - Sveriges Radio
+- Här anställer kommunen epaungdomarna – som strögare - Dagens Nyheter
+- JOHAN RUDSTRÖM: Kryptovåldet ett hot mot allas trygghet - UNT
+- Explosion i Serbien ”kan vara ryskt misstag” - Västerbottens-Kuriren
+- DN Direkt – 30-åring blev kvar på äldreboende - Dagens Nyheter
+- Nathan Shachar: Trump och Eisenkot överens om nästan allt i Mar-a-Lago - Dagens Nyheter
+- Nästan 100 magsjuka efter julbord - SVT Nyheter
 - Så duckar Gnosjöföretag de höga elpriserna - Värnamo Nyheter
-- Här är första trailern för Zelda-filmen - FZ.se
-- Apple täpper till allvarlig sårbarhet i Iphone - Computer Sweden
+- Gerteric Lindqvist har avlidit – Idre Himmelfjäll har förlorat en värdefull röst - Siljan News
+- Coop: Kaffepriset vänder nedåt i februari – kampanjpriser under 50 kronor i sikte - Cision News
+- Blandad börsöppning i USA - DI
+- DN Direkt – Speciell supermåne lyser upp julafton - Dagens Nyheter
+- Googles AI-sök har lett till färre besökare på länkade sajter - Computer Sweden
 
 ## World News
 
@@ -32,17 +32,17 @@ _Updated: 2026-12-23 12:41_
 - Fem saker vi tar med oss från Global Series i Tyskland - NHL.com
 - Kan Sheikh Hasina verkligen återvända till Bangladesh? - sydasien.se
 - Sweden’s Global Reputation Remains Strong in a Turbulent World - Global Soft Power Index 2026 confirms Sweden’s stable and attractive international standing - NewsMachine AB
+- Välkommen till Global Dialogue Garden under Almedalsveckan 2026 - UNHCR - The UN Refugee Agency
 - PRESS RELEASE: Global Finance Names The World’s 50 Safest Commercial Banks 2026 - Global Finance Magazine
 - What failure of COP31 reveals about a divided world - BBC
+- Global klimatmanifestation 2028 ska bli "omöjlig att ignorera" - Supermiljöbloggen
 - Karolinska Universitetssjukhuset högt placerat i global rankning - Region Stockholm
 - Kvarnholmen Utveckling tecknar avtal med global hotelloperatör i Nacka - Cision News
 - UNDP lanserar läromedel om global utveckling - United Nations Development Programme
 - Europe's record heatwave shifts east, death toll tops 1,300 - Euronews.com
-- Frondell vinnare i Global Series – inför ögonen på sin farfar - NHL.com
 - Global Series stort för Karlsson: ”Fantastiskt” - NHL.com
-- Ljud och bilder från NHL Global Series Germany - NHL.com
 - Forsberg om Global Series: “En oförglömlig upplevelse” - NHL.com
-- Zetterlund om Global Series: ”Kommit ihop som grupp” - NHL.com
+- Ljud och bilder från NHL Global Series Germany - NHL.com
 - Daly om OS, Global Series och World Cup: "Bra för alla" - NHL.com
 - Hurricanes mot Kraken i 2026 Global Series Finland - NHL.com
 - Senators mot Blackhawks i 2026 NHL Global Series Germany - NHL.com
@@ -50,9 +50,9 @@ _Updated: 2026-12-23 12:41_
 
 ## Technology
 
-- Hanoi vill skapa en digital dal i Hoa Lac. - Vietnam.vn
-- 7 sätt att använda AI i den fysiska världen - Computer Sweden
 - Hanoi påbörjar byggandet av AI-forskningskomplex och datacenter vid Hoa Lac High-Tech Park. - Vietnam.vn
+- 7 sätt att använda AI i den fysiska världen - Computer Sweden
+- Hanoi vill skapa en digital dal i Hoa Lac. - Vietnam.vn
 - Tech CEOs Expect Growth Surge in 2026 as AI Drives Revenues - Techarenan News
 - Kina utökar övervakning i realtid av invånarna - Omni – Alla nyheter. Alla perspektiv.
 - Öppet seminarium: Vem bestämmer? Mänskliga och maskinella bedömningar i krig - Försvarshögskolan
@@ -67,9 +67,9 @@ _Updated: 2026-12-23 12:41_
 - The unprecedented convergence of disruptive technologies is creating a new era for investing - Avanzabloggen
 - Hitachi Energy and EcoDataCenter join forces to fast-track development of sustainable high-voltage electrical infrastructure for data centers - Mynewsdesk
 - Ippon Technologies Launches Data & AI Readiness Assessment in AWS Marketplace, Empowering Organizations to Accelerate AI Success (PR Newswire) - Aktiellt
-- Allt mer forskning på att förstå ”maskinmedvetande” - Omni – Alla nyheter. Alla perspektiv.
-- 290 million for digitalisation of Swedish industry - Vinnova
+- Källor: Deepseek värderas till 470 miljarder i ny runda - Omni – Alla nyheter. Alla perspektiv.
 - Stockholm Tech Show 2025: Atos and Microsoft Hackathon – A Collaboration for Future Innovation - Mynewsdesk
+- Allt mer forskning på att förstå ”maskinmedvetande” - Omni – Alla nyheter. Alla perspektiv.
 
 ## Business
 
@@ -96,45 +96,47 @@ _Updated: 2026-12-23 12:41_
 
 ## Health
 
-- PATH – E-hälsa och hälsodata – Institutionen för kvinnors och barns hälsa - Uppsala universitet
 - Vi presenterar OpenAI för hälso- och sjukvård - OpenAI
 - NEKO HEALTH ÖPPNAR I NEW YORK OCH TAR DEN MEST VÄRDEFULLA TIMMEN INOM HÄLSOVÅRDEN TILL USA - PR Newswire
+- PATH – E-hälsa och hälsodata – Institutionen för kvinnors och barns hälsa - Uppsala universitet
 - Utbildning i klimat och hälsa tar form på läkar­utbildningarna - Läkartidningen
 - Generative AI to revolutionize Preventive Medicine | Werlabs - Mynewsdesk
 - SIHI Sweden Konferens 2024 – Centrum för hälsa och hållbarhet - Uppsala universitet
 - “He went back into the closet” - The Nordic Co-operation
 - Vi presenterar HealthBench - OpenAI
-- Så kan vi arbeta med klimat och miljö i hälso- och sjukvården - Läkartidningen
+- Patientrapporterade utfallsmått bör användas mer i vården - Läkartidningen
 - Standarder för medicinskt innehåll hos Kantesti - Kantesti - AI Blood Test Analyzer
+- Så kan vi arbeta med klimat och miljö i hälso- och sjukvården - Läkartidningen
 - Så påverkar klimat­förändringar folkhälsan i Sverige och världen - Läkartidningen
 - Hormonspiral förbättrar livskvaliteten hos kvinnor med riklig mens - Mynewsdesk
 - Förbättringskunskap behöver fortsatt tillämpas i sjukvården - Läkartidningen
 - Sjukvård i gråzonen – hybridkrigets utmaningar för svensk akutsjukvård - Läkartidningen
 - Låt Sil bli kärnan i framtidens kunskaps- och beslutsstöd - Läkartidningen
 - Kunskapsgrunden för kvaliteten på utbildningen behöver stärkas - Läkartidningen
+- Dags att uppdatera riktlinjerna för medicinsk cannabis i Sverige - Läkartidningen
 
 ## Science
 
 - Kan science fiction rädda klimatet? - Forskning & Framsteg
 - Öppen vetenskap vid SLU - SLU
 - NPOF förvandlar misstag till vetenskaplig oredlighet - Läkartidningen
+- När praktisk problemlösning blir ett sätt att forska - Chalmers tekniska högskola
 - NESS activities for the public – Department of Earth Sciences - Uppsala universitet
 - Från AI till honungsbin – ForskarFredag väcker nyfikenhet hos unga - Mynewsdesk
+- Studenter från University of Science vinner två förstapriser på Euréka 2026 - University of Science, VNU-HCM - Vietnam.vn
 - Forskare: Skattepengar ska inte gå till oseriösa tester - Omni – Alla nyheter. Alla perspektiv.
 - Täta band mellan turism och forskning på Svalbard - SLU
-- 2026-10-20 Seminarium på KSLA: Forskning och innovation, hur motståndskraftiga grödor bidrar till global livsmedelsförsörjning - Mynewsdesk
+- Tio år av löften om öppen vetenskap – när ska Sverige leverera? - Tidningen Curie
 - Mot ett nytt meriteringssystem för öppen vetenskap - Umeå universitet
-- När praktisk problemlösning blir ett sätt att forska - Chalmers tekniska högskola
-- Urskogar lagrar betydligt mer kol än brukade skogar - Forskning & Framsteg
 - Kurs: Open Science in the Swedish Context 2026 - Svensk nationell datatjänst
 - Sherry Nakhaeizadeh - Uppsala universitet
-- Registrering av forskning baserad på nationella hälsoregister - Läkartidningen
-- Wallenberg Initiative Materials Science for Sustainability - Umeå universitet
-- 5 myter om öppen vetenskap - Läkartidningen
-- ”Dagens peer review-system är inte värt att bevara” - Forskning & Framsteg
-- Ny forskning ökar förståelsen för Titans plasmamiljö / New research advances our understanding of Titan’s plasma environment - Mynewsdesk
-- Framsteg inom vetenskap och matematik med GPT-5.2 - OpenAI
+- En heldag för kvinnors hälsa i forskningen - Göteborgs universitet
 - Andrea del Valle - Karolinska Institutet
+- Registrering av forskning baserad på nationella hälsoregister - Läkartidningen
+- ”Dagens peer review-system är inte värt att bevara” - Forskning & Framsteg
+- 5 myter om öppen vetenskap - Läkartidningen
+- SciLifeLab Science Summit; Cancer research: translating life science discoveries to clinical breakthroughs - Uppsala universitet
+- Ny forskning ökar förståelsen för Titans plasmamiljö / New research advances our understanding of Titan’s plasma environment - Mynewsdesk
 
 ## Jordbruk
 
@@ -147,14 +149,14 @@ _Updated: 2026-12-23 12:41_
 - Framtidens jordbruk - European Commission
 - Jord, kor och klimat - SLU
 - Jordbruket har en nyckelroll för att rädda klimatet - Land.se
-- Rätt foder ger jakthunden kraft genom hela säsongen - Mynewsdesk
 - Continental Farmers Group - jätten inom ukrainskt jordbruk - trotsar kriget - ATL
 - Brittiska bönder i massiv protest mot arvsskatten - Jordbruksaktuellt
 - Svenskt lantbruk – Ekonomi, strukturomvandling och självbild efter EU-inträdet - SLU
+- Svenska Bin ger ut boken Honung – En smakupplevelse - Mynewsdesk
 - Bröderna Erik och Martin bygger ett grönskande lantbruk för framtiden - Dala-Demokraten
 - 5 fonder och ETF:er inom jordbruk att överväga - Morningstar
 - Klimatanpassning på gotländska gårdar - Länsstyrelsen
-- Svenska Bin ger ut boken Honung – En smakupplevelse - Mynewsdesk
 - Här är världens största jordbruk - ATL
+- Agri Venture Sweden vill visa upp innovationer inom lantbruket - Land.se
 - Dubbel seger för CLAAS när JAGUAR 1200 och CEMOS AUTO CHOPPING belönas med i FARM MACHINE AWARDS. - Mynewsdesk
 - Släktskapet mellan regenerativt, ekologiskt och andra berättelser om hållbart jordbruk - SLU
