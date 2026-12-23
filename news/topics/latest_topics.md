@@ -1,29 +1,29 @@
 # Latest News - All Topics
 
-_Updated: 2026-12-23 04:45_
+_Updated: 2026-12-23 12:41_
 
 ## Top Stories
 
-- Gadi Eisenkot möter Donald Trump för första gången - SVT Nyheter
-- DN Direkt – Källor: Drönare bakom explosioner i Serbien - Dagens Nyheter
-- Sju döda i ryska attacker - Göteborgs-Posten
-- Man häktad efter kryptorånet i Tyresö – ytterligare en gripen - Sveriges Radio
-- Mer svarvning och färre banarbeten i jul - Järnvägar.nu
-- Johan Jacobsson frias i hovrätten från Brattåsmordet - TV4 Nyheterna
+- Över 300 000 Kyjivbor utan el efter attacker – Sörjande samlas i Kiev efter nattens attack – över 20 dödade - SVT Nyheter
+- 23 december 02.49, Brand, Älvkarleby - polisen.se
+- Ytterligare en man begärs häktad efter kryptorånet i Tyresö - Sveriges Radio
+- Så blir vädret under julen - Hudiksvalls Tidning
+- Ombyggt kylskåp bakom villabrand i Malmö i natt - Sydsvenskan
+- DN Direkt – Kvarlevor av människor hittade efter villabrand - Dagens Nyheter
+- DN Direkt – Rekord: 300 svenskar gripna utomlands i år - Dagens Nyheter
+- Då är vi oftast bakfulla – ”passar dåligt” - Dagens Nyheter
 - Myndigheter vill sänka farten i städer till 30 - Corren
-- SD-topp ifrågasätter att landsbygdsministern sitter kvar: ”Gränslöst” - Dagens Nyheter
-- 22 december 20.25, Rån, Olofström - polisen.se
-- En stillastående personbil ger ett körfält blockerat på E4 - UNT
-- DN Direkt – Roblox stäms av USA för att ”vilseleda föräldrar” - Dagens Nyheter
-- Person genom isen i Östersund - Expressen
-- USA:s militär övar nära Kuba - Hufvudstadsbladet – HBL
+- Bråk i Lysekil – man misshandlad med tillhygge - Bohusläningen
+- Tiotals döda i nytt skred i regnigt Peru - Göteborgs-Posten
+- Direkt – Krisen i Mellanöstern – Eisenkot i Florida inför möte med Trump - Dagens Nyheter
+- Källor: Drönare inblandade i explosionen i Serbien - Hufvudstadsbladet – HBL
 - Mosaik hittad i antik skola – här undervisades Alexander den store av Aristoteles - Dagens Nyheter
-- Bönderna Eskils och Olas elräkning mer än fördubblad - Kristianstadsbladet
-- Elbörsens vd om höga priserna: ”Perfekt storm” • Försvarar prissättningsmodellen - Expressen
-- New York-börserna faller under press från halvledaraktier - Affärsvärlden
-- Stockholmsbörsen steg fjärde dagen i rad - EFN
-- Apple täpper till allvarlig sårbarhet i Iphone - Computer Sweden
+- Nibe handlas upp marginellt efter VD:ns bortgång - Placera.se
+- Energibidrag för småhus försenas – intresset för stort - Sveriges Radio
+- Elpriserna slår mot företagen – varslar om högre inflation - Omni – Alla nyheter. Alla perspektiv.
+- Så duckar Gnosjöföretag de höga elpriserna - Värnamo Nyheter
 - Här är första trailern för Zelda-filmen - FZ.se
+- Apple täpper till allvarlig sårbarhet i Iphone - Computer Sweden
 
 ## World News
 
@@ -38,7 +38,6 @@ _Updated: 2026-12-23 04:45_
 - Kvarnholmen Utveckling tecknar avtal med global hotelloperatör i Nacka - Cision News
 - UNDP lanserar läromedel om global utveckling - United Nations Development Programme
 - Europe's record heatwave shifts east, death toll tops 1,300 - Euronews.com
-- “Healing Journey Thailand” – TAT Prepares Global Campaign to Position Thailand as a World-Class Healing Destination - Via TT
 - Frondell vinnare i Global Series – inför ögonen på sin farfar - NHL.com
 - Global Series stort för Karlsson: ”Fantastiskt” - NHL.com
 - Ljud och bilder från NHL Global Series Germany - NHL.com
@@ -46,18 +45,19 @@ _Updated: 2026-12-23 04:45_
 - Zetterlund om Global Series: ”Kommit ihop som grupp” - NHL.com
 - Daly om OS, Global Series och World Cup: "Bra för alla" - NHL.com
 - Hurricanes mot Kraken i 2026 Global Series Finland - NHL.com
+- Senators mot Blackhawks i 2026 NHL Global Series Germany - NHL.com
 - Ögonblick vi minns från Global Series i Sverige - NHL.com
 
 ## Technology
 
+- Hanoi vill skapa en digital dal i Hoa Lac. - Vietnam.vn
 - 7 sätt att använda AI i den fysiska världen - Computer Sweden
+- Hanoi påbörjar byggandet av AI-forskningskomplex och datacenter vid Hoa Lac High-Tech Park. - Vietnam.vn
 - Tech CEOs Expect Growth Surge in 2026 as AI Drives Revenues - Techarenan News
 - Kina utökar övervakning i realtid av invånarna - Omni – Alla nyheter. Alla perspektiv.
-- Hanoi vill skapa en digital dal i Hoa Lac. - Vietnam.vn
-- Data Centre Expo Sweden - Mynewsdesk
-- Hanoi påbörjar byggandet av AI-forskningskomplex och datacenter vid Hoa Lac High-Tech Park. - Vietnam.vn
 - Öppet seminarium: Vem bestämmer? Mänskliga och maskinella bedömningar i krig - Försvarshögskolan
 - Victor Galaz: AI and Climate Change – the Good, the Bad, the Ugly - Institutet för framtidsstudier
+- Data Centre Expo Sweden - Mynewsdesk
 - AI Can Make Society Richer—If Politics Doesn’t Get in the Way - ekonomistas.se
 - Net Health NEXT 2026 Sets the Stage for AI-Powered, Human-Centered Care (PR Newswire) - Aktiellt
 - Abozar Nasirahmadi, professor i digitalisering med inriktning mot jordbrukets teknologi - SLU
@@ -67,9 +67,9 @@ _Updated: 2026-12-23 04:45_
 - The unprecedented convergence of disruptive technologies is creating a new era for investing - Avanzabloggen
 - Hitachi Energy and EcoDataCenter join forces to fast-track development of sustainable high-voltage electrical infrastructure for data centers - Mynewsdesk
 - Ippon Technologies Launches Data & AI Readiness Assessment in AWS Marketplace, Empowering Organizations to Accelerate AI Success (PR Newswire) - Aktiellt
-- Källor: Deepseek värderas till 470 miljarder i ny runda - Omni – Alla nyheter. Alla perspektiv.
-- Stockholm Tech Show 2025: Atos and Microsoft Hackathon – A Collaboration for Future Innovation - Mynewsdesk
 - Allt mer forskning på att förstå ”maskinmedvetande” - Omni – Alla nyheter. Alla perspektiv.
+- 290 million for digitalisation of Swedish industry - Vinnova
+- Stockholm Tech Show 2025: Atos and Microsoft Hackathon – A Collaboration for Future Innovation - Mynewsdesk
 
 ## Business
 
@@ -104,35 +104,35 @@ _Updated: 2026-12-23 04:45_
 - SIHI Sweden Konferens 2024 – Centrum för hälsa och hållbarhet - Uppsala universitet
 - “He went back into the closet” - The Nordic Co-operation
 - Vi presenterar HealthBench - OpenAI
-- Patientrapporterade utfallsmått bör användas mer i vården - Läkartidningen
-- Standarder för medicinskt innehåll hos Kantesti - Kantesti - AI Blood Test Analyzer
 - Så kan vi arbeta med klimat och miljö i hälso- och sjukvården - Läkartidningen
+- Standarder för medicinskt innehåll hos Kantesti - Kantesti - AI Blood Test Analyzer
 - Så påverkar klimat­förändringar folkhälsan i Sverige och världen - Läkartidningen
 - Hormonspiral förbättrar livskvaliteten hos kvinnor med riklig mens - Mynewsdesk
 - Förbättringskunskap behöver fortsatt tillämpas i sjukvården - Läkartidningen
 - Sjukvård i gråzonen – hybridkrigets utmaningar för svensk akutsjukvård - Läkartidningen
+- Låt Sil bli kärnan i framtidens kunskaps- och beslutsstöd - Läkartidningen
 - Kunskapsgrunden för kvaliteten på utbildningen behöver stärkas - Läkartidningen
 
 ## Science
 
 - Kan science fiction rädda klimatet? - Forskning & Framsteg
-- NPOF förvandlar misstag till vetenskaplig oredlighet - Läkartidningen
 - Öppen vetenskap vid SLU - SLU
+- NPOF förvandlar misstag till vetenskaplig oredlighet - Läkartidningen
 - NESS activities for the public – Department of Earth Sciences - Uppsala universitet
 - Från AI till honungsbin – ForskarFredag väcker nyfikenhet hos unga - Mynewsdesk
 - Forskare: Skattepengar ska inte gå till oseriösa tester - Omni – Alla nyheter. Alla perspektiv.
 - Täta band mellan turism och forskning på Svalbard - SLU
 - 2026-10-20 Seminarium på KSLA: Forskning och innovation, hur motståndskraftiga grödor bidrar till global livsmedelsförsörjning - Mynewsdesk
-- När praktisk problemlösning blir ett sätt att forska - Chalmers tekniska högskola
 - Mot ett nytt meriteringssystem för öppen vetenskap - Umeå universitet
+- När praktisk problemlösning blir ett sätt att forska - Chalmers tekniska högskola
 - Urskogar lagrar betydligt mer kol än brukade skogar - Forskning & Framsteg
 - Kurs: Open Science in the Swedish Context 2026 - Svensk nationell datatjänst
 - Sherry Nakhaeizadeh - Uppsala universitet
 - Registrering av forskning baserad på nationella hälsoregister - Läkartidningen
 - Wallenberg Initiative Materials Science for Sustainability - Umeå universitet
 - 5 myter om öppen vetenskap - Läkartidningen
-- Ny forskning ökar förståelsen för Titans plasmamiljö / New research advances our understanding of Titan’s plasma environment - Mynewsdesk
 - ”Dagens peer review-system är inte värt att bevara” - Forskning & Framsteg
+- Ny forskning ökar förståelsen för Titans plasmamiljö / New research advances our understanding of Titan’s plasma environment - Mynewsdesk
 - Framsteg inom vetenskap och matematik med GPT-5.2 - OpenAI
 - Andrea del Valle - Karolinska Institutet
 
@@ -143,18 +143,18 @@ _Updated: 2026-12-23 04:45_
 - Lantbrukslogik – nu och i framtiden - SLU
 - Odlingslandskapet - Naturvårdsverket
 - Producenterna slår larm om S-gruppens makt – här är alternativet från Sydkorea - Yle
-- Rätt foder ger jakthunden kraft genom hela säsongen - Mynewsdesk
-- Jord, kor och klimat - SLU
+- Tio svenska ekoföretag satsar på den brittiska marknaden - Mynewsdesk
 - Framtidens jordbruk - European Commission
+- Jord, kor och klimat - SLU
 - Jordbruket har en nyckelroll för att rädda klimatet - Land.se
+- Rätt foder ger jakthunden kraft genom hela säsongen - Mynewsdesk
 - Continental Farmers Group - jätten inom ukrainskt jordbruk - trotsar kriget - ATL
 - Brittiska bönder i massiv protest mot arvsskatten - Jordbruksaktuellt
 - Svenskt lantbruk – Ekonomi, strukturomvandling och självbild efter EU-inträdet - SLU
 - Bröderna Erik och Martin bygger ett grönskande lantbruk för framtiden - Dala-Demokraten
 - 5 fonder och ETF:er inom jordbruk att överväga - Morningstar
 - Klimatanpassning på gotländska gårdar - Länsstyrelsen
-- Dubbel seger för CLAAS när JAGUAR 1200 och CEMOS AUTO CHOPPING belönas med i FARM MACHINE AWARDS. - Mynewsdesk
+- Svenska Bin ger ut boken Honung – En smakupplevelse - Mynewsdesk
 - Här är världens största jordbruk - ATL
-- Visning av uppkomst efter direktsådd - Land.se
-- Agri Venture Sweden vill visa upp innovationer inom lantbruket - Land.se
+- Dubbel seger för CLAAS när JAGUAR 1200 och CEMOS AUTO CHOPPING belönas med i FARM MACHINE AWARDS. - Mynewsdesk
 - Släktskapet mellan regenerativt, ekologiskt och andra berättelser om hållbart jordbruk - SLU
