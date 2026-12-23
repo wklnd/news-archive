@@ -1,24 +1,24 @@
 # Top News Headlines
 
-_Updated: 2026-12-23 12:54_
+_Updated: 2026-12-23 20:12_
 
-- Eisenkot says he and Trump agreed to thwart Iran's chemical weapons program - Axios
+- Christmas storm snarls holiday travel with deadly tornadoes and blizzards - NBC News
+- Legal Groups Demand Eric Trump’s Messages Over Controversial Red Cross Headquarters Sale - Forbes
+- Waltz fires parting shots at UN, warns Cuba’s communist rulers ahead of White House move - Fox News
+- DA says human remains found in car believed to be missing Haverhill toddler - WCVB
+- Senate Democrats ask watchdog to probe the integrity of U.S. statistics under Trump - NPR
+- The U.S. Takeover of Venezuela: Backroom Deals and Democracy Deferred - The New York Times
 - Former Oakland Mayor Sheng Thao Is Found Guilty of Corruption - The New York Times
-- Trump says his library foundation is buying Red Cross headquarters for White House expansion project - PBS
-- Iowa DOT close parts of I-35, I-80 ahead of winter storm - KCCI
-- Over Or Under? Setting The Snow Line For Twin Cities Suburbs - Patch
-- US says all Somali refugees must leave by February 15 or face deportation - Al Jazeera
-- Inside DeSantis’ Mar-a-Lago AI warnings over crab cocktail - Politico
-- Heavy rain raises flood risk in Maine through Christmas Day - WMTW
-- The Trump Administration Might Launch Military Strikes On Cuba Soon - Rolling Stone
-- After an eligibility challenge, Georgia judge overturns victory of Democratic state House candidate - PBS
-- Ukraine hit first Russian target with homegrown ballistic missile, Zelenskyy says - POLITICO.eu
-- Report: Russian drones apparently caused Serbia munitions plant blast - Euronews
-- Famine to hit several areas of South Sudan imminently, experts warn - Al Jazeera
-- Iran says attack that killed Iranians in Iraq will not go unanswered - Reuters
-- Trump says, 'We'll see' when asked if he will sign AI chips export control bill - Reuters
-- SpaceX Recovers Its Entire Starship Launch Vehicle For The First Time - Engadget
-- Asia stocks mixed as traders weigh U.S. chip curbs, await PCE inflation - Investing.com
-- Stock futures fall as release of Fed’s preferred inflation gauge looms: Live updates - CNBC
-- Violet Phone announced for $99 with open-source VioletOS, no Android or Linux - Notebookcheck
-- Xbox Live Reports ‘Major Outage’ Preventing Users From Signing In - Variety
+- Twin Cities Snow Totals Just Went Up: What The New Forecast Shows - Patch
+- Millions in California brace for ‘king tides’ and flooding amid cold snap - The Guardian
+- Multiple Des Moines roads face closures during heavy winter storm - KCCI
+- An hourslong Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine - AP News
+- Mute beside Trump, voluble in Hebrew soon after: Eisenkot’s baffling, costly misjudgment - The Times of Israel
+- Report: Russian drones apparently caused Serbia munitions plant blast - Euronews.com
+- Finland Shoots Down Suspect Drone or Missile in Its Airspace - Bloomberg.com
+- Stock Market Today: Nasdaq Slips After Hot Inflation Reading as Trump Casts Uncertainty Over Chip Bill - WSJ
+- FDA will decide next year whether to approve the first psychedelic medicine for depression - AP News
+- Anthropic AI agents lied, cheated more than company knew, independent evaluator says - Reuters
+- A Trump Account could make your kid a millionaire—but financial experts warn of a catch - Fortune
+- Dylan Bakalar's Top 10 Games of 2026 - Giant Bomb
+- Apple just revealed how much babying its iPhone Duo needs - PhoneArena
