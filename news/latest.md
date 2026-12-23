@@ -1,24 +1,24 @@
 # Top News Headlines
 
-_Updated: 2026-12-23 04:55_
+_Updated: 2026-12-23 12:54_
 
-- Oscar-winning director and actor Clint Eastwood dead at 96 - CBC
-- 'High-pressure tactics': Vancouver resident loses over $100K to scam days before Christmas - Daily Hive
-- Democrats outraged by Trump administration's plan to sell Red Cross building in D.C. for presidential library - CBC
-- Driver who killed father of 3 gets additional sentence for collision involving Premier Doug Ford - CP24
-- Quebec premier wants to replace ‘Je me souviens’ licence plate motto - CTV News
-- ‘Israel no longer gets a blank cheque’: Eisenkot to meet Trump in Florida - Al Jazeera
-- Hamilton police searching for suspect who allegedly punched cop, stole cruiser - CTV News
-- 'One hell of a storm, b'y:' Wind tears off part of St. John’s apartment roof - CBC
-- Quebec says municipal buildings cannot display menorahs - CBC
-- Toronto, southern Ontario under special weather statement with rain leading up to Christmas - CP24
-- U.S. military conducts exercises in Caribbean Sea amid worsening tensions with Cuba - CBC
-- Canada diversifies trade in tariff-free sectors, while manufacturers struggle - BNN Bloomberg
-- Security Council recommends top official Pollard as interim UN chief - Euronews
-- Chile charges Anglo American executives over copper mine river spill - The Guardian
-- OpenAI is launching a new office in Toronto. Experts are divided over what that means for digital sovereignty - CBC
-- Ottawa's AI course for average Canadians is the length of The Great Gatsby - CBC
-- B.C. man surprised by cash withdrawal limits after federal cyberattack warning - Global News
-- Bombardier cuts 2026 jet delivery target after labour disruptions - The Globe and Mail
-- BIV Forty Under 40 Awards: Shayne Daum - Business in Vancouver
-- Apple pushes iPhone security fix for ‘extremely sophisticated’ cyberattack - Global News
+- Eisenkot says he and Trump agreed to thwart Iran's chemical weapons program - Axios
+- Former Oakland Mayor Sheng Thao Is Found Guilty of Corruption - The New York Times
+- Trump says his library foundation is buying Red Cross headquarters for White House expansion project - PBS
+- Iowa DOT close parts of I-35, I-80 ahead of winter storm - KCCI
+- Over Or Under? Setting The Snow Line For Twin Cities Suburbs - Patch
+- US says all Somali refugees must leave by February 15 or face deportation - Al Jazeera
+- Inside DeSantis’ Mar-a-Lago AI warnings over crab cocktail - Politico
+- Heavy rain raises flood risk in Maine through Christmas Day - WMTW
+- The Trump Administration Might Launch Military Strikes On Cuba Soon - Rolling Stone
+- After an eligibility challenge, Georgia judge overturns victory of Democratic state House candidate - PBS
+- Ukraine hit first Russian target with homegrown ballistic missile, Zelenskyy says - POLITICO.eu
+- Report: Russian drones apparently caused Serbia munitions plant blast - Euronews
+- Famine to hit several areas of South Sudan imminently, experts warn - Al Jazeera
+- Iran says attack that killed Iranians in Iraq will not go unanswered - Reuters
+- Trump says, 'We'll see' when asked if he will sign AI chips export control bill - Reuters
+- SpaceX Recovers Its Entire Starship Launch Vehicle For The First Time - Engadget
+- Asia stocks mixed as traders weigh U.S. chip curbs, await PCE inflation - Investing.com
+- Stock futures fall as release of Fed’s preferred inflation gauge looms: Live updates - CNBC
+- Violet Phone announced for $99 with open-source VioletOS, no Android or Linux - Notebookcheck
+- Xbox Live Reports ‘Major Outage’ Preventing Users From Signing In - Variety
