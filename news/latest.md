@@ -1,24 +1,24 @@
 # Top News Headlines
 
-_Updated: 2026-12-24 01:30_
+_Updated: 2026-12-24 05:42_
 
+- Trump signs sweeping farm bill at Mar-a-Lago - CBS News
 - Snow and heavy rains are making a mess of Christmas holiday travel - AP News
-- U.S., China extend trade truce by six months as Trump weighs AI chip export bill - CNBC
-- SpaceX says it slowed Starlink in Ukraine over unauthorized drone use - Reuters
-- Rep. Rick Larsen on whether Democrats can stop Trump's plan to sell Red Cross HQ - NPR
-- US judge temporarily blocks Trump effort to deport Somali refugees - Reuters
-- Exclusive: Zelensky says he warned Trump hours before massive Russian attack - Axios
-- Jury Finds Former Oakland Mayor Sheng Thao Guilty of All Charges - KQED
-- A 5-year farm bill to expand ethanol in gasoline and delay SNAP changes becomes law - AP News
-- Georgia Democrat files emergency appeal after judge declares House District 161 midterm win invalid - CBS News
-- Three dead, two injured in Texas warehouse collapse - NBC News
+- US, China to extend trade truce for six months despite chip tensions - Reuters
+- Three dead, three injured in Texas warehouse collapse - NBC News
+- Pentagon deliberates Cuba military options as signs of action multiply - The Hill
+- Trump admin sidelines 36,000 truckers who failed English proficiency requirements amid safety crackdown - Fox News
+- UAE investors are pulling stake in Trump family-linked crypto firm - AP News
+- How a small Mar-a-Lago gathering erupted into a clash between Trump officials: ‘I will destroy you’ - Politico
+- Venezuelan man shot by ICE in Texas released from federal custody - The Guardian
+- 6 Cuban exiles, including an American, locked in Havana prison as U.S. weighs military action against island's regime - CBS News
 - After "great meeting" with Eisenkot, Trump tells Axios Iran strikes "not urgent" - Axios
-- Prosecutors Drop Charges Against Author Whose Vampire Novel They Say Inspired a Murder - The New York Times
-- Beirut’s Christmas tree goes up in flames during protests - The Washington Post
-- Kenya declared Ebola-free after 42 days with no new infections - Courthouse News
-- UAE investors donate stake in Trump-backed crypto venture as Democratic oversight looms - NBC News
+- Russian strikes kill at least 20 across Ukraine before Christmas ceasefire - Al Jazeera
+- Court closes case against Mexican vampire author accused of inciting real-life murder - AP News
+- UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General - UN News
 - Gasoline tempers monthly US PCE inflation, but price pressures remain elevated - Reuters
-- A Trump Account could make your kid a millionaire—but financial experts warn of a catch - Fortune
-- A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race - CNBC
-- Dylan Bakalar's Top 10 Games of 2026 - Giant Bomb
+- SpaceX stock donations sparked 2.3 million Trump Account sign-ups. There's still time to claim yours. - Yahoo Finance
+- Anthropic Stock Rallies To Break Skid Amid Opus Excitement - Investor's Business Daily
+- China Mulls Rare Earth Curbs Over US Chip Bill, Reuters Says - Bloomberg.com
 - iPhone Duo 2 Rumored to Get iPhone 18 Pro-Style Camera Plateau - MacRumors
+- This $800 Phone Is One of the Most Underrated Flagships of 2026 - CNET
