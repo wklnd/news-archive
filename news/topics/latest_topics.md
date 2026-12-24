@@ -1,35 +1,37 @@
 # Latest News - All Topics
 
-_Updated: 2026-12-24 01:24_
+_Updated: 2026-12-24 13:50_
 
 ## Top Stories
 
-- USA:s elitförband kan redan vara på Guantánamo – oro för attack mot Havanna - Dagens Nyheter
-- Dödliga ryska angrepp – Röda Korsets hus i lågor - Corren
-- Över 50 döda i skred i regnigt Peru - TV4 Nyheterna
-- Gängmannen erkände allt – efter fem år på flykt - Göteborgs-Posten
-- Singelolycka på E4 – bil ska ha snurrat runt - Värnamo Nyheter
-- Nästan 100 magsjuka efter julbord - SVT Nyheter
-- Person häktad för förberedelse till sabotage i Karlskoga - Nya Wermlands-Tidningen
-- Fryst bistånd väcker oro hos hjälporganisationer: ”Vi är väldigt beroende” - Dagens Nyheter
-- Umeåforskare ser lovande resultat för vaccin mot magsäckscancer - SVT Nyheter
-- JOHAN RUDSTRÖM: Kryptovåldet ett hot mot allas trygghet - UNT
-- Space X: Begränsar Starlink i Ukraina - Göteborgs-Posten
-- Explosion i Serbien ”kan vara ryskt misstag” - Corren
-- Nathan Shachar: Trump och Eisenkot överens om nästan allt i Mar-a-Lago - Dagens Nyheter
-- Putins krigsöverdrifter har nått rekordnivåer - Dagens Nyheter
-- ”Galen” våg av läckor – data säljs på darknet - Svenska Dagbladet
-- Volvo Cars vd om förlusterna i Kina: ”Måste lösas lokalt” - Dagens Nyheter
-- S vill krympa vindkraftveto: ”Då hade elpriserna varit lägre” - TV4 Nyheterna
-- Wall Street stiger – Anthropic rusar - EFN
-- Speciell supermåne i natt - Nerikes Allehanda
-- Meta varnar iPhone-användare att uppdatera iOS omedelbart efter att ha upptäckt skadlig programvara som utnyttjar en sårbarhet. - Vietnam.vn
+- Drönaren hittad – utreds som luftrumskränkning - Hufvudstadsbladet – HBL
+- Heilande docka utreds som hets mot folkgrupp - Dagens Nyheter
+- Kryptorån i Sverige: 60 gripna, så skyddar du dig - shattered.io
+- Julbad på ”kallis” trots elsmocka: ”Får ta smällen” - Omni – Alla nyheter. Alla perspektiv.
+- Man anhållen efter misstänkt mordförsök i Kristianstad - SVT Nyheter
+- Han möter inlåsta barnen under jul: Vill träffa mamma - Aftonbladet
+- Tomten finns – i 60 auktoriserade exemplar - Dagens Nyheter
+- 24 december 07.43, Skadegörelse, Klippan - polisen.se
+- Maria Malmer Stenergard om UD-krisen: ”Människor var så ledsna” - Dagens Nyheter
+- DN Direkt – Fortsatt långa köer efter stoppet på E4 - Dagens Nyheter
+- Vapenvila i kraft – Zelenskyj vill förlänga den - Dagens Nyheter
+- Bebis död – kastades från tredje våningen - TV4 Nyheterna
+- Trump: Kuba är fint – men har ingen olja - Hufvudstadsbladet – HBL
+- Ryssland anklagar Ukraina för att bryta vapenvilan – Sörjande samlas i Kiev efter nattens attack – över 20 dödade - SVT Nyheter
+- AI bakom våg av dataintrång: ”Inget tyder på att det avtar” - Dagens Nyheter
+- USA: Tullpausen med Kina förlängs med sex månader - Sveriges Radio
+- Här göms det hemliga julmust-receptet – 700 ton extrakt tillverkas - Hudiksvalls Tidning
+- Volvo Cars vd: Sparpaketet blir större än aviserat - Omni – Alla nyheter. Alla perspektiv.
+- Speciell supermåne – natten till julafton - Nerikes Allehanda
+- Bästa självtömmande robotdammsugarna - Omni – Alla nyheter. Alla perspektiv.
 
 ## World News
 
-- Global stålproduktion minskade i november - Bergsmannen
+- Anna Lasses om biståndsbeslutet: ”Det får stå för Forssell” - Global Bar Magazine
 - Frondell, Blackhawks stärkta av Global Series - NHL.com
+- Global stålproduktion minskade i november - Bergsmannen
 - Fem saker vi tar med oss från Global Series i Tyskland - NHL.com
+- GT World Challenge Asia 2026, Shanghai International Circuit, China på idag 07:35 - TV.nu
 - Kan Sheikh Hasina verkligen återvända till Bangladesh? - sydasien.se
 - Sweden’s Global Reputation Remains Strong in a Turbulent World - Global Soft Power Index 2026 confirms Sweden’s stable and attractive international standing - NewsMachine AB
 - PRESS RELEASE: Global Finance Names The World’s 50 Safest Commercial Banks 2026 - Global Finance Magazine
@@ -39,10 +41,8 @@ _Updated: 2026-12-24 01:24_
 - Kvarnholmen Utveckling tecknar avtal med global hotelloperatör i Nacka - Cision News
 - UNDP lanserar läromedel om global utveckling - United Nations Development Programme
 - Europe's record heatwave shifts east, death toll tops 1,300 - Euronews.com
-- “Healing Journey Thailand” – TAT Prepares Global Campaign to Position Thailand as a World-Class Healing Destination - Via TT
 - Forsberg om Global Series: “En oförglömlig upplevelse” - NHL.com
 - Global Series stort för Karlsson: ”Fantastiskt” - NHL.com
-- Ljud och bilder från NHL Global Series Germany - NHL.com
 - Daly om OS, Global Series och World Cup: "Bra för alla" - NHL.com
 - Hurricanes mot Kraken i 2026 Global Series Finland - NHL.com
 - Senators mot Blackhawks i 2026 NHL Global Series Germany - NHL.com
@@ -55,7 +55,6 @@ _Updated: 2026-12-24 01:24_
 - Hanoi vill skapa en digital dal i Hoa Lac. - Vietnam.vn
 - Tech CEOs Expect Growth Surge in 2026 as AI Drives Revenues - Techarenan News
 - Kina utökar övervakning i realtid av invånarna - Omni – Alla nyheter. Alla perspektiv.
-- Öppet seminarium: Vem bestämmer? Mänskliga och maskinella bedömningar i krig - Försvarshögskolan
 - Victor Galaz: AI and Climate Change – the Good, the Bad, the Ugly - Institutet för framtidsstudier
 - Data Centre Expo Sweden - Mynewsdesk
 - AI Can Make Society Richer—If Politics Doesn’t Get in the Way - ekonomistas.se
@@ -65,6 +64,7 @@ _Updated: 2026-12-24 01:24_
 - Excellenskluster för banbrytande teknik - Vinnova
 - Timnit Gebru - Right Livelihood
 - The unprecedented convergence of disruptive technologies is creating a new era for investing - Avanzabloggen
+- Investera i AI-aktier – Bästa bolagen & tipsen 2026 - Börskollen
 - Hitachi Energy and EcoDataCenter join forces to fast-track development of sustainable high-voltage electrical infrastructure for data centers - Mynewsdesk
 - Ippon Technologies Launches Data & AI Readiness Assessment in AWS Marketplace, Empowering Organizations to Accelerate AI Success (PR Newswire) - Aktiellt
 - Allt mer forskning på att förstå ”maskinmedvetande” - Omni – Alla nyheter. Alla perspektiv.
@@ -73,26 +73,26 @@ _Updated: 2026-12-24 01:24_
 
 ## Business
 
-- 16 företag får utmärkelsen Sweden’s Best Managed Companies 2026 - Deloitte
-- Framtidens värdeskapande kräver resiliens - EY
 - Lendo integrerar Kreddy under sitt varumärke – vässar erbjudandet som Sveriges största jämförelsetjänst för lån - Mynewsdesk
+- Framtidens värdeskapande kräver resiliens - EY
+- Redpill Linpro och Berget AI inleder samarbete för suverän AI - Mynewsdesk
+- 16 företag får utmärkelsen Sweden’s Best Managed Companies 2026 - Deloitte
 - Ukrainska borgmästare till finländska företag: Hjälp oss bygga upp landet - Yle
 - Airon tar in investering från Meanings Capital Partners för att accelerera utvecklingen av europeisk AI-infrastruktur - Mynewsdesk
-- Redpill Linpro och Berget AI inleder samarbete för suverän AI - Mynewsdesk
 - 17 företag får utmärkelsen Sweden’s Best Managed Companies 2025 - Deloitte
 - Verkligt värde bortom tillväxtkurvorna – dags att omdefiniera framgång - EY
-- Sambla Group stärker riskhanteringen med utnämningen av Thom Gustafsson till Chief Risk Officer - Mynewsdesk
 - Ny hållbarhetsagenda inom EU – så förbereder du ditt företag - Deloitte
+- Sambla Group stärker riskhanteringen med utnämningen av Thom Gustafsson till Chief Risk Officer - Mynewsdesk
 - Startupbolaget Abundry lanseras för att bygga intelligenslagret för energiomställningen - Mynewsdesk
 - Sambla Group rekryterar Eveliina Hultén som Director of Product – stärker satsningen på att bli den trygga partnern för privatekonomi genom hela livet - Mynewsdesk
 - Sambla Group flyttar in i tidigare Spotifylokaler – ny techmiljö stärker tillväxtresan och framtida bankambitioner - Mynewsdesk
-- Sambla Group och Ikano Bank utökar samarbetet för att bredda tillgången till bostadsfinansiering - Mynewsdesk
 - Sambla Group rekryterar Stina Granberg som ny operativ chef - Mynewsdesk
 - Kommentar med anledning av lagrådsremissen Stärkt konsumentskydd på kreditmarknaden - Mynewsdesk
-- Mässan Ekonomi & Företag skapar hållbar co-working med ny Partner Rekomo | Easyfairs Nordic - Mynewsdesk
 - Cormac Barry utsedd till ny styrelseordförande för Sambla Group - Mynewsdesk
 - ESS Group skänker pengar till UNHCR och uppmanar branschkollegorna att göra det samma - Mynewsdesk
 - Hans Skruvfors blir VD för Sambla Group - Mynewsdesk
+- Formue har ingått ett samarbete med BlackRock för att bredda sitt utbud av investeringsmöjligheter, erbjuda lägre kostnader och rusta sina kunder för en ny ekonomisk era - Mynewsdesk
+- Vilja tar in 40 miljoner kronor för fortsatt kraftig tillväxt och internationell expansion - Mynewsdesk
 
 ## Health
 
@@ -100,29 +100,27 @@ _Updated: 2026-12-24 01:24_
 - NEKO HEALTH ÖPPNAR I NEW YORK OCH TAR DEN MEST VÄRDEFULLA TIMMEN INOM HÄLSOVÅRDEN TILL USA - PR Newswire
 - PATH – E-hälsa och hälsodata – Institutionen för kvinnors och barns hälsa - Uppsala universitet
 - Utbildning i klimat och hälsa tar form på läkar­utbildningarna - Läkartidningen
-- Generative AI to revolutionize Preventive Medicine | Werlabs - Mynewsdesk
 - SIHI Sweden Konferens 2024 – Centrum för hälsa och hållbarhet - Uppsala universitet
 - “He went back into the closet” - The Nordic Co-operation
 - Vi presenterar HealthBench - OpenAI
 - Patientrapporterade utfallsmått bör användas mer i vården - Läkartidningen
 - Standarder för medicinskt innehåll hos Kantesti - Kantesti - AI Blood Test Analyzer
-- Så kan vi arbeta med klimat och miljö i hälso- och sjukvården - Läkartidningen
 - Hälften av världens befolkning saknar tillgång till säker kirurgi - Läkartidningen
 - Hormonspiral förbättrar livskvaliteten hos kvinnor med riklig mens - Mynewsdesk
+- Så kan vi arbeta med klimat och miljö i hälso- och sjukvården - Läkartidningen
 - Förbättringskunskap behöver fortsatt tillämpas i sjukvården - Läkartidningen
 - Så påverkar klimat­förändringar folkhälsan i Sverige och världen - Läkartidningen
-- Låt Sil bli kärnan i framtidens kunskaps- och beslutsstöd - Läkartidningen
 - Kunskapsgrunden för kvaliteten på utbildningen behöver stärkas - Läkartidningen
 - Dags att uppdatera riktlinjerna för medicinsk cannabis i Sverige - Läkartidningen
+- »SLF bör bryta med sin israeliska motsvarighet« - Läkartidningen
 
 ## Science
 
 - Kan science fiction rädda klimatet? - Forskning & Framsteg
-- NPOF förvandlar misstag till vetenskaplig oredlighet - Läkartidningen
 - Öppen vetenskap vid SLU - SLU
+- NPOF förvandlar misstag till vetenskaplig oredlighet - Läkartidningen
 - NESS activities for the public – Department of Earth Sciences - Uppsala universitet
 - Från AI till honungsbin – ForskarFredag väcker nyfikenhet hos unga - Mynewsdesk
-- Forskare: Skattepengar ska inte gå till oseriösa tester - Omni – Alla nyheter. Alla perspektiv.
 - Täta band mellan turism och forskning på Svalbard - SLU
 - 2026-10-20 Seminarium på KSLA: Forskning och innovation, hur motståndskraftiga grödor bidrar till global livsmedelsförsörjning - Mynewsdesk
 - Mot ett nytt meriteringssystem för öppen vetenskap - Umeå universitet
@@ -130,13 +128,14 @@ _Updated: 2026-12-24 01:24_
 - Urskogar lagrar betydligt mer kol än brukade skogar - Forskning & Framsteg
 - Kurs: Open Science in the Swedish Context 2026 - Svensk nationell datatjänst
 - Sherry Nakhaeizadeh - Uppsala universitet
-- En heldag för kvinnors hälsa i forskningen - Göteborgs universitet
+- Andrea del Valle - Karolinska Institutet
 - Registrering av forskning baserad på nationella hälsoregister - Läkartidningen
 - Wallenberg Initiative Materials Science for Sustainability - Umeå universitet
 - 5 myter om öppen vetenskap - Läkartidningen
 - ”Dagens peer review-system är inte värt att bevara” - Forskning & Framsteg
 - Ny forskning ökar förståelsen för Titans plasmamiljö / New research advances our understanding of Titan’s plasma environment - Mynewsdesk
-- Andrea del Valle - Karolinska Institutet
+- Framsteg inom vetenskap och matematik med GPT-5.2 - OpenAI
+- Nya medel föreslås till fyra strategiska forskningsområden vid Stockholms universitet - Stockholms universitet
 
 ## Jordbruk
 
