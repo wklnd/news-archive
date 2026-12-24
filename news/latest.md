@@ -1,24 +1,24 @@
 # Top News Headlines
 
-_Updated: 2026-12-24 19:55_
+_Updated: 2026-12-25 01:15_
 
 - The weather outside is frightful: Christmas Eve travelers face delayed flights and flooded roads - AP News
-- US, China agree to extend trade truce for six months despite chip tensions - Reuters
-- Ukraine and Russia accuse each other of violating U.S.-brokered Christmas ceasefire - CBS News
-- Panetta on idea of Cuba strikes: It ‘doesn’t make a hell of a lot of sense’ - The Hill
-- Trump’s Christmas Truce Boast Contradicted by His Own Words - The Daily Beast
-- How much snow? Storm reports from Minnesota and neighboring states - MPR News
-- Judge tosses legal challenge to Trump’s planned Miami presidential library - The Guardian
+- Trump says ‘we’ll figure out’ over the next few weeks whether to take military action against Cuba - NBC News
+- Downed trees shut down roads across Mass. during Christmas Eve storm - WCVB
+- Ukraine and Russia trade blame over violations as Christmas truce begins - Reuters
+- Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract? - Al Jazeera
 - GOP aides predict Republicans will back Democrats in blocking Trump’s Red Cross deal - The Hill
-- How Scott Colom’s Victory Spotlighted Voting Difficulties in Mississippi - The New York Times
-- The Catholic Church is moving on AI regulation. So are its top universities and hospitals. - Politico
-- Trump gives Eisenkot the reins on Hamas, checks him on Syria and leaves Iran in a holding pattern - The Times of Israel
+- Trump to sign bill restricting China's access to AI chips; Beijing warns of countermeasures - Reuters
+- Brooklyn man's subway assault death ruled another subway homicide amid train safety fears - Gothamist
+- Judge throws out lawsuit challenging Donald Trump’s planned presidential library tower in Miami - AP News
+- ‘MAGA has seen enough war’: Conservatives warn Vance could face political blowback over Cuba - Politico
+- All is calm in Nazareth this Christmas, among the season’s bright lights and fiery streets - The Times of Israel
+- After "great meeting" with Eisenkot, Trump tells Axios Iran strikes "not urgent" - Axios
+- Zelenskyy on Christmas Eve: Russia can't steal our Christmas - Українська правда
 - Bomb kills at least 27 people at funeral ceremony in northwestern Pakistan - Al Jazeera
-- Afghanistan says it struck a Pakistani intelligence facility. Pakistan denies it - AP News
-- Pope at Audience: Let us be filled with wonder at Child Jesus - Vatican News
-- After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions - Reuters
-- Dutch court bans sales of Meta glasses in the Netherlands over privacy concerns - AP News
-- Stocks rise as investors bet on Santa Claus rally in shortened session: Live updates - CNBC
-- OpenAI employee responsible for AI model that created virtual world - Fox News
-- Friend's Updated AI Necklace Will Cost You $12,000 a Year - MacRumors
-- Apple's First Touchscreen MacBook Pro Reportedly Off to a Slow Start - MacRumors
+- OpenAI’s Altman warns AI has reached a turning point, urges stronger federal oversight - AP News
+- Megaspeed, linked to Nvidia in chip smuggling probe, to face criminal charges in Singapore - CBS News
+- Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - Reuters
+- Dutch court bans sale of Meta smart glasses over personal privacy concerns - The Guardian
+- New Leak Shows iPhone 18, 18e, and Air 2 Designs Side-by-Side - MacRumors
+- The best tech of 2026 wasn’t the stuff companies wanted me to buy - Ars Technica
