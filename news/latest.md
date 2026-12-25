@@ -1,24 +1,24 @@
 # Top News Headlines
 
-_Updated: 2026-12-25 05:22_
+_Updated: 2026-12-25 13:05_
 
-- The weather outside is frightful: Christmas Eve travelers face delayed flights and flooded roads - AP News
-- Cuba's U.N. ambassador says they're ready to face any military threat from U.S. - CBS News
-- Trump brags about America on Santa Clause call to confused child: ‘Nobody plays games with us’ - The Independent
-- ICE must disclose location of detainees subject to final removal, judge rules - The Guardian
-- Rubio’s Secret Warning Over Trump’s Next Nightmare Leaks - Yahoo
-- Ukraine and Russia trade blame over violations as Christmas truce begins - Reuters
-- Andrew Mahn tells ABC News he's in Russia to 'receive protection' amid new investigation - WMUR
-- U.S. military will support immigration enforcement with planes and National Guard troops, AP reports - PBS
-- Where's Santa? Follow his route on the NORAD tracker as he travels around the world - WLWT
-- Brooklyn man's subway assault death ruled another subway homicide amid train safety fears - Gothamist
-- Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel - NPR
-- Festive folklore, dazzling lights and sacred rituals mark the holiday season around the world, in photos - AP News
-- Thousands gather for Christmas in Bethlehem with cautious hope - AP News
-- Trump questions suspected Russian sabotage behind Serbia blasts - AP News
+- Wettest. Christmas. Eve. Ever: NYC shatters rainfall record - Gothamist
+- Trump says Rubio speaking to Cuba, describes country as in 'a very weakened state' - Reuters
+- As Christmas ceasefire holds, a look at where the Ukraine war stands - PBS
+- Blasts in Serbia Send Message to Russia’s Onetime Friends: No One Is Safe - The New York Times
+- Musk blasts House Democrat as ‘traitor to the United States’ over Starlink probe - The Hill
+- Nine days after fatal police shooting in Oregon, still no answers - KUTV
 - Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation - Reuters
+- Woman whose chaotic ICE arrest on a Seattle airport jet bridge was captured on video has been released - CNN
+- U.S. military will support immigration enforcement with planes and National Guard troops, AP reports - PBS
+- Track live: Tens of thousands lose power as Christmas Eve storm batters Maine - WMTW
+- South Korea says suspected AI hack exposes data of 860,000 travellers - Reuters
+- China Uses Spies, Front Companies and Smugglers in Its Hunt for Taiwan’s Chips - The New York Times
+- Christmas and a new Israeli government bring some hope to Nazareth - CBS News
+- What is happening in Zaporizhzhia, the southern Ukrainian city Russia wants to cut in two? - Euronews.com
+- OpenAI reveals details about ‘wedding’ organised by its AI agents - Al Jazeera
+- Stock Market Jumpstarts Santa Claus Rally As Dow Pops 430 Points - Investor's Business Daily
+- Prediction: A $10,000 Investment in SpaceX Made Now Would Be Worth This Much by the End of 2027 if It Adds 20 Gigawatts of Compute Capacity - Yahoo Finance
 - OpenAI’s Altman warns AI has reached a turning point, urges stronger federal oversight - AP News
-- Stock Market News, Dec. 24, 2026: Dow ends up 430 points, S&P 500 and Nasdaq finish higher as ‘Santa Claus rally’ period begins; China trade-truce extension lifts sentiment - MarketWatch
-- Megaspeed, linked to Nvidia in chip smuggling probe, to face criminal charges in Singapore - CBS News
-- NVIDIA App screenshot bug reportedly causes high CPU usage and excessive disk writes - VideoCardz.com
-- Nothing officially teases cheaper Phone (4c), says it ‘won’t be for everyone’ - 9to5Google
+- Rumor says Google will do something unusual to the Pixel 11 line as soon as next week - PhoneArena
+- The best tech of 2026 wasn’t the stuff companies wanted me to buy - Ars Technica
