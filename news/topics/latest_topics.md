@@ -1,49 +1,49 @@
 # Latest News - All Topics
 
-_Updated: 2026-12-25 08:46_
+_Updated: 2026-12-25 17:01_
 
 ## Top Stories
 
-- DN Direkt – SMHI: Varning för ishalka - Dagens Nyheter
+- Finlands president: Nedskjutna föremålet troligen en rysk robot - Dagens Nyheter
+- Kvinna försvunnen – hennes man hittad död i bil - SVT Nyheter
+- Stor vattenläcka i Uppsala - UNT
+- SMHI varnar: Plötslig ishalka längs kusten - Västerbottens-Kuriren
+- Kvinna hittades död – man släpps på fri fot - VLT
+- Här sker flest trafikolyckor i vinter - Lokalpressen
+- Skjutningarna rasar: ”Det har gått snabbt" - Dagens Nyheter
+- Kungens uppmaning i jultalet: ”Bli mer spontana” - Göteborgs-Posten
+- Två brännskadade i källarbrand i Göteborg - Sveriges Radio
+- Nytt kaos hos ATG – kunder kunde inte spela - Göteborgs-Posten
 - Trump om insats mot Kuba: ”Kan hända snart” - Hufvudstadsbladet – HBL
-- Snöoväder lamslår delar av USA - Göteborgs-Posten
-- Leif GW Persson: Det kommer att bli en nattväktarstat – allt annat skiter vi i - Dagens Nyheter
-- Vapenvila i kraft – Zelenskyj vill förlänga den - Corren
-- Häktad för sabotageplan nära försvarsindustrin - Göteborgs-Posten
-- 25 december 07.15, Sammanfattning natt, Norrbottens län - polisen.se
-- 25 december 07.03, Sammanfattning kväll och natt, Hallands län - polisen.se
-- Just nu: Störning i trafiken på grund av trasig personbil på E4 - UNT
-- Lastbilsolycka på E4 mellan Docksta och Ullånger – Fyra vägar från Göteborg högt på olyckslistan i jultrafiken - SVT Nyheter
-- DN Direkt – Trump lovar svar om explosion i Serbien - Dagens Nyheter
-- Kuba: Trinidad och Tobago har brutit kontakter - Svenska Dagbladet
-- Tre dödade av bilbomb i Syrien - SVT Nyheter
-- Påven jämför med kalla krigets värsta år i julpredikan - Omni – Alla nyheter. Alla perspektiv.
-- Demonstrerar mot AI – och bygger techbolag - Svenska Dagbladet
-- Uppåt i julhandeln på Wall Street - TV4 Nyheterna
-- Fallande börser i Asien - Göteborgs-Posten
-- Skrufs ägare nära affär på över 400 miljarder – vad händer med snusfabriken? - Dagens PS
+- Kreml: Vapenvilan håller – Senaste nytt om kriget i Ukraina - SVT Nyheter
+- Påven vädjar om slut på ”mänsklighetens mörker" - Västerbottens-Kuriren
+- Trump lovar svar om explosion i Serbien - Corren
+- Smarta ringar, dammsugare och bärbara doktorn – klipp på mellandagsrean - Expressen
+- Trumps besked: Inget veto mot exportrestriktioner - EFN
+- Nike Mekibes: Börsen ska upp tvåsiffrigt 2027 - EFN
+- ”Kan inte vara 40 år och inte ha koll på ekonomin” - Svenska Dagbladet
+- Forskare hittar spår efter något ovanligt i utkanten av vårt solsystem - Illustrerad Vetenskap
 - Supermånen på julafton kommer att befinna sig närmast jorden på nästan nio år - The Portugal News
-- Akut rymdpromenad när kylsystem slutade att fungera - Omni – Alla nyheter. Alla perspektiv.
 
 ## World News
 
 - Anna Lasses om biståndsbeslutet: ”Det får stå för Forssell” - Global Bar Magazine
-- Global klimatmanifestation 2028 ska bli "omöjlig att ignorera" - Supermiljöbloggen
 - Global stålproduktion minskade i november - Bergsmannen
-- GT World Challenge Asia 2026, Shanghai International Circuit, China på idag 07:35 - TV.nu
+- GT World Challenge Asia 2026, Okayama International Circuit, Japan på onsdag 08:20 - TV.nu
 - Kan Sheikh Hasina verkligen återvända till Bangladesh? - sydasien.se
+- GT World Challenge Asia 2026, Shanghai International Circuit, China på igår 07:35 - TV.nu
 - PRESS RELEASE: Global Finance Names The World’s 50 Safest Commercial Banks 2026 - Global Finance Magazine
 - What failure of COP31 reveals about a divided world - BBC
 - Välkommen till Global Dialogue Garden under Almedalsveckan 2026 - UNHCR - The UN Refugee Agency
-- Frondell, Blackhawks stärkta av Global Series - NHL.com
+- Forsberg om Global Series: “En oförglömlig upplevelse” - NHL.com
 - Sweden’s Global Reputation Remains Strong in a Turbulent World - Global Soft Power Index 2026 confirms Sweden’s stable and attractive international standing - NewsMachine AB
 - Karolinska Universitetssjukhuset högt placerat i global rankning - Region Stockholm
-- Forsberg om Global Series: “En oförglömlig upplevelse” - NHL.com
 - Global Series stort för Karlsson: ”Fantastiskt” - NHL.com
 - Fem saker vi tar med oss från Global Series i Tyskland - NHL.com
 - Daly om OS, Global Series och World Cup: "Bra för alla" - NHL.com
 - Hurricanes mot Kraken i 2026 Global Series Finland - NHL.com
 - Senators mot Blackhawks i 2026 NHL Global Series Germany - NHL.com
+- Global health challenges in focus when WHO Regional Director for Europe visited Uppsala University - Uppsala universitet
 - UNDP lanserar läromedel om global utveckling - United Nations Development Programme
 - Ögonblick vi minns från Global Series i Sverige - NHL.com
 - Umeå University and MIRAI highlight research and innovation at World Expo 2025 in Japan - Umeå universitet
@@ -62,10 +62,10 @@ _Updated: 2026-12-25 08:46_
 - Abozar Nasirahmadi, professor i digitalisering med inriktning mot jordbrukets teknologi - SLU
 - Senaste nytt om AI-förordningen och ändringar genom digital omnibus - Legal 500
 - Excellenskluster för banbrytande teknik - Vinnova
-- Bästa AI-aktierna att köpa nu - Morningstar
 - Timnit Gebru - Right Livelihood
 - Supertips: Sex bortglömda aktier i AI-boomen - Dagens PS
 - The unprecedented convergence of disruptive technologies is creating a new era for investing - Avanzabloggen
+- Northvolt tech revived as Carlsson launches Aris Machina - Norran
 - Hitachi Energy and EcoDataCenter join forces to fast-track development of sustainable high-voltage electrical infrastructure for data centers - Mynewsdesk
 - Allt mer forskning på att förstå ”maskinmedvetande” - Omni – Alla nyheter. Alla perspektiv.
 - Metas tidigare AI-chef slår Europarekord – tar in 9 miljarder - Computer Sweden
@@ -75,8 +75,8 @@ _Updated: 2026-12-25 08:46_
 
 - Stödja och ge företag möjlighet att växa. - Vietnam.vn
 - Satcube vinner Årets Techgasell 2026 för teknisk innovation och stark tillväxt - Mynewsdesk
-- Airon tar in investering från Meanings Capital Partners för att accelerera utvecklingen av europeisk AI-infrastruktur - Mynewsdesk
 - Ukrainska borgmästare till finländska företag: Hjälp oss bygga upp landet - Yle
+- Airon tar in investering från Meanings Capital Partners för att accelerera utvecklingen av europeisk AI-infrastruktur - Mynewsdesk
 - Sveriges nöjdaste företagskunder: Nordea i Sverige toppar Prospera Mid Corporates för tredje året i rad - Nordea
 - 17 företag får utmärkelsen Sweden’s Best Managed Companies 2025 - Deloitte
 - Sonata Bank Celebrates New Brentwood Branch with Williamson Chamber Ribbon-Cutting Ceremony (PR Newswire) - Aktiellt
@@ -112,49 +112,3 @@ _Updated: 2026-12-25 08:46_
 - Kunskapsgrunden för kvaliteten på utbildningen behöver stärkas - Läkartidningen
 - Låt Sil bli kärnan i framtidens kunskaps- och beslutsstöd - Läkartidningen
 - Så påverkar klimat­förändringar folkhälsan i Sverige och världen - Läkartidningen
-
-## Science
-
-- Kan science fiction rädda klimatet? - Forskning & Framsteg
-- Öppen vetenskap vid SLU - SLU
-- NPOF förvandlar misstag till vetenskaplig oredlighet - Läkartidningen
-- När praktisk problemlösning blir ett sätt att forska - Chalmers tekniska högskola
-- NESS activities for the public – Department of Earth Sciences - Uppsala universitet
-- Från AI till honungsbin – ForskarFredag väcker nyfikenhet hos unga - Mynewsdesk
-- Forskare: Skattepengar ska inte gå till oseriösa tester - Omni – Alla nyheter. Alla perspektiv.
-- Täta band mellan turism och forskning på Svalbard - SLU
-- Mot ett nytt meriteringssystem för öppen vetenskap - Umeå universitet
-- Kurs: Open Science in the Swedish Context 2026 - Svensk nationell datatjänst
-- Sherry Nakhaeizadeh - Uppsala universitet
-- En heldag för kvinnors hälsa i forskningen - Göteborgs universitet
-- Andrea del Valle - Karolinska Institutet
-- Registrering av forskning baserad på nationella hälsoregister - Läkartidningen
-- ”Dagens peer review-system är inte värt att bevara” - Forskning & Framsteg
-- Ny forskning ökar förståelsen för Titans plasmamiljö / New research advances our understanding of Titan’s plasma environment - Mynewsdesk
-- 5 myter om öppen vetenskap - Läkartidningen
-- SciLifeLab Science Summit; Cancer research: translating life science discoveries to clinical breakthroughs - Uppsala universitet
-- AI för vetenskaplig forskning och upptäckter - OpenAI
-- Konung Carl XVI Gustafs 50-årsfond för vetenskap, teknik och miljö - Kungahuset
-
-## Jordbruk
-
-- Mer med mindre – för ett rådigt lantbruk - Länsstyrelsen
-- Sveriges förändrade lantbruk - SLU
-- Lantbrukslogik – nu och i framtiden - SLU
-- Odlingslandskapet - Naturvårdsverket
-- Producenterna slår larm om S-gruppens makt – här är alternativet från Sydkorea - Yle
-- Tio svenska ekoföretag satsar på den brittiska marknaden - Mynewsdesk
-- Framtidens jordbruk - European Commission
-- Jord, kor och klimat - SLU
-- Jordbruket har en nyckelroll för att rädda klimatet - Land.se
-- Brittiska bönder i massiv protest mot arvsskatten - Jordbruksaktuellt
-- Svenskt lantbruk – Ekonomi, strukturomvandling och självbild efter EU-inträdet - SLU
-- Svenska Bin ger ut boken Honung – En smakupplevelse - Mynewsdesk
-- Här är världens största jordbruk - ATL
-- Bröderna Erik och Martin bygger ett grönskande lantbruk för framtiden - Dala-Demokraten
-- 5 fonder och ETF:er inom jordbruk att överväga - Morningstar
-- Klimatanpassning på gotländska gårdar - Länsstyrelsen
-- Agri Venture Sweden vill visa upp innovationer inom lantbruket - Land.se
-- Visning av uppkomst efter direktsådd - Land.se
-- 2021-11-24 Håstadiusseminarium: Svensk sockerbetsodling – både hållbar och lönsam - Mynewsdesk
-- Släktskapet mellan regenerativt, ekologiskt och andra berättelser om hållbart jordbruk - SLU
