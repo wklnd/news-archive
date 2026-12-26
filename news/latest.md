@@ -1,24 +1,24 @@
 # Top News Headlines
 
-_Updated: 2026-12-26 18:39_
+_Updated: 2026-12-26 22:27_
 
-- US warship spotted off Cuba as fears of military strike mount - Reuters
-- Russian strikes pummel Ukraine as Christmas ceasefire expires - NBC News
-- Flights canceled and thousands without power as storms stretch into Christmas Day - NBC News
-- Ahead of 2028, Vance navigates the VP trap - NPR
-- Kwanzaa turns 60 amid renewed battles over Black history and identity - Axios
-- How one family went from auto shop owners to environmental campaigners - NPR
+- US lawmakers increasingly warn Trump against taking military action in Cuba - Al Jazeera
+- Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends - Reuters
+- Nor’easter threatens post-Christmas travel as 62 million face flood alerts - NBC News
+- Iraq authorities vow to respond ‘with iron fist’ after pro-Iran group threatens US embassy - The Times of Israel
 - Rich Retirees Are Flooding This Florida Town—and Pricing Out Workers - WSJ
-- Northern California storm impacts: More rain and snow impact travel Saturday - KCRA
-- Map Shows Where Millions Could Be Hit By Bomb Cyclone Days After Christmas - Newsweek
-- Brooklyn mom, dad, two brothers die in upstate NY crash before Christmas - Gothamist
-- Christmas crowd crush kills at least 20 in northern Nigeria, governor says - Reuters
+- Spencer Pratt calls out Mamdani over Christmas Day message: ‘cheap socialist points’ - Fox News
+- Storms continue to disrupt travel as the holidays provide no break from winter's grasp - NPR
+- 'It’s a dire situation right now': Raman's Hollywood challenge - Politico
+- Live Northern California storm impact updates: Sierra chain controls; Valley wind advisory - KCRA
+- Four dead after Florida man told 911 he ‘killed his family’ in stabbing over Christmas weekend, police say - NBC News
+- Two crowd crushes at Christmas events in Nigeria leave dozens dead - CNN
+- Israeli attacks on Gaza kill at least four Palestinians, wound girl - Al Jazeera
 - A Boko Haram raid kills 56 Chadian soldiers - AP News
-- Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing - Al Jazeera
-- Thousands Set to Heed Netanyahu’s Call for New Antigovernment Rally in Israel - The New York Times
+- Two women killed in Riyadh by shrapnel from intercepted Houthi missile - Reuters
 - Trump Says He’ll Sign Chip Export Bill. China Warns of ‘Countermeasures’ - Gizmodo
-- I ranked the 5 most reliable SUVs of 2026. What's No. 1? - USA Today
+- Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs - The Hacker News
 - Prediction: This Is Where SpaceX Shares Will Trade 2 Years From Now - The Motley Fool
-- Stock Market Jumpstarts Santa Claus Rally As Dow Pops 430 Points - Investor's Business Daily
+- Corporate America Keeps Raising Prices—and Customers Are Paying - WSJ
 - She sold her likeness to an AI firm — then watched her bot go viral - Yahoo
 - Apple manufacturer leaks iPhone 20 Pro - PhoneArena
