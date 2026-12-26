@@ -1,29 +1,29 @@
 # Latest News - All Topics
 
-_Updated: 2026-12-26 17:06_
+_Updated: 2026-12-26 21:34_
 
 ## Top Stories
 
-- Osäker stämning vid finländska julbord – ingen vet vad man har att vänta från Ryssland - Dagens Nyheter
-- Till attack med A-traktor – ska ha försökt köra på tonåringar - Sveriges Radio
-- Varnar för ”smygande” fara – från två håll - Svenska Dagbladet
-- 15 procent av cheferna på Sahlgrenska har bisysslor – kontrollerna brister - Göteborgs-Posten
-- Oro i C över framtiden: ”Partiets beslut har gjort mig till en lögnare” - Dagens Nyheter
-- Bil voltade vid Bruzaholm – trafik leds om på riksväg 40 - SVT Nyheter
-- DN Direkt – Man släppt efter misstänkt mord på julafton - Dagens Nyheter
-- SMHI utökar halkvarning i norr - Göteborgs-Posten
-- 26 december 14.28, Trafikolycka, Linköping - polisen.se
-- Tidöregeringens inskränkningar av medborgares rättigheter: ”Det har gått otroligt fort” - Sydsvenskan
-- Flera döda i Gaza efter israeliska attacker - Göteborgs-Posten
-- Landet förbereder sig för en invasion - Expressen
-- Då återvänder dödsdömde ex-ledaren - Göteborgs-Posten
+- DN Direkt – Finland: Indikationer på att ryssarna felriktat missilen - Dagens Nyheter
+- Fullt utvecklad brand i Helsingborg - Sveriges Radio
+- Väg 27 åter öppen efter kökrock med tre bilar - Sveriges Radio
+- Hon blev uthängd på Tiktok: ”Skrev att jag var en hora” - Sydsvenskan
+- Biltrafiken stoppas mellan Centralen och Åkareplatsen i Göteborg - Göteborgs-Posten
+- Nike Örbrink: Sverige ska vinna fler guld nästa mandatperiod - Dagens Nyheter
+- Riksdagsledamoten Rose-Marie Carlsson (S) död - Göteborgs-Posten
 - Fick fel julkort i tolv år – nu är mysteriet löst - Dagens Nyheter
-- Arbetsgivarnas dröm: Två extra jobbdagar - DI
-- De såg miljardaffären som andra missade - Svenska Dagbladet
-- Avfallsberget växer när kampen om värdefulla plagg ökar - Dagens Nyheter
-- Nya Carnegieförvaltaren: "Behöver ingen AI-revolution" - Affärsvärlden
+- Man släppt efter misstänkt mord på julafton - Västerbottens-Kuriren
+- 24 personer drabbade i olyckan – handledare fick böta - Corren
+- Amerikanskt stridsfartyg utanför Kubas kust - Göteborgs-Posten
+- Vapenvilan är över – 3 000 hus i Kiev utan ström - Corren
+- Flera döda i Gaza efter israeliska attacker - Västerbottens-Kuriren
+- Ryssland: Armenien kan gå ”ukrainskt” öde till mötes - Corren
+- Minuspriser på el i södra Sverige - Aftonbladet
+- Här säljs dyraste husen – snabbast i landet - Svenska Dagbladet
+- Mellandagsrean lever vidare – men Black Friday större - Sveriges Radio
+- Domstol stoppar Metas smarta glasögon – säljs vidare i Sverige - Dagens PS
+- (+) Sensationella fyndet chockar rymdforskare: ”Hela rummet grät” - Aftonbladet
 - 10 bra mobiler att spana efter på mellandagsrean - Expressen
-- De bästa kameramobilerna i mellanklassen som vi testade i år – inför början av 2027 - https://www.notebookcheck.se/Baerbara-datorer-laptops-tester-och-nyheter.69180.0.html
 
 ## World News
 
@@ -39,6 +39,7 @@ _Updated: 2026-12-26 17:06_
 - What failure of COP31 reveals about a divided world - BBC
 - Samsung Galaxy S26 Ultra utsedd till “Best in Show” vid Global Mobile Awards på Mobile World Congress 2026 - samsung.com
 - Karolinska Universitetssjukhuset högt placerat i global rankning - Region Stockholm
+- World-leading voices ready for Society Expo 2026 - Skellefteå kommun
 - Kvarnholmen Utveckling tecknar avtal med global hotelloperatör i Nacka - Cision News
 - UNDP lanserar läromedel om global utveckling - United Nations Development Programme
 - Global Series stort för Karlsson: ”Fantastiskt” - NHL.com
@@ -46,7 +47,6 @@ _Updated: 2026-12-26 17:06_
 - Daly om OS, Global Series och World Cup: "Bra för alla" - NHL.com
 - Hurricanes mot Kraken i 2026 Global Series Finland - NHL.com
 - Senators mot Blackhawks i 2026 NHL Global Series Germany - NHL.com
-- Global health challenges in focus when WHO Regional Director for Europe visited Uppsala University - Uppsala universitet
 
 ## Technology
 
@@ -74,12 +74,12 @@ _Updated: 2026-12-26 17:06_
 ## Business
 
 - Satcube vinner Årets Techgasell 2026 för teknisk innovation och stark tillväxt - Mynewsdesk
-- Airon tar in investering från Meanings Capital Partners för att accelerera utvecklingen av europeisk AI-infrastruktur - Mynewsdesk
 - Ukrainska borgmästare till finländska företag: Hjälp oss bygga upp landet - Yle
+- Airon tar in investering från Meanings Capital Partners för att accelerera utvecklingen av europeisk AI-infrastruktur - Mynewsdesk
 - 17 företag får utmärkelsen Sweden’s Best Managed Companies 2025 - Deloitte
 - Sonata Bank Celebrates New Brentwood Branch with Williamson Chamber Ribbon-Cutting Ceremony (PR Newswire) - Aktiellt
-- Efter kritiken: Lovar att skydda Brasiliens natur - Omni – Alla nyheter. Alla perspektiv.
 - Sambla Group rekryterar Eveliina Hultén som Director of Product – stärker satsningen på att bli den trygga partnern för privatekonomi genom hela livet - Mynewsdesk
+- Efter kritiken: Lovar att skydda Brasiliens natur - Omni – Alla nyheter. Alla perspektiv.
 - Startupbolaget Abundry lanseras för att bygga intelligenslagret för energiomställningen - Mynewsdesk
 - Sambla Group flyttar in i tidigare Spotifylokaler – ny techmiljö stärker tillväxtresan och framtida bankambitioner - Mynewsdesk
 - Sambla Group rekryterar Stina Granberg som ny operativ chef - Mynewsdesk
@@ -146,14 +146,14 @@ _Updated: 2026-12-26 17:06_
 - Framtidens jordbruk - European Commission
 - Jord, kor och klimat - SLU
 - Jordbruket har en nyckelroll för att rädda klimatet - Land.se
+- Continental Farmers Group - jätten inom ukrainskt jordbruk - trotsar kriget - ATL
 - Brittiska bönder i massiv protest mot arvsskatten - Jordbruksaktuellt
 - Svenskt lantbruk – Ekonomi, strukturomvandling och självbild efter EU-inträdet - SLU
-- Svenska Bin ger ut boken Honung – En smakupplevelse - Mynewsdesk
-- Här är världens största jordbruk - ATL
 - Bröderna Erik och Martin bygger ett grönskande lantbruk för framtiden - Dala-Demokraten
 - 5 fonder och ETF:er inom jordbruk att överväga - Morningstar
 - Klimatanpassning på gotländska gårdar - Länsstyrelsen
 - Visning av uppkomst efter direktsådd - Land.se
-- Agri Venture Sweden vill visa upp innovationer inom lantbruket - Land.se
+- Här är världens största jordbruk - ATL
 - 2021-11-24 Håstadiusseminarium: Svensk sockerbetsodling – både hållbar och lönsam - Mynewsdesk
+- Agri Venture Sweden vill visa upp innovationer inom lantbruket - Land.se
 - Släktskapet mellan regenerativt, ekologiskt och andra berättelser om hållbart jordbruk - SLU
