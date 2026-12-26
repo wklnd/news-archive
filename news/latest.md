@@ -1,24 +1,24 @@
 # Top News Headlines
 
-_Updated: 2026-12-26 05:21_
+_Updated: 2026-12-26 12:37_
 
-- Russia attacks Ukraine after Christmas ceasefire ends, mayor says - NBC News
+- Kyiv hit by missiles after Christmas ceasefire, one person killed - Reuters
 - Storms are still disrupting travel as the holidays provide no break from winter’s grasp - AP News
-- Trump shares Christmas message on crime, midterm losses - The Hill
+- Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message - The Guardian
+- “Disgusting” – Martina Navratilova Reacts To President Donald Trump’s Long Christmas Message - Yahoo Sports
 - Trinidad and Tobago recalls its diplomats from Cuba - CBS News
-- Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation - Reuters
-- Troopers: West Virginia man arrested in Tennessee after multi-county chase in stolen semi - WCHS
-- Brooklyn mom, dad, two brothers die in upstate NY crash before Christmas - Gothamist
-- Track live: Tens of thousands lose power as Christmas storm batters Maine - WMTW
-- Victim's Family Sues Mother of Alleged School Shooter - Newser
+- US warship spotted off Cuban coast as fears of a strike grow - Al Jazeera
+- Northern California storm impacts: More rain and snow expected to impact travel Saturday - KCRA
 - Christmas Day temperatures drop into the 40s and 50s across South Florida - WPBF
-- Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message - AP News
-- Stampede at Christmas charity event in Nigeria kills at least 19 as crowds gather for food, police say - CBS News
-- Zelenskyy on Christmas Eve: Russia can't steal our Christmas - Українська правда
-- Photos: Christmas Celebrations Around the World - The New York Times
-- China warns of "chaos" if Trump signs chip exports bill - Axios
+- Kwanzaa marks 60 years as Detroit and other cities plan public celebrations - AP News
+- New York family killed in car crash while driving wrongly accused son home from jail - NBC News
+- Finland Says Missile It Shot Down Dec. 23 Was Likely Russian - Bloomberg.com
+- Ukrainian mother determined to keep Christmas spirit alive despite war with Russia: "They can't break us" - CBS News
+- Japan defense minister admits communication failures as army death scandal widens - AP News
+- El Nino Rains Push Paraguay River To Record High As Storm Deaths Mount - Barron's
+- Trump Says He’ll Sign Chip Export Bill. China Warns of ‘Countermeasures’ - Gizmodo
+- Mega Millions Christmas drawing: Did anyone win $90M? - USA Today
+- If Wall Street’s Most Bullish Analyst Is Right, Nvidia Will Be an $8.4 Trillion Company by the End of 2027 - The Motley Fool
 - Micron: Don't Believe The Pricing Projections (NASDAQ:MU) - Seeking Alpha
-- Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - Reuters
-- Prediction: A $10,000 Investment in SpaceX Made Now Would Be Worth This Much by the End of 2027 if It Adds 20 Gigawatts of Compute Capacity - Yahoo Finance
 - Apple Stock: 2027 Will Be a Product-Heavy Year - Barron's
-- 2026 EDGE awards, top 10 games of the year – Nintendo wins Publisher of the Year, more - Nintendo Everything
+- Update | 10th Epic Games Store mystery free game for Christmas Day 2026 may be an AAA hit - Notebookcheck
