@@ -1,34 +1,33 @@
 # Latest News - All Topics
 
-_Updated: 2026-12-26 21:34_
+_Updated: 2026-12-27 00:58_
 
 ## Top Stories
 
+- Nya protester i Israel – efter Netanyahus uppmaning - SVT Nyheter
+- DN Direkt – Polen: Rysk drönare hittad på ett fält - Dagens Nyheter
 - DN Direkt – Finland: Indikationer på att ryssarna felriktat missilen - Dagens Nyheter
-- Fullt utvecklad brand i Helsingborg - Sveriges Radio
-- Väg 27 åter öppen efter kökrock med tre bilar - Sveriges Radio
-- Hon blev uthängd på Tiktok: ”Skrev att jag var en hora” - Sydsvenskan
-- Biltrafiken stoppas mellan Centralen och Åkareplatsen i Göteborg - Göteborgs-Posten
-- Nike Örbrink: Sverige ska vinna fler guld nästa mandatperiod - Dagens Nyheter
-- Riksdagsledamoten Rose-Marie Carlsson (S) död - Göteborgs-Posten
-- Fick fel julkort i tolv år – nu är mysteriet löst - Dagens Nyheter
-- Man släppt efter misstänkt mord på julafton - Västerbottens-Kuriren
-- 24 personer drabbade i olyckan – handledare fick böta - Corren
 - Amerikanskt stridsfartyg utanför Kubas kust - Göteborgs-Posten
-- Vapenvilan är över – 3 000 hus i Kiev utan ström - Corren
-- Flera döda i Gaza efter israeliska attacker - Västerbottens-Kuriren
-- Ryssland: Armenien kan gå ”ukrainskt” öde till mötes - Corren
-- Minuspriser på el i södra Sverige - Aftonbladet
+- Israel: Attack mot Hizbollah-ledare i Libanon - Västerbottens-Kuriren
+- Fullt utvecklad brand i Helsingborg under kontroll - Sveriges Radio
+- Grått i Sverige – här finns det chans till solglimt - Dagens Nyheter
+- Riksdagsledamoten Rose-Marie Carlsson (S) död - Göteborgs-Posten
+- 24 personer drabbade i olyckan – handledare fick böta - Corren
+- DN Direkt – Kvinna vräks – är mamma till gängkriminell - Dagens Nyheter
+- Trumps 2026: ”Året har varit prövande för honom” - Dagens Nyheter
+- Minuspris på el i elområde 4 - TV4 Nyheterna
+- Protester stoppar flygtrafiken i Beirut - SVT Nyheter
 - Här säljs dyraste husen – snabbast i landet - Svenska Dagbladet
-- Mellandagsrean lever vidare – men Black Friday större - Sveriges Radio
-- Domstol stoppar Metas smarta glasögon – säljs vidare i Sverige - Dagens PS
+- Detta handlar göteborgarna under mellandagsrean - Göteborgs-Posten
+- Bottenår för röda dagar – så maxar du ledigheten 2027 - Hallandsposten
+- Lämnade in spel på Joker på Willys – vann tio miljoner - Oskarshamns-Nytt
 - (+) Sensationella fyndet chockar rymdforskare: ”Hela rummet grät” - Aftonbladet
+- Svenska Jessica kan bli första kvinna på månen - Expressen
 - 10 bra mobiler att spana efter på mellandagsrean - Expressen
 
 ## World News
 
 - Anna Lasses om biståndsbeslutet: ”Det får stå för Forssell” - Global Bar Magazine
-- Global stålproduktion minskade i november - Bergsmannen
 - GT World Challenge Asia 2026, Okayama International Circuit, Japan på onsdag 08:20 - TV.nu
 - Kan Sheikh Hasina verkligen återvända till Bangladesh? - sydasien.se
 - Sweden’s Global Reputation Remains Strong in a Turbulent World - Global Soft Power Index 2026 confirms Sweden’s stable and attractive international standing - NewsMachine AB
@@ -47,6 +46,7 @@ _Updated: 2026-12-26 21:34_
 - Daly om OS, Global Series och World Cup: "Bra för alla" - NHL.com
 - Hurricanes mot Kraken i 2026 Global Series Finland - NHL.com
 - Senators mot Blackhawks i 2026 NHL Global Series Germany - NHL.com
+- Global health challenges in focus when WHO Regional Director for Europe visited Uppsala University - Uppsala universitet
 
 ## Technology
 
@@ -57,14 +57,14 @@ _Updated: 2026-12-26 21:34_
 - Kina utökar övervakning i realtid av invånarna - Omni – Alla nyheter. Alla perspektiv.
 - Victor Galaz: AI and Climate Change – the Good, the Bad, the Ugly - Institutet för framtidsstudier
 - Data Centre Expo Sweden - Mynewsdesk
+- AI Can Make Society Richer—If Politics Doesn’t Get in the Way - ekonomistas.se
 - Abozar Nasirahmadi, professor i digitalisering med inriktning mot jordbrukets teknologi - SLU
 - Senaste nytt om AI-förordningen och ändringar genom digital omnibus - Legal 500
 - Excellenskluster för banbrytande teknik - Vinnova
 - Timnit Gebru - Right Livelihood
-- The unprecedented convergence of disruptive technologies is creating a new era for investing - Avanzabloggen
 - Supertips: Sex bortglömda aktier i AI-boomen - Dagens PS
+- The unprecedented convergence of disruptive technologies is creating a new era for investing - Avanzabloggen
 - Northvolt tech revived as Carlsson launches Aris Machina - Norran
-- FITUR 2026 Expands Its Travel Technology Area by 50%, Strengthening Its Role as the Leading Hub for Innovation-Tourism Dialogue (PR Newswire) - Aktiellt
 - Hitachi Energy and EcoDataCenter join forces to fast-track development of sustainable high-voltage electrical infrastructure for data centers - Mynewsdesk
 - Allt mer forskning på att förstå ”maskinmedvetande” - Omni – Alla nyheter. Alla perspektiv.
 - Metas tidigare AI-chef slår Europarekord – tar in 9 miljarder - Computer Sweden
@@ -94,6 +94,7 @@ _Updated: 2026-12-26 21:34_
 - Brist på finansiering blev slutet för Leading Health Care - Dagens Medicin
 - Juridicum etablerar ny fokusmiljö i hälsorätt - Stockholms universitet
 - Vi presenterar OpenAI för hälso- och sjukvård - OpenAI
+- NEKO HEALTH ÖPPNAR I NEW YORK OCH TAR DEN MEST VÄRDEFULLA TIMMEN INOM HÄLSOVÅRDEN TILL USA - PR Newswire
 - Hälso- och sjukvård - Moderaterna
 - PATH – E-hälsa och hälsodata – Institutionen för kvinnors och barns hälsa - Uppsala universitet
 - 30 000 experter och 300 internationella talare kommer att samlas vid Vietnam Global Health Week 2027. - Vietnam.vn
@@ -102,7 +103,6 @@ _Updated: 2026-12-26 21:34_
 - CGM Sverige och Tandem Health inleder samarbete - Mynewsdesk
 - SIHI Sweden Konferens 2024 – Centrum för hälsa och hållbarhet - Uppsala universitet
 - Vi presenterar HealthBench - OpenAI
-- Ho Chi Minh-staden är värd för en serie internationella utställningar om medicin, läkemedel och hälsovård. - Vietnam.vn
 - Så kan vi arbeta med klimat och miljö i hälso- och sjukvården - Läkartidningen
 - ​Pressinbjudan: E-hälsa och digitalisering av framtidens vård och omsorg på Vitalis. - Mynewsdesk
 - Patientrapporterade utfallsmått bör användas mer i vården - Läkartidningen
@@ -115,24 +115,24 @@ _Updated: 2026-12-26 21:34_
 ## Science
 
 - Kan science fiction rädda klimatet? - Forskning & Framsteg
-- Öppen vetenskap vid SLU - SLU
 - NPOF förvandlar misstag till vetenskaplig oredlighet - Läkartidningen
 - När praktisk problemlösning blir ett sätt att forska - Chalmers tekniska högskola
-- NESS activities for the public – Department of Earth Sciences - Uppsala universitet
 - Från AI till honungsbin – ForskarFredag väcker nyfikenhet hos unga - Mynewsdesk
+- Öppen vetenskap vid SLU - SLU
 - Forskare: Skattepengar ska inte gå till oseriösa tester - Omni – Alla nyheter. Alla perspektiv.
-- Sherry Nakhaeizadeh - Uppsala universitet
-- Täta band mellan turism och forskning på Svalbard - SLU
+- NESS activities for the public – Department of Earth Sciences - Uppsala universitet
 - Mot ett nytt meriteringssystem för öppen vetenskap - Umeå universitet
 - Kurs: Open Science in the Swedish Context 2026 - Svensk nationell datatjänst
 - En heldag för kvinnors hälsa i forskningen - Göteborgs universitet
 - Andrea del Valle - Karolinska Institutet
+- Täta band mellan turism och forskning på Svalbard - SLU
 - AI för vetenskaplig forskning och upptäckter - OpenAI
-- Konung Carl XVI Gustafs 50-årsfond för vetenskap, teknik och miljö - Kungahuset
 - Registrering av forskning baserad på nationella hälsoregister - Läkartidningen
+- Sherry Nakhaeizadeh - Uppsala universitet
 - ”Dagens peer review-system är inte värt att bevara” - Forskning & Framsteg
 - Ny forskning ökar förståelsen för Titans plasmamiljö / New research advances our understanding of Titan’s plasma environment - Mynewsdesk
 - SciLifeLab Science Summit; Cancer research: translating life science discoveries to clinical breakthroughs - Uppsala universitet
+- Konung Carl XVI Gustafs 50-årsfond för vetenskap, teknik och miljö - Kungahuset
 - Mötet mellan konst och vetenskap i tidigmodern tid - Stockholms universitet
 
 ## Jordbruk
@@ -142,18 +142,18 @@ _Updated: 2026-12-26 21:34_
 - Lantbrukslogik – nu och i framtiden - SLU
 - Odlingslandskapet - Naturvårdsverket
 - Producenterna slår larm om S-gruppens makt – här är alternativet från Sydkorea - Yle
-- Rätt foder ger jakthunden kraft genom hela säsongen - Mynewsdesk
+- Tio svenska ekoföretag satsar på den brittiska marknaden - Mynewsdesk
 - Framtidens jordbruk - European Commission
 - Jord, kor och klimat - SLU
 - Jordbruket har en nyckelroll för att rädda klimatet - Land.se
 - Continental Farmers Group - jätten inom ukrainskt jordbruk - trotsar kriget - ATL
 - Brittiska bönder i massiv protest mot arvsskatten - Jordbruksaktuellt
 - Svenskt lantbruk – Ekonomi, strukturomvandling och självbild efter EU-inträdet - SLU
+- Svenska Bin ger ut boken Honung – En smakupplevelse - Mynewsdesk
 - Bröderna Erik och Martin bygger ett grönskande lantbruk för framtiden - Dala-Demokraten
 - 5 fonder och ETF:er inom jordbruk att överväga - Morningstar
 - Klimatanpassning på gotländska gårdar - Länsstyrelsen
-- Visning av uppkomst efter direktsådd - Land.se
 - Här är världens största jordbruk - ATL
-- 2021-11-24 Håstadiusseminarium: Svensk sockerbetsodling – både hållbar och lönsam - Mynewsdesk
 - Agri Venture Sweden vill visa upp innovationer inom lantbruket - Land.se
+- Visning av uppkomst efter direktsådd - Land.se
 - Släktskapet mellan regenerativt, ekologiskt och andra berättelser om hållbart jordbruk - SLU
