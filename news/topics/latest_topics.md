@@ -1,29 +1,29 @@
 # Latest News - All Topics
 
-_Updated: 2026-12-26 09:40_
+_Updated: 2026-12-26 17:06_
 
 ## Top Stories
 
-- 26 december 07.00, Sammanfattning natt, Hallands län - polisen.se
-- Ryskt plan misstänks ha kränkt finländskt luftrum på juldagen - Hufvudstadsbladet – HBL
-- Explosioner i Kiev efter vapenvilan - Göteborgs-Posten
-- Tiotals döda i nya oväder i Ecuador - Göteborgs-Posten
-- Kraftig brand i Folkparken i Halmstad – Polketten nedbrunnen - SVT Nyheter
-- Bråk på hotell i Vimmerby – två anhållna - Sveriges Radio
-- Tre gripna efter rån på hotell - SVT Nyheter
-- Arvet efter Tidö: Sverige har blivit mindre fritt - Sydsvenskan
-- Skjutningarna rasar: ”Förvånande" - Corren
-- Överraskande fynd grävs fram ur jorden: ”Unik plats” - Dagens Nyheter
-- Här avfyras drönare mot ryska lastbilar på ockuperad mark - Dagens Nyheter
-- Kina uppmanar USA att sluta hota Kuba - Göteborgs-Posten
-- Gisslandrama på rättspsyk i Nederländerna - SVT Nyheter
-- Garagelänga nedbrunnen – misstänkt mordbrand - Expressen
-- Techproffsen varnar: Fler cyberattacker väntar 2027 - EFN
-- Psykologin bakom mellandagsrean: Så lurar butikerna din hjärna med ”falska ankare” - Dagens Nyheter
-- Kina hotar USA med motåtgärder - Kvartal
-- Så återvinner du julens överblivna kartong rätt: ”Platta till” - Sveriges Radio
-- SteelSeries Arctis Nova Elite är årets gamingprodukt och det bästa headset för gaming vi någonsin testat - TechRadar
-- Precis fått en ny TV? Ändra dessa 5 inställningar för att omedelbart förbättra bildkvaliteten - TechRadar
+- Osäker stämning vid finländska julbord – ingen vet vad man har att vänta från Ryssland - Dagens Nyheter
+- Till attack med A-traktor – ska ha försökt köra på tonåringar - Sveriges Radio
+- Varnar för ”smygande” fara – från två håll - Svenska Dagbladet
+- 15 procent av cheferna på Sahlgrenska har bisysslor – kontrollerna brister - Göteborgs-Posten
+- Oro i C över framtiden: ”Partiets beslut har gjort mig till en lögnare” - Dagens Nyheter
+- Bil voltade vid Bruzaholm – trafik leds om på riksväg 40 - SVT Nyheter
+- DN Direkt – Man släppt efter misstänkt mord på julafton - Dagens Nyheter
+- SMHI utökar halkvarning i norr - Göteborgs-Posten
+- 26 december 14.28, Trafikolycka, Linköping - polisen.se
+- Tidöregeringens inskränkningar av medborgares rättigheter: ”Det har gått otroligt fort” - Sydsvenskan
+- Flera döda i Gaza efter israeliska attacker - Göteborgs-Posten
+- Landet förbereder sig för en invasion - Expressen
+- Då återvänder dödsdömde ex-ledaren - Göteborgs-Posten
+- Fick fel julkort i tolv år – nu är mysteriet löst - Dagens Nyheter
+- Arbetsgivarnas dröm: Två extra jobbdagar - DI
+- De såg miljardaffären som andra missade - Svenska Dagbladet
+- Avfallsberget växer när kampen om värdefulla plagg ökar - Dagens Nyheter
+- Nya Carnegieförvaltaren: "Behöver ingen AI-revolution" - Affärsvärlden
+- 10 bra mobiler att spana efter på mellandagsrean - Expressen
+- De bästa kameramobilerna i mellanklassen som vi testade i år – inför början av 2027 - https://www.notebookcheck.se/Baerbara-datorer-laptops-tester-och-nyheter.69180.0.html
 
 ## World News
 
@@ -31,32 +31,32 @@ _Updated: 2026-12-26 09:40_
 - Global stålproduktion minskade i november - Bergsmannen
 - GT World Challenge Asia 2026, Okayama International Circuit, Japan på onsdag 08:20 - TV.nu
 - Kan Sheikh Hasina verkligen återvända till Bangladesh? - sydasien.se
-- GT World Challenge Asia 2026, Shanghai International Circuit, China på igår 07:35 - TV.nu
-- PRESS RELEASE: Global Finance Names The World’s 50 Safest Commercial Banks 2026 - Global Finance Magazine
-- What failure of COP31 reveals about a divided world - BBC
-- Välkommen till Global Dialogue Garden under Almedalsveckan 2026 - UNHCR - The UN Refugee Agency
-- Forsberg om Global Series: “En oförglömlig upplevelse” - NHL.com
 - Sweden’s Global Reputation Remains Strong in a Turbulent World - Global Soft Power Index 2026 confirms Sweden’s stable and attractive international standing - NewsMachine AB
+- GT World Challenge Asia 2026, Shanghai International Circuit, China på idag 07:35 - TV.nu
+- Välkommen till Global Dialogue Garden under Almedalsveckan 2026 - UNHCR - The UN Refugee Agency
+- PRESS RELEASE: Global Finance Names The World’s 50 Safest Commercial Banks 2026 - Global Finance Magazine
+- Forsberg om Global Series: “En oförglömlig upplevelse” - NHL.com
+- What failure of COP31 reveals about a divided world - BBC
+- Samsung Galaxy S26 Ultra utsedd till “Best in Show” vid Global Mobile Awards på Mobile World Congress 2026 - samsung.com
 - Karolinska Universitetssjukhuset högt placerat i global rankning - Region Stockholm
+- Kvarnholmen Utveckling tecknar avtal med global hotelloperatör i Nacka - Cision News
+- UNDP lanserar läromedel om global utveckling - United Nations Development Programme
 - Global Series stort för Karlsson: ”Fantastiskt” - NHL.com
 - Aho en hyllad värd under Global Series - NHL.com
 - Daly om OS, Global Series och World Cup: "Bra för alla" - NHL.com
 - Hurricanes mot Kraken i 2026 Global Series Finland - NHL.com
 - Senators mot Blackhawks i 2026 NHL Global Series Germany - NHL.com
-- UNDP lanserar läromedel om global utveckling - United Nations Development Programme
 - Global health challenges in focus when WHO Regional Director for Europe visited Uppsala University - Uppsala universitet
-- Ögonblick vi minns från Global Series i Sverige - NHL.com
-- Umeå University and MIRAI highlight research and innovation at World Expo 2025 in Japan - Umeå universitet
 
 ## Technology
 
 - 7 sätt att använda AI i den fysiska världen - Computer Sweden
+- Hanoi påbörjar byggandet av AI-forskningskomplex och datacenter vid Hoa Lac High-Tech Park. - Vietnam.vn
+- Hanoi vill skapa en digital dal i Hoa Lac. - Vietnam.vn
 - Tech CEOs Expect Growth Surge in 2026 as AI Drives Revenues - Techarenan News
 - Kina utökar övervakning i realtid av invånarna - Omni – Alla nyheter. Alla perspektiv.
-- Data Centre Expo Sweden - Mynewsdesk
-- Hanoi påbörjar byggandet av AI-forskningskomplex och datacenter vid Hoa Lac High-Tech Park. - Vietnam.vn
 - Victor Galaz: AI and Climate Change – the Good, the Bad, the Ugly - Institutet för framtidsstudier
-- Hanoi vill skapa en digital dal i Hoa Lac. - Vietnam.vn
+- Data Centre Expo Sweden - Mynewsdesk
 - Abozar Nasirahmadi, professor i digitalisering med inriktning mot jordbrukets teknologi - SLU
 - Senaste nytt om AI-förordningen och ändringar genom digital omnibus - Legal 500
 - Excellenskluster för banbrytande teknik - Vinnova
@@ -76,7 +76,6 @@ _Updated: 2026-12-26 09:40_
 - Satcube vinner Årets Techgasell 2026 för teknisk innovation och stark tillväxt - Mynewsdesk
 - Airon tar in investering från Meanings Capital Partners för att accelerera utvecklingen av europeisk AI-infrastruktur - Mynewsdesk
 - Ukrainska borgmästare till finländska företag: Hjälp oss bygga upp landet - Yle
-- Sveriges nöjdaste företagskunder: Nordea i Sverige toppar Prospera Mid Corporates för tredje året i rad - Nordea
 - 17 företag får utmärkelsen Sweden’s Best Managed Companies 2025 - Deloitte
 - Sonata Bank Celebrates New Brentwood Branch with Williamson Chamber Ribbon-Cutting Ceremony (PR Newswire) - Aktiellt
 - Efter kritiken: Lovar att skydda Brasiliens natur - Omni – Alla nyheter. Alla perspektiv.
@@ -143,18 +142,18 @@ _Updated: 2026-12-26 09:40_
 - Lantbrukslogik – nu och i framtiden - SLU
 - Odlingslandskapet - Naturvårdsverket
 - Producenterna slår larm om S-gruppens makt – här är alternativet från Sydkorea - Yle
+- Rätt foder ger jakthunden kraft genom hela säsongen - Mynewsdesk
 - Framtidens jordbruk - European Commission
 - Jord, kor och klimat - SLU
-- Svenska Bin ger ut boken Honung – En smakupplevelse - Mynewsdesk
 - Jordbruket har en nyckelroll för att rädda klimatet - Land.se
-- Continental Farmers Group - jätten inom ukrainskt jordbruk - trotsar kriget - ATL
 - Brittiska bönder i massiv protest mot arvsskatten - Jordbruksaktuellt
 - Svenskt lantbruk – Ekonomi, strukturomvandling och självbild efter EU-inträdet - SLU
+- Svenska Bin ger ut boken Honung – En smakupplevelse - Mynewsdesk
+- Här är världens största jordbruk - ATL
 - Bröderna Erik och Martin bygger ett grönskande lantbruk för framtiden - Dala-Demokraten
 - 5 fonder och ETF:er inom jordbruk att överväga - Morningstar
 - Klimatanpassning på gotländska gårdar - Länsstyrelsen
 - Visning av uppkomst efter direktsådd - Land.se
-- Här är världens största jordbruk - ATL
-- 2021-11-24 Håstadiusseminarium: Svensk sockerbetsodling – både hållbar och lönsam - Mynewsdesk
 - Agri Venture Sweden vill visa upp innovationer inom lantbruket - Land.se
+- 2021-11-24 Håstadiusseminarium: Svensk sockerbetsodling – både hållbar och lönsam - Mynewsdesk
 - Släktskapet mellan regenerativt, ekologiskt och andra berättelser om hållbart jordbruk - SLU
