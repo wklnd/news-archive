@@ -1,24 +1,24 @@
 # Top News Headlines
 
-_Updated: 2026-12-26 12:37_
+_Updated: 2026-12-26 18:39_
 
-- Kyiv hit by missiles after Christmas ceasefire, one person killed - Reuters
-- Storms are still disrupting travel as the holidays provide no break from winter’s grasp - AP News
-- Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message - The Guardian
-- “Disgusting” – Martina Navratilova Reacts To President Donald Trump’s Long Christmas Message - Yahoo Sports
-- Trinidad and Tobago recalls its diplomats from Cuba - CBS News
-- US warship spotted off Cuban coast as fears of a strike grow - Al Jazeera
-- Northern California storm impacts: More rain and snow expected to impact travel Saturday - KCRA
-- Christmas Day temperatures drop into the 40s and 50s across South Florida - WPBF
-- Kwanzaa marks 60 years as Detroit and other cities plan public celebrations - AP News
-- New York family killed in car crash while driving wrongly accused son home from jail - NBC News
-- Finland Says Missile It Shot Down Dec. 23 Was Likely Russian - Bloomberg.com
-- Ukrainian mother determined to keep Christmas spirit alive despite war with Russia: "They can't break us" - CBS News
-- Japan defense minister admits communication failures as army death scandal widens - AP News
-- El Nino Rains Push Paraguay River To Record High As Storm Deaths Mount - Barron's
+- US warship spotted off Cuba as fears of military strike mount - Reuters
+- Russian strikes pummel Ukraine as Christmas ceasefire expires - NBC News
+- Flights canceled and thousands without power as storms stretch into Christmas Day - NBC News
+- Ahead of 2028, Vance navigates the VP trap - NPR
+- Kwanzaa turns 60 amid renewed battles over Black history and identity - Axios
+- How one family went from auto shop owners to environmental campaigners - NPR
+- Rich Retirees Are Flooding This Florida Town—and Pricing Out Workers - WSJ
+- Northern California storm impacts: More rain and snow impact travel Saturday - KCRA
+- Map Shows Where Millions Could Be Hit By Bomb Cyclone Days After Christmas - Newsweek
+- Brooklyn mom, dad, two brothers die in upstate NY crash before Christmas - Gothamist
+- Christmas crowd crush kills at least 20 in northern Nigeria, governor says - Reuters
+- A Boko Haram raid kills 56 Chadian soldiers - AP News
+- Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing - Al Jazeera
+- Thousands Set to Heed Netanyahu’s Call for New Antigovernment Rally in Israel - The New York Times
 - Trump Says He’ll Sign Chip Export Bill. China Warns of ‘Countermeasures’ - Gizmodo
-- Mega Millions Christmas drawing: Did anyone win $90M? - USA Today
-- If Wall Street’s Most Bullish Analyst Is Right, Nvidia Will Be an $8.4 Trillion Company by the End of 2027 - The Motley Fool
-- Micron: Don't Believe The Pricing Projections (NASDAQ:MU) - Seeking Alpha
-- Apple Stock: 2027 Will Be a Product-Heavy Year - Barron's
-- Update | 10th Epic Games Store mystery free game for Christmas Day 2026 may be an AAA hit - Notebookcheck
+- I ranked the 5 most reliable SUVs of 2026. What's No. 1? - USA Today
+- Prediction: This Is Where SpaceX Shares Will Trade 2 Years From Now - The Motley Fool
+- Stock Market Jumpstarts Santa Claus Rally As Dow Pops 430 Points - Investor's Business Daily
+- She sold her likeness to an AI firm — then watched her bot go viral - Yahoo
+- Apple manufacturer leaks iPhone 20 Pro - PhoneArena
