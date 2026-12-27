@@ -1,24 +1,24 @@
 # Top News Headlines
 
-_Updated: 2026-12-27 02:02_
+_Updated: 2026-12-27 08:34_
 
-- US warship seen near Cuba after Trump’s latest threat: What we know so far - Al Jazeera
-- Three children are among 4 killed in a stabbing at an apartment in Florida - ABC News - Breaking News, Latest News and Videos
-- Nor’easter threatens post-Christmas travel as 62 million face flood alerts - NBC News
-- Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends - Reuters
-- IDF targets Hezbollah's top military commander, Israeli officials say - Axios
-- Iraq deploys security forces after Iran-backed militia threatens to target US embassy in Baghdad - The Hill
+- Lawmakers warn Trump administration against military intervention in Cuba - Politico
+- Nor’easter could disrupt travel as millions head home after Christmas - NPR
 - At Least 80 Subpoenas Issued in Sweeping Ilhan Omar Immigration Investigation - The New York Times
-- Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run - The Guardian
-- Live Northern California storm impact updates: Sierra chain controls; Valley wind advisory - KCRA
-- Los Angeles speed cameras begin issuing fines as warning period ends; here's how an app alerts drivers - ABC7 Los Angeles
+- Russia hits Kyiv with missiles after Christmas truce ends, killing 1 - AP News
+- Netanyahu rallies thousands against Israel’s new government in Tel Aviv - Al Jazeera
+- DOJ asks for new judge in legal dispute with D.C. over Trump’s projects - The Washington Post
+- Three children, one woman stabbed to death in Florida - Reuters
+- People share DNA for genealogy. The FBI used it to solve the 2022 Idaho murders - The Seattle Times
+- Byron Donalds means business. And companies are happy for a Florida reset. - Politico
+- Northern California forecast: Storms bring heavy rain, Sierra snow, gusty winds starting Saturday - KCRA
+- Israel targets senior Hezbollah commander in strike on Beirut suburb - The Washington Post
+- Will Serbia’s New Government Take On Russia? - The New York Times
 - Israeli attacks on Gaza kill at least 11 Palestinians, including child - Al Jazeera
-- Thousands Heed Netanyahu’s Call for New Antigovernment Rally in Israel - The New York Times
-- Two women killed from intercepted Houthi missile over Riyadh region, Saudi Arabia says - CNN
-- Boko Haram attack killed 56 Chadian soldiers, wounded 145 - Euronews.com
-- Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals - BleepingComputer
-- Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs - The Hacker News
-- Meet the coders searching for AI-proof careers in unexpected places - Business Insider
-- I left Amazon, where I made $250K a year in total comp, to buy a window-cleaning franchise. I have no regrets. - Business Insider
-- She sold her likeness to an AI firm — then watched her bot go viral - Yahoo
+- 20 women killed in second Nigeria stampede during Christmas food distribution - CBS News
+- SK Hynix starts HBM4E chip production as Samsung rivalry intensifies - Reuters
+- China threatens retaliation over US AI chip export bill - NewsNation
+- Economy And Stock Market Outlook For 2027 (Upgrade) - Seeking Alpha
+- Second storm knocks out power across western Washington as crews restore earlier damage - KOMO
 - Apple manufacturer leaks iPhone 20 Pro - PhoneArena
+- Emergency-physician association urges Rockstar to remove GTA 6 scenes depicting violence against hospital staff - Yahoo
