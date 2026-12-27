@@ -1,27 +1,27 @@
 # Latest News - All Topics
 
-_Updated: 2026-12-27 19:28_
+_Updated: 2026-12-27 23:32_
 
 ## Top Stories
 
-- Två ihjälskjutna i Stockholm – en var polisanställd - Sveriges Radio
-- Tåg evakueras i Danmark – en gripen för olaga hot - SVT Nyheter
-- Tuve kyrka i Göteborg vandaliserad – 50-tal gravar utsatta - Göteborgs-Posten
-- Bilar i krock på riksväg 70 - Mora Tidning
-- Krokodilvarning i svenska turistparadiset – badförbud - Omni – Alla nyheter. Alla perspektiv.
-- Carl Bildt: ”Vi måste riktigt lyfta oss i håret för att klara utmaningen” - Dagens Nyheter
-- Person påkörd vid Stora torget - Nya Wermlands-Tidningen
-- Fyrverkerier på nyårsafton - det här gäller i Katrineholm! - Katrineholms kommun
-- Ambulanspersonal hotades – hade nekats polishjälp - Göteborgs-Posten
-- DN Direkt – SMHI: Risk för plötslig ishalka i norr - Dagens Nyheter
-- DN Direkt – 21 personer döda i trängselolycka i Kamerun - Dagens Nyheter
-- Ukraina: Tio döda under senaste dygnet - Hufvudstadsbladet – HBL
+- Mamma och son döda i skjutning i Tallkrogen - Dagens Nyheter
+- Studentlistan utropar seger i Serbiens presidentval - SVT Nyheter
 - Kommer USA angripa Kuba? - Göteborgs-Posten
+- Tåg evakuerades i Danmark – en gripen - Västerbottens-Kuriren
+- Kathleen, 65, räddades av magiska svampar - Göteborgs-Posten
+- Gick till polisen i Göteborg – erkände övergrepp mot tre barn - Göteborgs-Posten
+- Mätningar av virus i avloppsvatten kan fortsätta - Göteborgs-Posten
+- Man påkörd av buss i Karlstad – förd till sjukhus - SVT Nyheter
+- 100-plussarna går mot strömmen – här är orsakerna - Katrineholms-Kuriren
+- Tuve kyrka i Göteborg vandaliserad – 50-tal gravar utsatta - Göteborgs-Posten
 - Eisenkot vill se hårda tag mot demonstranter - Västerbottens-Kuriren
+- Helsingforsborna inte rädda: ”De är bara ryssar” - Hufvudstadsbladet – HBL
+- Fyra dödade i israeliska attacker mot Gaza - Corren
+- Saša: Blött, kallt, tungt och alldeles alldeles underbart - Dagens Nyheter
 - Återstart av Ringhals 3 försenas - SVT Nyheter
-- De fula plastpåsarna ändrar hela branschen - Svenska Dagbladet
-- Trots dystra siffror – så är läget på mellandagsrean i Halmstad - Hallandsposten
-- Joakim Rönning: AI-boomens effekter på inflationen omprövas - EFN
+- Globala bostadspriserna har sjunkit – i fyra år - Dagens Nyheter
+- Ryssland misstänks ha hackat flygplans GPS - Svenska Dagbladet
+- Därför trycker du på dricksen i mitten – så påverkar knapparna dig - Metro Mode
 - Årets stora genombrott 2026 – från AI-matte till ny cancermedicin - Metro Mode
 - Svenska Jessica kan bli första kvinna på månen - Expressen
 
@@ -31,16 +31,16 @@ _Updated: 2026-12-27 19:28_
 - GT World Challenge Asia 2026, Okayama International Circuit, Japan på onsdag 08:20 - TV.nu
 - Kan Sheikh Hasina verkligen återvända till Bangladesh? - sydasien.se
 - Sweden’s Global Reputation Remains Strong in a Turbulent World - Global Soft Power Index 2026 confirms Sweden’s stable and attractive international standing - NewsMachine AB
-- GT World Challenge Asia 2026, Shanghai International Circuit, China på idag 07:35 - TV.nu
 - PRESS RELEASE: Global Finance Names The World’s 50 Safest Commercial Banks 2026 - Global Finance Magazine
-- Global Series stort för Karlsson: ”Fantastiskt” - NHL.com
+- Forsberg om Global Series: “En oförglömlig upplevelse” - NHL.com
 - What failure of COP31 reveals about a divided world - BBC
 - Samsung Galaxy S26 Ultra utsedd till “Best in Show” vid Global Mobile Awards på Mobile World Congress 2026 - samsung.com
 - Karolinska Universitetssjukhuset högt placerat i global rankning - Region Stockholm
 - World-leading voices ready for Society Expo 2026 - Skellefteå kommun
 - Global health challenges in focus when WHO Regional Director for Europe visited Uppsala University - Uppsala universitet
 - Kvarnholmen Utveckling tecknar avtal med global hotelloperatör i Nacka - Cision News
-- Forsberg om Global Series: “En oförglömlig upplevelse” - NHL.com
+- UNDP lanserar läromedel om global utveckling - United Nations Development Programme
+- Global Series stort för Karlsson: ”Fantastiskt” - NHL.com
 - Perfekt genrep inför Global Series för Hurricanes - NHL.com
 - Aho en hyllad värd under Global Series - NHL.com
 - Daly om OS, Global Series och World Cup: "Bra för alla" - NHL.com
@@ -134,7 +134,7 @@ _Updated: 2026-12-27 19:28_
 - Ny forskning ökar förståelsen för Titans plasmamiljö / New research advances our understanding of Titan’s plasma environment - Mynewsdesk
 - SciLifeLab Science Summit; Cancer research: translating life science discoveries to clinical breakthroughs - Uppsala universitet
 - Mötet mellan konst och vetenskap i tidigmodern tid - Stockholms universitet
-- Citizen science: Inspiring examples of societal engagement for Horizon Europe - CORDIS
+- Torsten Persson utsedd till vice ordförande i ERC:s vetenskapliga råd - Stockholms universitet
 
 ## Jordbruk
 
