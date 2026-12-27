@@ -1,28 +1,28 @@
 # Latest News - All Topics
 
-_Updated: 2026-12-27 04:44_
+_Updated: 2026-12-27 12:38_
 
 ## Top Stories
 
-- Skadade och gripna i israeliska protester - Göteborgs-Posten
-- DN Direkt – USA flyttar plan närmare Kuba - Dagens Nyheter
-- DN Direkt – Finland: Indikationer på att ryssarna felriktat missilen - Dagens Nyheter
-- Fullt utvecklad brand i Helsingborg under kontroll - Sveriges Radio
-- Turister undantas ”julförbud” i Maldiverna - Västerbottens-Kuriren
+- Två döda i skjutning i Tallkrogen - Dagens Nyheter
+- Ebba Busch om kränkningarna: Stresstest av Nato - Göteborgs-Posten
+- Presidenten: Kuba kommer inte att kapitulera - Hufvudstadsbladet – HBL
+- Gul varning för snö och vind – ”ställ in” - SVT Nyheter
+- Tjugo kossor blockerar väg - TV4 Nyheterna
+- Harry Hjörnes plats rustas upp: ”Risk för olyckor” - Göteborgs-Posten
+- Åtta personer i trafikolycka vid Svappavaara - SVT Nyheter
+- 26 december 19.34, Bråk, Bollnäs - polisen.se
+- Ambulanspersonal hotades – hade nekats polishjälp - Göteborgs-Posten
+- Matavfall kan öka med upp till 25 procent vid jul och nyår - Sveriges Radio
+- Saša: Blött, kallt, tungt och alldeles alldeles underbart - Dagens Nyheter
 - Israel: Attack mot Hizbollah-ledare i Libanon - SVT Nyheter
-- Riksdagsledamoten Rose-Marie Carlsson (S) död - Göteborgs-Posten
-- DN Direkt – SMHI: Risk för plötslig ishalka i norr - Dagens Nyheter
-- Detta handlar göteborgarna under mellandagsrean - Göteborgs-Posten
-- Uppgifter: Vilma Andersson inte psykiskt störd - Aftonbladet
-- DN Direkt – Polen: Rysk drönare hittad på ett fält - Dagens Nyheter
-- Flera döda i Gaza efter israeliska attacker - Corren
-- Diesel på väg till Kuba beslagtagen - SVT Nyheter
-- Minuspris på el – bara kunder med kvartsprisavtal gynnas - Sveriges Radio
-- Bottenår för röda dagar – så maxar du ledigheten 2027 - Hallandsposten
-- Lämnade in spel på Joker på Willys – vann tio miljoner - Oskarshamns-Nytt
-- Psykologin bakom dricksknapparna – så påverkas du - Nyheter24
-- (+) Sensationella fyndet chockar rymdforskare: ”Hela rummet grät” - Aftonbladet
-- 10 bra mobiler att spana efter på mellandagsrean - Expressen
+- Skadade och gripna i israeliska protester - Göteborgs-Posten
+- Direkt – Krisen i Mellanöstern – Protester stoppar flygtrafiken i Beirut - Dagens Nyheter
+- Volvo Cars vd: ”Det blir ju bara värre och värre” - DI
+- Åtta jokrar som kan förändra världsekonomin under 2027 - Omni – Alla nyheter. Alla perspektiv.
+- Ryssland hackade GPS på 2 000 flyg enligt uppgifter - Aftonbladet
+- AI driver upp cyberattacker och utgör säkerhetsutmaningar för företag år 2027. - Vietnam.vn
+- Här är årets stora genombrott i forskningen - Aftonbladet
 - Svenska Jessica, 49, kan bli första kvinnan på månen - Expressen
 
 ## World News
@@ -34,8 +34,8 @@ _Updated: 2026-12-27 04:44_
 - Välkommen till Global Dialogue Garden under Almedalsveckan 2026 - UNHCR - The UN Refugee Agency
 - PRESS RELEASE: Global Finance Names The World’s 50 Safest Commercial Banks 2026 - Global Finance Magazine
 - Forsberg om Global Series: “En oförglömlig upplevelse” - NHL.com
-- Anna Lasses om biståndsbeslutet: ”Det får stå för Forssell” - Global Bar Magazine
 - What failure of COP31 reveals about a divided world - BBC
+- Anna Lasses om biståndsbeslutet: ”Det får stå för Forssell” - Global Bar Magazine
 - Samsung Galaxy S26 Ultra utsedd till “Best in Show” vid Global Mobile Awards på Mobile World Congress 2026 - samsung.com
 - Karolinska Universitetssjukhuset högt placerat i global rankning - Region Stockholm
 - World-leading voices ready for Society Expo 2026 - Skellefteå kommun
@@ -51,13 +51,14 @@ _Updated: 2026-12-27 04:44_
 ## Technology
 
 - 7 sätt att använda AI i den fysiska världen - Computer Sweden
-- Hanoi påbörjar byggandet av AI-forskningskomplex och datacenter vid Hoa Lac High-Tech Park. - Vietnam.vn
-- Hanoi vill skapa en digital dal i Hoa Lac. - Vietnam.vn
 - Tech CEOs Expect Growth Surge in 2026 as AI Drives Revenues - Techarenan News
 - Kina utökar övervakning i realtid av invånarna - Omni – Alla nyheter. Alla perspektiv.
-- Victor Galaz: AI and Climate Change – the Good, the Bad, the Ugly - Institutet för framtidsstudier
 - Data Centre Expo Sweden - Mynewsdesk
+- Hanoi påbörjar byggandet av AI-forskningskomplex och datacenter vid Hoa Lac High-Tech Park. - Vietnam.vn
+- Victor Galaz: AI and Climate Change – the Good, the Bad, the Ugly - Institutet för framtidsstudier
 - AI Can Make Society Richer—If Politics Doesn’t Get in the Way - ekonomistas.se
+- Den aktiva AI-ETF:en på jakt efter nästa Nvidia - Morningstar
+- Hanoi vill skapa en digital dal i Hoa Lac. - Vietnam.vn
 - Abozar Nasirahmadi, professor i digitalisering med inriktning mot jordbrukets teknologi - SLU
 - Senaste nytt om AI-förordningen och ändringar genom digital omnibus - Legal 500
 - Excellenskluster för banbrytande teknik - Vinnova
@@ -68,7 +69,6 @@ _Updated: 2026-12-27 04:44_
 - Hitachi Energy and EcoDataCenter join forces to fast-track development of sustainable high-voltage electrical infrastructure for data centers - Mynewsdesk
 - Allt mer forskning på att förstå ”maskinmedvetande” - Omni – Alla nyheter. Alla perspektiv.
 - Metas tidigare AI-chef slår Europarekord – tar in 9 miljarder - Computer Sweden
-- 290 million for digitalisation of Swedish industry - Vinnova
 - Stockholm Tech Show 2025: Atos and Microsoft Hackathon – A Collaboration for Future Innovation - Mynewsdesk
 
 ## Business
@@ -115,8 +115,8 @@ _Updated: 2026-12-27 04:44_
 
 ## Science
 
-- Kan science fiction rädda klimatet? - Forskning & Framsteg
 - NPOF förvandlar misstag till vetenskaplig oredlighet - Läkartidningen
+- Kan science fiction rädda klimatet? - Forskning & Framsteg
 - När praktisk problemlösning blir ett sätt att forska - Chalmers tekniska högskola
 - Från AI till honungsbin – ForskarFredag väcker nyfikenhet hos unga - Mynewsdesk
 - Öppen vetenskap vid SLU - SLU
@@ -124,17 +124,17 @@ _Updated: 2026-12-27 04:44_
 - NESS activities for the public – Department of Earth Sciences - Uppsala universitet
 - Mot ett nytt meriteringssystem för öppen vetenskap - Umeå universitet
 - Kurs: Open Science in the Swedish Context 2026 - Svensk nationell datatjänst
-- Sherry Nakhaeizadeh - Uppsala universitet
 - En heldag för kvinnors hälsa i forskningen - Göteborgs universitet
 - Andrea del Valle - Karolinska Institutet
 - Täta band mellan turism och forskning på Svalbard - SLU
 - AI för vetenskaplig forskning och upptäckter - OpenAI
 - Konung Carl XVI Gustafs 50-årsfond för vetenskap, teknik och miljö - Kungahuset
 - Registrering av forskning baserad på nationella hälsoregister - Läkartidningen
-- ”Dagens peer review-system är inte värt att bevara” - Forskning & Framsteg
+- Sherry Nakhaeizadeh - Uppsala universitet
 - Ny forskning ökar förståelsen för Titans plasmamiljö / New research advances our understanding of Titan’s plasma environment - Mynewsdesk
 - SciLifeLab Science Summit; Cancer research: translating life science discoveries to clinical breakthroughs - Uppsala universitet
 - Mötet mellan konst och vetenskap i tidigmodern tid - Stockholms universitet
+- Citizen science: Inspiring examples of societal engagement for Horizon Europe - CORDIS
 
 ## Jordbruk
 
@@ -143,18 +143,18 @@ _Updated: 2026-12-27 04:44_
 - Lantbrukslogik – nu och i framtiden - SLU
 - Odlingslandskapet - Naturvårdsverket
 - Producenterna slår larm om S-gruppens makt – här är alternativet från Sydkorea - Yle
-- Rätt foder ger jakthunden kraft genom hela säsongen - Mynewsdesk
 - Framtidens jordbruk - European Commission
 - Jord, kor och klimat - SLU
+- Svenska Bin ger ut boken Honung – En smakupplevelse - Mynewsdesk
 - Jordbruket har en nyckelroll för att rädda klimatet - Land.se
 - Continental Farmers Group - jätten inom ukrainskt jordbruk - trotsar kriget - ATL
 - Brittiska bönder i massiv protest mot arvsskatten - Jordbruksaktuellt
 - Svenskt lantbruk – Ekonomi, strukturomvandling och självbild efter EU-inträdet - SLU
-- Svenska Bin ger ut boken Honung – En smakupplevelse - Mynewsdesk
 - Bröderna Erik och Martin bygger ett grönskande lantbruk för framtiden - Dala-Demokraten
 - 5 fonder och ETF:er inom jordbruk att överväga - Morningstar
+- De gick från reko till eko - ST-tidningen
 - Klimatanpassning på gotländska gårdar - Länsstyrelsen
-- Visning av uppkomst efter direktsådd - Land.se
 - Här är världens största jordbruk - ATL
 - Agri Venture Sweden vill visa upp innovationer inom lantbruket - Land.se
+- Visning av uppkomst efter direktsådd - Land.se
 - Släktskapet mellan regenerativt, ekologiskt och andra berättelser om hållbart jordbruk - SLU
