@@ -1,24 +1,24 @@
 # Top News Headlines
 
-_Updated: 2026-12-26 22:27_
+_Updated: 2026-12-27 02:02_
 
-- US lawmakers increasingly warn Trump against taking military action in Cuba - Al Jazeera
-- Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends - Reuters
+- US warship seen near Cuba after Trump’s latest threat: What we know so far - Al Jazeera
+- Three children are among 4 killed in a stabbing at an apartment in Florida - ABC News - Breaking News, Latest News and Videos
 - Nor’easter threatens post-Christmas travel as 62 million face flood alerts - NBC News
-- Iraq authorities vow to respond ‘with iron fist’ after pro-Iran group threatens US embassy - The Times of Israel
-- Rich Retirees Are Flooding This Florida Town—and Pricing Out Workers - WSJ
-- Spencer Pratt calls out Mamdani over Christmas Day message: ‘cheap socialist points’ - Fox News
-- Storms continue to disrupt travel as the holidays provide no break from winter's grasp - NPR
-- 'It’s a dire situation right now': Raman's Hollywood challenge - Politico
+- Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends - Reuters
+- IDF targets Hezbollah's top military commander, Israeli officials say - Axios
+- Iraq deploys security forces after Iran-backed militia threatens to target US embassy in Baghdad - The Hill
+- At Least 80 Subpoenas Issued in Sweeping Ilhan Omar Immigration Investigation - The New York Times
+- Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run - The Guardian
 - Live Northern California storm impact updates: Sierra chain controls; Valley wind advisory - KCRA
-- Four dead after Florida man told 911 he ‘killed his family’ in stabbing over Christmas weekend, police say - NBC News
-- Two crowd crushes at Christmas events in Nigeria leave dozens dead - CNN
-- Israeli attacks on Gaza kill at least four Palestinians, wound girl - Al Jazeera
-- A Boko Haram raid kills 56 Chadian soldiers - AP News
-- Two women killed in Riyadh by shrapnel from intercepted Houthi missile - Reuters
-- Trump Says He’ll Sign Chip Export Bill. China Warns of ‘Countermeasures’ - Gizmodo
+- Los Angeles speed cameras begin issuing fines as warning period ends; here's how an app alerts drivers - ABC7 Los Angeles
+- Israeli attacks on Gaza kill at least 11 Palestinians, including child - Al Jazeera
+- Thousands Heed Netanyahu’s Call for New Antigovernment Rally in Israel - The New York Times
+- Two women killed from intercepted Houthi missile over Riyadh region, Saudi Arabia says - CNN
+- Boko Haram attack killed 56 Chadian soldiers, wounded 145 - Euronews.com
+- Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals - BleepingComputer
 - Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs - The Hacker News
-- Prediction: This Is Where SpaceX Shares Will Trade 2 Years From Now - The Motley Fool
-- Corporate America Keeps Raising Prices—and Customers Are Paying - WSJ
+- Meet the coders searching for AI-proof careers in unexpected places - Business Insider
+- I left Amazon, where I made $250K a year in total comp, to buy a window-cleaning franchise. I have no regrets. - Business Insider
 - She sold her likeness to an AI firm — then watched her bot go viral - Yahoo
 - Apple manufacturer leaks iPhone 20 Pro - PhoneArena
