@@ -1,33 +1,32 @@
 # Latest News - All Topics
 
-_Updated: 2026-12-27 00:58_
+_Updated: 2026-12-27 04:44_
 
 ## Top Stories
 
-- Nya protester i Israel – efter Netanyahus uppmaning - SVT Nyheter
-- DN Direkt – Polen: Rysk drönare hittad på ett fält - Dagens Nyheter
+- Skadade och gripna i israeliska protester - Göteborgs-Posten
+- DN Direkt – USA flyttar plan närmare Kuba - Dagens Nyheter
 - DN Direkt – Finland: Indikationer på att ryssarna felriktat missilen - Dagens Nyheter
-- Amerikanskt stridsfartyg utanför Kubas kust - Göteborgs-Posten
-- Israel: Attack mot Hizbollah-ledare i Libanon - Västerbottens-Kuriren
 - Fullt utvecklad brand i Helsingborg under kontroll - Sveriges Radio
-- Grått i Sverige – här finns det chans till solglimt - Dagens Nyheter
+- Turister undantas ”julförbud” i Maldiverna - Västerbottens-Kuriren
+- Israel: Attack mot Hizbollah-ledare i Libanon - SVT Nyheter
 - Riksdagsledamoten Rose-Marie Carlsson (S) död - Göteborgs-Posten
-- 24 personer drabbade i olyckan – handledare fick böta - Corren
-- DN Direkt – Kvinna vräks – är mamma till gängkriminell - Dagens Nyheter
-- Trumps 2026: ”Året har varit prövande för honom” - Dagens Nyheter
-- Minuspris på el i elområde 4 - TV4 Nyheterna
-- Protester stoppar flygtrafiken i Beirut - SVT Nyheter
-- Här säljs dyraste husen – snabbast i landet - Svenska Dagbladet
+- DN Direkt – SMHI: Risk för plötslig ishalka i norr - Dagens Nyheter
 - Detta handlar göteborgarna under mellandagsrean - Göteborgs-Posten
+- Uppgifter: Vilma Andersson inte psykiskt störd - Aftonbladet
+- DN Direkt – Polen: Rysk drönare hittad på ett fält - Dagens Nyheter
+- Flera döda i Gaza efter israeliska attacker - Corren
+- Diesel på väg till Kuba beslagtagen - SVT Nyheter
+- Minuspris på el – bara kunder med kvartsprisavtal gynnas - Sveriges Radio
 - Bottenår för röda dagar – så maxar du ledigheten 2027 - Hallandsposten
 - Lämnade in spel på Joker på Willys – vann tio miljoner - Oskarshamns-Nytt
+- Psykologin bakom dricksknapparna – så påverkas du - Nyheter24
 - (+) Sensationella fyndet chockar rymdforskare: ”Hela rummet grät” - Aftonbladet
-- Svenska Jessica kan bli första kvinna på månen - Expressen
 - 10 bra mobiler att spana efter på mellandagsrean - Expressen
+- Svenska Jessica, 49, kan bli första kvinnan på månen - Expressen
 
 ## World News
 
-- Anna Lasses om biståndsbeslutet: ”Det får stå för Forssell” - Global Bar Magazine
 - GT World Challenge Asia 2026, Okayama International Circuit, Japan på onsdag 08:20 - TV.nu
 - Kan Sheikh Hasina verkligen återvända till Bangladesh? - sydasien.se
 - Sweden’s Global Reputation Remains Strong in a Turbulent World - Global Soft Power Index 2026 confirms Sweden’s stable and attractive international standing - NewsMachine AB
@@ -35,18 +34,19 @@ _Updated: 2026-12-27 00:58_
 - Välkommen till Global Dialogue Garden under Almedalsveckan 2026 - UNHCR - The UN Refugee Agency
 - PRESS RELEASE: Global Finance Names The World’s 50 Safest Commercial Banks 2026 - Global Finance Magazine
 - Forsberg om Global Series: “En oförglömlig upplevelse” - NHL.com
+- Anna Lasses om biståndsbeslutet: ”Det får stå för Forssell” - Global Bar Magazine
 - What failure of COP31 reveals about a divided world - BBC
 - Samsung Galaxy S26 Ultra utsedd till “Best in Show” vid Global Mobile Awards på Mobile World Congress 2026 - samsung.com
 - Karolinska Universitetssjukhuset högt placerat i global rankning - Region Stockholm
 - World-leading voices ready for Society Expo 2026 - Skellefteå kommun
+- Global health challenges in focus when WHO Regional Director for Europe visited Uppsala University - Uppsala universitet
 - Kvarnholmen Utveckling tecknar avtal med global hotelloperatör i Nacka - Cision News
-- UNDP lanserar läromedel om global utveckling - United Nations Development Programme
 - Global Series stort för Karlsson: ”Fantastiskt” - NHL.com
 - Aho en hyllad värd under Global Series - NHL.com
 - Daly om OS, Global Series och World Cup: "Bra för alla" - NHL.com
 - Hurricanes mot Kraken i 2026 Global Series Finland - NHL.com
 - Senators mot Blackhawks i 2026 NHL Global Series Germany - NHL.com
-- Global health challenges in focus when WHO Regional Director for Europe visited Uppsala University - Uppsala universitet
+- UNDP lanserar läromedel om global utveckling - United Nations Development Programme
 
 ## Technology
 
@@ -83,6 +83,7 @@ _Updated: 2026-12-27 00:58_
 - Startupbolaget Abundry lanseras för att bygga intelligenslagret för energiomställningen - Mynewsdesk
 - Sambla Group flyttar in i tidigare Spotifylokaler – ny techmiljö stärker tillväxtresan och framtida bankambitioner - Mynewsdesk
 - Sambla Group rekryterar Stina Granberg som ny operativ chef - Mynewsdesk
+- Sambla Group och Ikano Bank utökar samarbetet för att bredda tillgången till bostadsfinansiering - Mynewsdesk
 - Cormac Barry utsedd till ny styrelseordförande för Sambla Group - Mynewsdesk
 - Hans Skruvfors blir VD för Sambla Group - Mynewsdesk
 - Vilja tar in 40 miljoner kronor för fortsatt kraftig tillväxt och internationell expansion - Mynewsdesk
@@ -104,13 +105,13 @@ _Updated: 2026-12-27 00:58_
 - SIHI Sweden Konferens 2024 – Centrum för hälsa och hållbarhet - Uppsala universitet
 - Vi presenterar HealthBench - OpenAI
 - Så kan vi arbeta med klimat och miljö i hälso- och sjukvården - Läkartidningen
+- Mål 3 - god hälsa och välbefinnande - Göteborgs universitet
 - ​Pressinbjudan: E-hälsa och digitalisering av framtidens vård och omsorg på Vitalis. - Mynewsdesk
 - Patientrapporterade utfallsmått bör användas mer i vården - Läkartidningen
 - Hälften av världens befolkning saknar tillgång till säker kirurgi - Läkartidningen
-- CGMs PMO lanserar nu stöd för Nationella Läkemedelslistan samt SIL 8.0 - Mynewsdesk
 - Låt Sil bli kärnan i framtidens kunskaps- och beslutsstöd - Läkartidningen
 - Så påverkar klimat­förändringar folkhälsan i Sverige och världen - Läkartidningen
-- Förbättringskunskap behöver fortsatt tillämpas i sjukvården - Läkartidningen
+- CGMs PMO lanserar nu stöd för Nationella Läkemedelslistan samt SIL 8.0 - Mynewsdesk
 
 ## Science
 
@@ -123,16 +124,16 @@ _Updated: 2026-12-27 00:58_
 - NESS activities for the public – Department of Earth Sciences - Uppsala universitet
 - Mot ett nytt meriteringssystem för öppen vetenskap - Umeå universitet
 - Kurs: Open Science in the Swedish Context 2026 - Svensk nationell datatjänst
+- Sherry Nakhaeizadeh - Uppsala universitet
 - En heldag för kvinnors hälsa i forskningen - Göteborgs universitet
 - Andrea del Valle - Karolinska Institutet
 - Täta band mellan turism och forskning på Svalbard - SLU
 - AI för vetenskaplig forskning och upptäckter - OpenAI
+- Konung Carl XVI Gustafs 50-årsfond för vetenskap, teknik och miljö - Kungahuset
 - Registrering av forskning baserad på nationella hälsoregister - Läkartidningen
-- Sherry Nakhaeizadeh - Uppsala universitet
 - ”Dagens peer review-system är inte värt att bevara” - Forskning & Framsteg
 - Ny forskning ökar förståelsen för Titans plasmamiljö / New research advances our understanding of Titan’s plasma environment - Mynewsdesk
 - SciLifeLab Science Summit; Cancer research: translating life science discoveries to clinical breakthroughs - Uppsala universitet
-- Konung Carl XVI Gustafs 50-årsfond för vetenskap, teknik och miljö - Kungahuset
 - Mötet mellan konst och vetenskap i tidigmodern tid - Stockholms universitet
 
 ## Jordbruk
@@ -142,7 +143,7 @@ _Updated: 2026-12-27 00:58_
 - Lantbrukslogik – nu och i framtiden - SLU
 - Odlingslandskapet - Naturvårdsverket
 - Producenterna slår larm om S-gruppens makt – här är alternativet från Sydkorea - Yle
-- Tio svenska ekoföretag satsar på den brittiska marknaden - Mynewsdesk
+- Rätt foder ger jakthunden kraft genom hela säsongen - Mynewsdesk
 - Framtidens jordbruk - European Commission
 - Jord, kor och klimat - SLU
 - Jordbruket har en nyckelroll för att rädda klimatet - Land.se
@@ -153,7 +154,7 @@ _Updated: 2026-12-27 00:58_
 - Bröderna Erik och Martin bygger ett grönskande lantbruk för framtiden - Dala-Demokraten
 - 5 fonder och ETF:er inom jordbruk att överväga - Morningstar
 - Klimatanpassning på gotländska gårdar - Länsstyrelsen
+- Visning av uppkomst efter direktsådd - Land.se
 - Här är världens största jordbruk - ATL
 - Agri Venture Sweden vill visa upp innovationer inom lantbruket - Land.se
-- Visning av uppkomst efter direktsådd - Land.se
 - Släktskapet mellan regenerativt, ekologiskt och andra berättelser om hållbart jordbruk - SLU
