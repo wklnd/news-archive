@@ -1,74 +1,74 @@
 # Latest News - All Topics
 
-_Updated: 2026-12-27 12:38_
+_Updated: 2026-12-27 19:28_
 
 ## Top Stories
 
-- Två döda i skjutning i Tallkrogen - Dagens Nyheter
-- Ebba Busch om kränkningarna: Stresstest av Nato - Göteborgs-Posten
-- Presidenten: Kuba kommer inte att kapitulera - Hufvudstadsbladet – HBL
-- Gul varning för snö och vind – ”ställ in” - SVT Nyheter
-- Tjugo kossor blockerar väg - TV4 Nyheterna
-- Harry Hjörnes plats rustas upp: ”Risk för olyckor” - Göteborgs-Posten
-- Åtta personer i trafikolycka vid Svappavaara - SVT Nyheter
-- 26 december 19.34, Bråk, Bollnäs - polisen.se
+- Två ihjälskjutna i Stockholm – en var polisanställd - Sveriges Radio
+- Tåg evakueras i Danmark – en gripen för olaga hot - SVT Nyheter
+- Tuve kyrka i Göteborg vandaliserad – 50-tal gravar utsatta - Göteborgs-Posten
+- Bilar i krock på riksväg 70 - Mora Tidning
+- Krokodilvarning i svenska turistparadiset – badförbud - Omni – Alla nyheter. Alla perspektiv.
+- Carl Bildt: ”Vi måste riktigt lyfta oss i håret för att klara utmaningen” - Dagens Nyheter
+- Person påkörd vid Stora torget - Nya Wermlands-Tidningen
+- Fyrverkerier på nyårsafton - det här gäller i Katrineholm! - Katrineholms kommun
 - Ambulanspersonal hotades – hade nekats polishjälp - Göteborgs-Posten
-- Matavfall kan öka med upp till 25 procent vid jul och nyår - Sveriges Radio
-- Saša: Blött, kallt, tungt och alldeles alldeles underbart - Dagens Nyheter
-- Israel: Attack mot Hizbollah-ledare i Libanon - SVT Nyheter
-- Skadade och gripna i israeliska protester - Göteborgs-Posten
-- Direkt – Krisen i Mellanöstern – Protester stoppar flygtrafiken i Beirut - Dagens Nyheter
-- Volvo Cars vd: ”Det blir ju bara värre och värre” - DI
-- Åtta jokrar som kan förändra världsekonomin under 2027 - Omni – Alla nyheter. Alla perspektiv.
-- Ryssland hackade GPS på 2 000 flyg enligt uppgifter - Aftonbladet
-- AI driver upp cyberattacker och utgör säkerhetsutmaningar för företag år 2027. - Vietnam.vn
-- Här är årets stora genombrott i forskningen - Aftonbladet
-- Svenska Jessica, 49, kan bli första kvinnan på månen - Expressen
+- DN Direkt – SMHI: Risk för plötslig ishalka i norr - Dagens Nyheter
+- DN Direkt – 21 personer döda i trängselolycka i Kamerun - Dagens Nyheter
+- Ukraina: Tio döda under senaste dygnet - Hufvudstadsbladet – HBL
+- Kommer USA angripa Kuba? - Göteborgs-Posten
+- Eisenkot vill se hårda tag mot demonstranter - Västerbottens-Kuriren
+- Återstart av Ringhals 3 försenas - SVT Nyheter
+- De fula plastpåsarna ändrar hela branschen - Svenska Dagbladet
+- Trots dystra siffror – så är läget på mellandagsrean i Halmstad - Hallandsposten
+- Joakim Rönning: AI-boomens effekter på inflationen omprövas - EFN
+- Årets stora genombrott 2026 – från AI-matte till ny cancermedicin - Metro Mode
+- Svenska Jessica kan bli första kvinna på månen - Expressen
 
 ## World News
 
+- MB Global grundades och är verksamt i det vietnamesiska internationella finanscentret. - Vietnam.vn
 - GT World Challenge Asia 2026, Okayama International Circuit, Japan på onsdag 08:20 - TV.nu
 - Kan Sheikh Hasina verkligen återvända till Bangladesh? - sydasien.se
 - Sweden’s Global Reputation Remains Strong in a Turbulent World - Global Soft Power Index 2026 confirms Sweden’s stable and attractive international standing - NewsMachine AB
 - GT World Challenge Asia 2026, Shanghai International Circuit, China på idag 07:35 - TV.nu
-- Välkommen till Global Dialogue Garden under Almedalsveckan 2026 - UNHCR - The UN Refugee Agency
 - PRESS RELEASE: Global Finance Names The World’s 50 Safest Commercial Banks 2026 - Global Finance Magazine
-- Forsberg om Global Series: “En oförglömlig upplevelse” - NHL.com
+- Global Series stort för Karlsson: ”Fantastiskt” - NHL.com
 - What failure of COP31 reveals about a divided world - BBC
-- Anna Lasses om biståndsbeslutet: ”Det får stå för Forssell” - Global Bar Magazine
 - Samsung Galaxy S26 Ultra utsedd till “Best in Show” vid Global Mobile Awards på Mobile World Congress 2026 - samsung.com
 - Karolinska Universitetssjukhuset högt placerat i global rankning - Region Stockholm
 - World-leading voices ready for Society Expo 2026 - Skellefteå kommun
 - Global health challenges in focus when WHO Regional Director for Europe visited Uppsala University - Uppsala universitet
 - Kvarnholmen Utveckling tecknar avtal med global hotelloperatör i Nacka - Cision News
-- Global Series stort för Karlsson: ”Fantastiskt” - NHL.com
+- Forsberg om Global Series: “En oförglömlig upplevelse” - NHL.com
+- Perfekt genrep inför Global Series för Hurricanes - NHL.com
 - Aho en hyllad värd under Global Series - NHL.com
 - Daly om OS, Global Series och World Cup: "Bra för alla" - NHL.com
+- Larsson inför första nedsläpp i Global Series: ”Tuff utmaning" - NHL.com
 - Hurricanes mot Kraken i 2026 Global Series Finland - NHL.com
 - Senators mot Blackhawks i 2026 NHL Global Series Germany - NHL.com
-- UNDP lanserar läromedel om global utveckling - United Nations Development Programme
 
 ## Technology
 
 - 7 sätt att använda AI i den fysiska världen - Computer Sweden
 - Tech CEOs Expect Growth Surge in 2026 as AI Drives Revenues - Techarenan News
 - Kina utökar övervakning i realtid av invånarna - Omni – Alla nyheter. Alla perspektiv.
-- Data Centre Expo Sweden - Mynewsdesk
-- Hanoi påbörjar byggandet av AI-forskningskomplex och datacenter vid Hoa Lac High-Tech Park. - Vietnam.vn
+- Öppet seminarium: Vem bestämmer? Mänskliga och maskinella bedömningar i krig - Försvarshögskolan
 - Victor Galaz: AI and Climate Change – the Good, the Bad, the Ugly - Institutet för framtidsstudier
+- Data Centre Expo Sweden - Mynewsdesk
 - AI Can Make Society Richer—If Politics Doesn’t Get in the Way - ekonomistas.se
 - Den aktiva AI-ETF:en på jakt efter nästa Nvidia - Morningstar
-- Hanoi vill skapa en digital dal i Hoa Lac. - Vietnam.vn
 - Abozar Nasirahmadi, professor i digitalisering med inriktning mot jordbrukets teknologi - SLU
 - Senaste nytt om AI-förordningen och ändringar genom digital omnibus - Legal 500
 - Excellenskluster för banbrytande teknik - Vinnova
 - Timnit Gebru - Right Livelihood
-- Supertips: Sex bortglömda aktier i AI-boomen - Dagens PS
 - The unprecedented convergence of disruptive technologies is creating a new era for investing - Avanzabloggen
+- Supertips: Sex bortglömda aktier i AI-boomen - Dagens PS
 - Northvolt tech revived as Carlsson launches Aris Machina - Norran
 - Hitachi Energy and EcoDataCenter join forces to fast-track development of sustainable high-voltage electrical infrastructure for data centers - Mynewsdesk
+- Bästa AI-aktierna att köpa nu - Morningstar
 - Allt mer forskning på att förstå ”maskinmedvetande” - Omni – Alla nyheter. Alla perspektiv.
-- Metas tidigare AI-chef slår Europarekord – tar in 9 miljarder - Computer Sweden
+- 290 million for digitalisation of Swedish industry - Vinnova
 - Stockholm Tech Show 2025: Atos and Microsoft Hackathon – A Collaboration for Future Innovation - Mynewsdesk
 
 ## Business
@@ -115,22 +115,22 @@ _Updated: 2026-12-27 12:38_
 
 ## Science
 
-- NPOF förvandlar misstag till vetenskaplig oredlighet - Läkartidningen
 - Kan science fiction rädda klimatet? - Forskning & Framsteg
-- När praktisk problemlösning blir ett sätt att forska - Chalmers tekniska högskola
-- Från AI till honungsbin – ForskarFredag väcker nyfikenhet hos unga - Mynewsdesk
 - Öppen vetenskap vid SLU - SLU
-- Forskare: Skattepengar ska inte gå till oseriösa tester - Omni – Alla nyheter. Alla perspektiv.
+- NPOF förvandlar misstag till vetenskaplig oredlighet - Läkartidningen
+- När praktisk problemlösning blir ett sätt att forska - Chalmers tekniska högskola
 - NESS activities for the public – Department of Earth Sciences - Uppsala universitet
+- Från AI till honungsbin – ForskarFredag väcker nyfikenhet hos unga - Mynewsdesk
+- Forskare: Skattepengar ska inte gå till oseriösa tester - Omni – Alla nyheter. Alla perspektiv.
+- Täta band mellan turism och forskning på Svalbard - SLU
 - Mot ett nytt meriteringssystem för öppen vetenskap - Umeå universitet
 - Kurs: Open Science in the Swedish Context 2026 - Svensk nationell datatjänst
+- Sherry Nakhaeizadeh - Uppsala universitet
 - En heldag för kvinnors hälsa i forskningen - Göteborgs universitet
 - Andrea del Valle - Karolinska Institutet
-- Täta band mellan turism och forskning på Svalbard - SLU
-- AI för vetenskaplig forskning och upptäckter - OpenAI
 - Konung Carl XVI Gustafs 50-årsfond för vetenskap, teknik och miljö - Kungahuset
 - Registrering av forskning baserad på nationella hälsoregister - Läkartidningen
-- Sherry Nakhaeizadeh - Uppsala universitet
+- ”Dagens peer review-system är inte värt att bevara” - Forskning & Framsteg
 - Ny forskning ökar förståelsen för Titans plasmamiljö / New research advances our understanding of Titan’s plasma environment - Mynewsdesk
 - SciLifeLab Science Summit; Cancer research: translating life science discoveries to clinical breakthroughs - Uppsala universitet
 - Mötet mellan konst och vetenskap i tidigmodern tid - Stockholms universitet
@@ -143,18 +143,18 @@ _Updated: 2026-12-27 12:38_
 - Lantbrukslogik – nu och i framtiden - SLU
 - Odlingslandskapet - Naturvårdsverket
 - Producenterna slår larm om S-gruppens makt – här är alternativet från Sydkorea - Yle
+- Rätt foder ger jakthunden kraft genom hela säsongen - Mynewsdesk
 - Framtidens jordbruk - European Commission
 - Jord, kor och klimat - SLU
-- Svenska Bin ger ut boken Honung – En smakupplevelse - Mynewsdesk
 - Jordbruket har en nyckelroll för att rädda klimatet - Land.se
 - Continental Farmers Group - jätten inom ukrainskt jordbruk - trotsar kriget - ATL
 - Brittiska bönder i massiv protest mot arvsskatten - Jordbruksaktuellt
 - Svenskt lantbruk – Ekonomi, strukturomvandling och självbild efter EU-inträdet - SLU
+- Svenska Bin ger ut boken Honung – En smakupplevelse - Mynewsdesk
 - Bröderna Erik och Martin bygger ett grönskande lantbruk för framtiden - Dala-Demokraten
 - 5 fonder och ETF:er inom jordbruk att överväga - Morningstar
-- De gick från reko till eko - ST-tidningen
 - Klimatanpassning på gotländska gårdar - Länsstyrelsen
+- Visning av uppkomst efter direktsådd - Land.se
 - Här är världens största jordbruk - ATL
 - Agri Venture Sweden vill visa upp innovationer inom lantbruket - Land.se
-- Visning av uppkomst efter direktsådd - Land.se
 - Släktskapet mellan regenerativt, ekologiskt och andra berättelser om hållbart jordbruk - SLU
