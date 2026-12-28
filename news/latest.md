@@ -1,24 +1,24 @@
 # Top News Headlines
 
-_Updated: 2026-12-28 01:15_
+_Updated: 2026-12-28 05:18_
 
-- Lawmakers warn Trump not to attack Cuba as US flexes its muscle - NPR
-- Potential nor'easter could cause another holiday travel headache - CBS News
-- Israeli strike kills Hezbollah’s chief of staff near Beirut - Al Jazeera
+- ‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers - The Guardian
+- Powerful nor'easter poised to strike 14-state region to start year's final week - PBS
+- Israel Kills Hezbollah Commander as Mideast Tensions Flare - Bloomberg.com
 - Atmospheric river could bring 48 hours of nonstop rain to Southern California - KTLA
-- Israeli protest against new government turns violent as Eisenkot warns against incitement - AP News
-- Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren't prepared - NPR
-- Suspect and relative arrested in connection with shooting death of Zumbrota teenager, police say - CBS News
+- All but two CARICOM leaders warn against U.S. military action on Cuba - Miami Herald
+- Scoop: Vance and Bessent told Iran direct talks needed "to avoid escalation" - Axios
+- Northern California forecast: Series of storms bring heavy rain, Sierra snow, gusty winds - KCRA
 - Gunshots at one of the biggest US malls prompts large police response - The Guardian
-- How Ron DeSantis changed Florida forever - Politico
-- ‘I don't want to die': Video shows aftermath of deadly Christmas stabbing in SW Miami-Dade - NBC 6 South Florida
-- Russian attacks kill 10 in Ukraine amid drone incursions and crashes in neighboring countries - CBS News
+- Suspect in apparent Minnetonka road-rage killing is charged, relative also arrested - Star Tribune
+- Mayor Brandon Johnson, Chicago City Council fails to pass budget vote in special meeting ahead of government shutdown deadline - ABC7 Chicago
+- Netanyahu-Led Unrest Poses Early Test for Israel’s New Government - The New York Times
 - At least 21 die in Cameroon stadium crush before show by French rapper Tiakola - The Guardian
-- Ukraine strikes Russia with domestic ballistic missiles for first time - DW.com
-- Serbia's Saicic set to win presidential vote - Reuters
-- Trump reverses course, says he will not sign chip export bill - Axios
-- Elizabeth Holmes dropped by longtime lawyers ahead of bid to leave prison - KRON4
+- Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions - AP News
+- Ukraine strikes inside Russia using its own ballistic missile for first time, Zelensky says - CNN
+- Trump will not sign China AI chip bill but will let it become law - Reuters
 - The Best "Magnificent Seven" Stocks to Buy With $1,000 Right Now - The Motley Fool
-- 'I can never retire': A 65-year-old with 6-figure student loans worries about losing Social Security - Business Insider
-- Remembering ‘Project Bongo’: Could solid-state buttons finally debut on iPhone 20 Pro? - 9to5Mac
-- The latest Yoto Mini is my kid’s favorite (and only) gadget - The Verge
+- A 2027 Liquidity Storm Could Trigger The First Bear Market Since 2022 - Seeking Alpha
+- Elizabeth Holmes has a new legal team - TechCrunch
+- These 10 Award-Winning Gadgets Make Life Easier — And They’re Worth Every Penny - HuffPost
+- Gmail to Lose Two Features in January - MacRumors
