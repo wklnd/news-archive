@@ -1,69 +1,69 @@
 # Latest News - All Topics
 
-_Updated: 2026-12-27 23:32_
+_Updated: 2026-12-28 03:32_
 
 ## Top Stories
 
-- Mamma och son döda i skjutning i Tallkrogen - Dagens Nyheter
+- Uppgifter: Tonåringar begick dubbelmordet för pengar – greps i skogsdunge - Omni – Alla nyheter. Alla perspektiv.
+- Direkt – Kriget i Ukraina – Finland bekräftar: Rysk robot som sköts ned - Dagens Nyheter
 - Studentlistan utropar seger i Serbiens presidentval - SVT Nyheter
+- Uppgifter: Slog till mot vapenfabrik - Göteborgs-Posten
+- Uppgifter: Vapenfabrik i Ryssland attackerad – Sörjande samlas i Kiev efter nattens attack – över 20 dödade - SVT Nyheter
+- Ska tonåringen få åka till Emporia? Här är polisens råd till föräldrar - Sydsvenskan
+- DN Direkt – Regeringen: Grönt ljus för virusmätning i avloppsvatten - Dagens Nyheter
+- Fler och fler blir över 100 år gamla – så många fyllde i år i Strömstad - Strömstads Tidning
+- Flera gravar har vandaliserade vid Tuve kyrka i Göteborg - SVT Nyheter
+- Nyheter från dagen: 27 december - SVT Nyheter
 - Kommer USA angripa Kuba? - Göteborgs-Posten
-- Tåg evakuerades i Danmark – en gripen - Västerbottens-Kuriren
-- Kathleen, 65, räddades av magiska svampar - Göteborgs-Posten
-- Gick till polisen i Göteborg – erkände övergrepp mot tre barn - Göteborgs-Posten
-- Mätningar av virus i avloppsvatten kan fortsätta - Göteborgs-Posten
-- Man påkörd av buss i Karlstad – förd till sjukhus - SVT Nyheter
-- 100-plussarna går mot strömmen – här är orsakerna - Katrineholms-Kuriren
-- Tuve kyrka i Göteborg vandaliserad – 50-tal gravar utsatta - Göteborgs-Posten
 - Eisenkot vill se hårda tag mot demonstranter - Västerbottens-Kuriren
-- Helsingforsborna inte rädda: ”De är bara ryssar” - Hufvudstadsbladet – HBL
-- Fyra dödade i israeliska attacker mot Gaza - Corren
-- Saša: Blött, kallt, tungt och alldeles alldeles underbart - Dagens Nyheter
-- Återstart av Ringhals 3 försenas - SVT Nyheter
+- Explosioner i södra Libanon – Senaste nytt om kriget mellan Iran, USA och Israel - SVT Nyheter
+- Tåg evakueras i Danmark – rapporter om terrorhot - Västerbottens-Kuriren
 - Globala bostadspriserna har sjunkit – i fyra år - Dagens Nyheter
-- Ryssland misstänks ha hackat flygplans GPS - Svenska Dagbladet
+- Trump: Skriver inte under chiplagen – kan leda till tredje världskriget - Omni – Alla nyheter. Alla perspektiv.
+- Återstarten av Ringhals 3 blir försenad - EFN
 - Därför trycker du på dricksen i mitten – så påverkar knapparna dig - Metro Mode
 - Årets stora genombrott 2026 – från AI-matte till ny cancermedicin - Metro Mode
-- Svenska Jessica kan bli första kvinna på månen - Expressen
+- Jessica Meir kan bli första kvinnan på månen. Svensk-amerikansk är en av kandidaterna för månlandingen. - Feber
 
 ## World News
 
 - MB Global grundades och är verksamt i det vietnamesiska internationella finanscentret. - Vietnam.vn
 - GT World Challenge Asia 2026, Okayama International Circuit, Japan på onsdag 08:20 - TV.nu
 - Kan Sheikh Hasina verkligen återvända till Bangladesh? - sydasien.se
-- Sweden’s Global Reputation Remains Strong in a Turbulent World - Global Soft Power Index 2026 confirms Sweden’s stable and attractive international standing - NewsMachine AB
 - PRESS RELEASE: Global Finance Names The World’s 50 Safest Commercial Banks 2026 - Global Finance Magazine
-- Forsberg om Global Series: “En oförglömlig upplevelse” - NHL.com
 - What failure of COP31 reveals about a divided world - BBC
-- Samsung Galaxy S26 Ultra utsedd till “Best in Show” vid Global Mobile Awards på Mobile World Congress 2026 - samsung.com
+- Välkommen till Global Dialogue Garden under Almedalsveckan 2026 - UNHCR - The UN Refugee Agency
+- Forsberg om Global Series: “En oförglömlig upplevelse” - NHL.com
+- Sweden’s Global Reputation Remains Strong in a Turbulent World - Global Soft Power Index 2026 confirms Sweden’s stable and attractive international standing - NewsMachine AB
 - Karolinska Universitetssjukhuset högt placerat i global rankning - Region Stockholm
 - World-leading voices ready for Society Expo 2026 - Skellefteå kommun
 - Global health challenges in focus when WHO Regional Director for Europe visited Uppsala University - Uppsala universitet
-- Kvarnholmen Utveckling tecknar avtal med global hotelloperatör i Nacka - Cision News
 - UNDP lanserar läromedel om global utveckling - United Nations Development Programme
+- Umeå University and MIRAI highlight research and innovation at World Expo 2025 in Japan - Umeå universitet
 - Global Series stort för Karlsson: ”Fantastiskt” - NHL.com
-- Perfekt genrep inför Global Series för Hurricanes - NHL.com
 - Aho en hyllad värd under Global Series - NHL.com
 - Daly om OS, Global Series och World Cup: "Bra för alla" - NHL.com
-- Larsson inför första nedsläpp i Global Series: ”Tuff utmaning" - NHL.com
 - Hurricanes mot Kraken i 2026 Global Series Finland - NHL.com
 - Senators mot Blackhawks i 2026 NHL Global Series Germany - NHL.com
+- Ögonblick vi minns från Global Series i Sverige - NHL.com
+- BBC fyller 100 år – äldsta public service i världen - Omni – Alla nyheter. Alla perspektiv.
 
 ## Technology
 
 - 7 sätt att använda AI i den fysiska världen - Computer Sweden
 - Tech CEOs Expect Growth Surge in 2026 as AI Drives Revenues - Techarenan News
 - Kina utökar övervakning i realtid av invånarna - Omni – Alla nyheter. Alla perspektiv.
+- Data Centre Expo Sweden - Mynewsdesk
 - Öppet seminarium: Vem bestämmer? Mänskliga och maskinella bedömningar i krig - Försvarshögskolan
 - Victor Galaz: AI and Climate Change – the Good, the Bad, the Ugly - Institutet för framtidsstudier
-- Data Centre Expo Sweden - Mynewsdesk
 - AI Can Make Society Richer—If Politics Doesn’t Get in the Way - ekonomistas.se
 - Den aktiva AI-ETF:en på jakt efter nästa Nvidia - Morningstar
 - Abozar Nasirahmadi, professor i digitalisering med inriktning mot jordbrukets teknologi - SLU
 - Senaste nytt om AI-förordningen och ändringar genom digital omnibus - Legal 500
 - Excellenskluster för banbrytande teknik - Vinnova
+- Supertips: Sex bortglömda aktier i AI-boomen - Dagens PS
 - Timnit Gebru - Right Livelihood
 - The unprecedented convergence of disruptive technologies is creating a new era for investing - Avanzabloggen
-- Supertips: Sex bortglömda aktier i AI-boomen - Dagens PS
 - Northvolt tech revived as Carlsson launches Aris Machina - Norran
 - Hitachi Energy and EcoDataCenter join forces to fast-track development of sustainable high-voltage electrical infrastructure for data centers - Mynewsdesk
 - Bästa AI-aktierna att köpa nu - Morningstar
@@ -102,8 +102,8 @@ _Updated: 2026-12-27 23:32_
 - Utbildning i klimat och hälsa tar form på läkar­utbildningarna - Läkartidningen
 - Miljöpåverkan - effekter på hälsa och förmåga till krisberedskap - Göteborgs universitet
 - CGM Sverige och Tandem Health inleder samarbete - Mynewsdesk
-- SIHI Sweden Konferens 2024 – Centrum för hälsa och hållbarhet - Uppsala universitet
 - Vi presenterar HealthBench - OpenAI
+- SIHI Sweden Konferens 2024 – Centrum för hälsa och hållbarhet - Uppsala universitet
 - Så kan vi arbeta med klimat och miljö i hälso- och sjukvården - Läkartidningen
 - Mål 3 - god hälsa och välbefinnande - Göteborgs universitet
 - ​Pressinbjudan: E-hälsa och digitalisering av framtidens vård och omsorg på Vitalis. - Mynewsdesk
@@ -128,13 +128,13 @@ _Updated: 2026-12-27 23:32_
 - Sherry Nakhaeizadeh - Uppsala universitet
 - En heldag för kvinnors hälsa i forskningen - Göteborgs universitet
 - Andrea del Valle - Karolinska Institutet
-- Konung Carl XVI Gustafs 50-årsfond för vetenskap, teknik och miljö - Kungahuset
+- Kvinnors karriärer i vetenskap och teknik undersöks i nytt nordiskt forskningsprojekt - Lunds universitet
 - Registrering av forskning baserad på nationella hälsoregister - Läkartidningen
 - ”Dagens peer review-system är inte värt att bevara” - Forskning & Framsteg
 - Ny forskning ökar förståelsen för Titans plasmamiljö / New research advances our understanding of Titan’s plasma environment - Mynewsdesk
 - SciLifeLab Science Summit; Cancer research: translating life science discoveries to clinical breakthroughs - Uppsala universitet
+- Konung Carl XVI Gustafs 50-årsfond för vetenskap, teknik och miljö - Kungahuset
 - Mötet mellan konst och vetenskap i tidigmodern tid - Stockholms universitet
-- Torsten Persson utsedd till vice ordförande i ERC:s vetenskapliga råd - Stockholms universitet
 
 ## Jordbruk
 
@@ -151,8 +151,8 @@ _Updated: 2026-12-27 23:32_
 - Brittiska bönder i massiv protest mot arvsskatten - Jordbruksaktuellt
 - Svenskt lantbruk – Ekonomi, strukturomvandling och självbild efter EU-inträdet - SLU
 - Svenska Bin ger ut boken Honung – En smakupplevelse - Mynewsdesk
-- Bröderna Erik och Martin bygger ett grönskande lantbruk för framtiden - Dala-Demokraten
 - 5 fonder och ETF:er inom jordbruk att överväga - Morningstar
+- Bröderna Erik och Martin bygger ett grönskande lantbruk för framtiden - Dala-Demokraten
 - Klimatanpassning på gotländska gårdar - Länsstyrelsen
 - Visning av uppkomst efter direktsådd - Land.se
 - Här är världens största jordbruk - ATL
