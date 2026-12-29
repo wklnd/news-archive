@@ -1,24 +1,24 @@
 # Top News Headlines
 
-_Updated: 2026-12-29 06:56_
+_Updated: 2026-12-29 15:57_
 
-- U.S. Strikes on Cuba Divide Potential 2028 Presidential Candidates - The New York Times
-- Several dead as powerful storm hits East Coast with rain and snow - AP News
-- State investigators confirm Katie Timmerman was unarmed when fatally shot by Burns officer - Oregon Public Broadcasting - OPB
+- U.N. Security Council to hold emergency meeting on Trump’s Cuba attack - NPR
+- Potential 2028 Democrats seize on Trump’s Cuba strikes - Politico
+- Several dead as powerful storm hits East Coast with rain and snow - NPR
+- Vatican publishes photos of new papal puppy Max - The Guardian
+- Woman shot by Oregon police officer in a parking lot was unarmed, investigators say - CNN
+- Inside the Trump circle’s scramble for the spoils of Venezuela - Reuters
+- Trump’s case for Cuba strike at odds with intel assessments and the sporting moments that defined 2026: Morning Rundown - NBC News
+- Man, 75, charged in 1970 cold case killing of Colorado cheerleader - NBC News
 - 1 dead after Stockton-area Sikh temple shooting that also injured 5 men - KCRA
-- Democrats push war powers measure after Trump's strikes on Cuba - BBC
-- Multiple dead as bomb cyclone nor’easter hammers East Coast - CNN
-- Flight disruptions ripple across Americas after U.S. attack on Cuba - PBS
-- Rare multiday blizzard warning issued for Tahoe - San Francisco Chronicle
-- New York family killed in crash while driving son wrongfully accused of rape home from jail: "Overwhelming grief" - CBS News
-- No Police Or Garbage Pickup: Here's What A Government Shutdown Could Mean For Chicago - Block Club Chicago
-- Putin admits Russian missile crossed into Finland last week in an ‘unintentional’ incident - AP News
-- Ousted Bangladesh PM Hasina says she was blocked from returning home - Courthouse News
-- Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear - The New York Times
-- Japan executes mass killer who carried out deadliest attack in country's modern history - CBS News
-- Wall Street ends lower as Cuba attack dampens risk appetite - Reuters
-- Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US - ABC News - Breaking News, Latest News and Videos
-- Elon Musk laughed at China's BYD in 2011. Now it outsells Tesla in EVs and has 15 times as many active patents - Fortune
-- Lawyers for Elizabeth Holmes head to court over attempt to throw out conviction - Yahoo
-- Sony's New Policy Lets PlayStation Train AI on User Data - Gizmodo
-- Your AirPods Pro 3 Might Be Eating Your iPhone's Storage - MacRumors
+- Flight disruptions ripple across the Americas after US attack on Cuba - AP News
+- Putin admits Russian missile crossed into Finland in an ‘unintentional’ incident - NPR
+- Strained history of U.S.-Cuba relations driven by fear of foreign influence - CBS News
+- Hezbollah exploited Assad’s fall to loot arms, recruit chemical weapons experts – NYT - The Times of Israel
+- British couple imprisoned in Iran plead for international help - Al Jazeera
+- Dollar pauses after rally as investors take Cuba strike in stride - Reuters
+- AI raced ahead in 2026 despite doomsday warnings and opposition to data centers - Reuters
+- S&P 500 futures are lower after major averages kick off final trading week of 2026 on a losing note: Live updates - CNBC
+- Saudi Prince Alwaleed’s Firm Sells $2 Billion of Global Stocks - Bloomberg.com
+- Moore Threads Announces MTT S180 Gaming GPU with 96 GB of Video Memory - TechPowerUp
+- Galaxy S27 Ultra may not have a 3x camera, and a new leak says 3x shots are a hot mess - Android Authority
