@@ -1,39 +1,38 @@
 # Latest News - All Topics
 
-_Updated: 2026-12-28 22:15_
+_Updated: 2026-12-29 05:08_
 
 ## Top Stories
 
-- Trump varnar Kuba: ”Det dummaste de kan göra” - Göteborgs-Posten
-- Tallkrogen i chock efter skjutningen: ”Det ska inte vara så här” - Dagens Nyheter
-- Finlands president: Putin har erkänt att roboten var rysk - SVT Nyheter
-- Tonåring föll tio meter nedför bergvägg i Åre - Östersunds-Posten
-- Kvinna allvarligt skadad efter krock i Malmö – förare gripen - Sydsvenskan
-- 28 december 18.09, Trafikolycka, Örkelljunga - polisen.se
-- Skidåkare i Sälenfjällen hittad – efter sökinsats - SVT Nyheter
-- Sex män får fängelse för amfetaminfabrik i villa - Göteborgs-Posten
-- Hotade guldhandlare i Kalmar med pistol – nu åtalas de - SVT Nyheter
-- Man häktad efter balkongbrand i Oxelösund - SVT Nyheter
+- DN Direkt – Kuba samlades i protest mot USA - Dagens Nyheter
+- Polisen tar höjd för hämndaktion efter dubbelmordet i Tallkrogen - Sveriges Radio
 - Expert: Därför är det så svårt att stoppa Trump från militära attacker - Dagens Nyheter
-- Åtta döda i ryska attacker – Senaste nytt om kriget i Ukraina - SVT Nyheter
-- Tusentals skelett flyttas – skydd mot skyfall byggs - Göteborgs-Posten
-- Emma Bouvin: Hade Tel Aviv varit Västbanken hade demonstranter skjutits - Dagens Nyheter
-- Transportstyrelsen: Ja till Teslas självkörande bilar - Sveriges Radio
-- Altman ska renovera hus för 230 miljoner kronor - Omni – Alla nyheter. Alla perspektiv.
-- Kubaattack och chiporo tynger USA-börserna - EFN
-- Hamnarna rustas för militärens ”enorma flöden” - Svenska Dagbladet
-- Vilka är de hetaste prylarna 2026? Du bestämmer! - Feber
-- Forskare gör plast av koldioxid med ny metod. Dagens kombo? - Feber
+- Fyrverkerier kastades in i en butik på Bennets väg - Sveriges Radio
+- Finlands president: Putin har erkänt att roboten var rysk - SVT Nyheter
+- Tre döda i Sjostka – Sörjande samlas i Kiev efter nattens attack – över 20 dödade - SVT Nyheter
+- 28 december 19.53, Försvunnen person, Malung-Sälen - polisen.se
+- Stort slagsmål – en till sjukhus - TV4 Nyheterna
+- Efter bakslaget: "Blev ganska kaos och folk blev rädda" - Vimmerby Tidning
+- Kinda kommun varnar för dataintrång hos tidigare leverantör - Corren
+- Eisenkot bildar insatsgrupp efter protester i Israel - Göteborgs-Posten
+- Studentlistans kandidat valvinnare i Serbien - Hufvudstadsbladet – HBL
+- Sheikh Hasina: Jag stoppades från att återvända - Omni – Alla nyheter. Alla perspektiv.
+- DN Direkt – Minst två döda i husras i Leverkusen - Dagens Nyheter
+- Stockholmsbörsen steg för sjätte dagen i rad, Munters lyfte på rekordordrar (Finwire News) - Aktiellt
+- Trumps varning: Chiplag kan leda till tredje världskriget - EFN
+- Försvarsaktier lyfte Europabörserna - EFN
+- Från skamstämpel till statussymbol – så har second hand tagit över populära shoppingstråk - Sydsvenskan
+- Spåkulan: Det lanserar Apple och Samsung i vår - Aftonbladet
+- Ensam hemma är den mest nerladdade julfilmen - Teknikveckan
 
 ## World News
 
 - Global nedgång i reala bostadspriser - DI
 - MB Global grundades och är verksamt i det vietnamesiska internationella finanscentret. - Vietnam.vn
-- GT World Challenge Asia 2026, Okayama International Circuit, Japan på onsdag 08:20 - TV.nu
 - Kan Sheikh Hasina verkligen återvända till Bangladesh? - sydasien.se
 - PRESS RELEASE: Global Finance Names The World’s 50 Safest Commercial Banks 2026 - Global Finance Magazine
 - What failure of COP31 reveals about a divided world - BBC
-- Forsberg om Global Series: “En oförglömlig upplevelse” - NHL.com
+- Global Series stort för Karlsson: ”Fantastiskt” - NHL.com
 - Sweden’s Global Reputation Remains Strong in a Turbulent World - Global Soft Power Index 2026 confirms Sweden’s stable and attractive international standing - NewsMachine AB
 - Karolinska Universitetssjukhuset högt placerat i global rankning - Region Stockholm
 - Global health challenges in focus when WHO Regional Director for Europe visited Uppsala University - Uppsala universitet
@@ -41,12 +40,13 @@ _Updated: 2026-12-28 22:15_
 - Umeå University and MIRAI highlight research and innovation at World Expo 2025 in Japan - Umeå universitet
 - BBC fyller 100 år – äldsta public service i världen - Omni – Alla nyheter. Alla perspektiv.
 - Sweden's Foreign Minister hardens tone on USA: 'I do not want to live in a world where there are great powers that do as they please' - Sveriges Radio
-- Global Series stort för Karlsson: ”Fantastiskt” - NHL.com
+- Fler sport- och hd-kanaler när de nya sändningstillstånden för marknätet meddelas - Via TT
+- Forsberg om Global Series: “En oförglömlig upplevelse” - NHL.com
 - Daly om OS, Global Series och World Cup: "Bra för alla" - NHL.com
 - Hurricanes mot Kraken i 2026 Global Series Finland - NHL.com
 - Senators mot Blackhawks i 2026 NHL Global Series Germany - NHL.com
 - Ögonblick vi minns från Global Series i Sverige - NHL.com
-- Fler sport- och hd-kanaler när de nya sändningstillstånden för marknätet meddelas - Via TT
+- GMMP: Global backlash syns i världens medier - Fempers Nyheter
 
 ## Technology
 
@@ -56,19 +56,19 @@ _Updated: 2026-12-28 22:15_
 - Data Centre Expo Sweden - Mynewsdesk
 - Victor Galaz: AI and Climate Change – the Good, the Bad, the Ugly - Institutet för framtidsstudier
 - AI Can Make Society Richer—If Politics Doesn’t Get in the Way - ekonomistas.se
-- Ippon Technologies Launches Data & AI Readiness Assessment in AWS Marketplace, Empowering Organizations to Accelerate AI Success (PR Newswire) - Aktiellt
 - Den aktiva AI-ETF:en på jakt efter nästa Nvidia - Morningstar
 - Abozar Nasirahmadi, professor i digitalisering med inriktning mot jordbrukets teknologi - SLU
 - Senaste nytt om AI-förordningen och ändringar genom digital omnibus - Legal 500
 - Excellenskluster för banbrytande teknik - Vinnova
 - Timnit Gebru - Right Livelihood
 - Supertips: Sex bortglömda aktier i AI-boomen - Dagens PS
+- Cyble Dominates G2 Fall 2025 Rankings with 24 Badges, Powered by Revolutionary Agentic AI Technology - Aktiellt
 - The unprecedented convergence of disruptive technologies is creating a new era for investing - Avanzabloggen
 - Northvolt tech revived as Carlsson launches Aris Machina - Norran
 - Hitachi Energy and EcoDataCenter join forces to fast-track development of sustainable high-voltage electrical infrastructure for data centers - Mynewsdesk
-- Bästa AI-aktierna att köpa nu - Morningstar
 - Allt mer forskning på att förstå ”maskinmedvetande” - Omni – Alla nyheter. Alla perspektiv.
-- Cyble Dominates G2 Fall 2025 Rankings with 24 Badges, Powered by Revolutionary Agentic AI Technology - Aktiellt
+- Bästa AI-aktierna att köpa nu - Morningstar
+- 290 million for digitalisation of Swedish industry - Vinnova
 - Stockholm Tech Show 2025: Atos and Microsoft Hackathon – A Collaboration for Future Innovation - Mynewsdesk
 
 ## Business
@@ -116,8 +116,8 @@ _Updated: 2026-12-28 22:15_
 ## Science
 
 - Öppen vetenskap vid SLU - SLU
-- Kan science fiction rädda klimatet? - Forskning & Framsteg
 - NPOF förvandlar misstag till vetenskaplig oredlighet - Läkartidningen
+- Kan science fiction rädda klimatet? - Forskning & Framsteg
 - När praktisk problemlösning blir ett sätt att forska - Chalmers tekniska högskola
 - NESS activities for the public – Department of Earth Sciences - Uppsala universitet
 - Från AI till honungsbin – ForskarFredag väcker nyfikenhet hos unga - Mynewsdesk
@@ -134,7 +134,7 @@ _Updated: 2026-12-28 22:15_
 - Stärkt life science-forskning är till godo för patienterna - Läkartidningen
 - SciLifeLab Science Summit; Cancer research: translating life science discoveries to clinical breakthroughs - Uppsala universitet
 - Andrea del Valle - Karolinska Institutet
-- Konung Carl XVI Gustafs 50-årsfond för vetenskap, teknik och miljö - Kungahuset
+- Mötet mellan konst och vetenskap i tidigmodern tid - Stockholms universitet
 
 ## Jordbruk
 
