@@ -1,52 +1,52 @@
 # Latest News - All Topics
 
-_Updated: 2026-12-29 05:08_
+_Updated: 2026-12-29 13:29_
 
 ## Top Stories
 
-- DN Direkt – Kuba samlades i protest mot USA - Dagens Nyheter
-- Polisen tar höjd för hämndaktion efter dubbelmordet i Tallkrogen - Sveriges Radio
-- Expert: Därför är det så svårt att stoppa Trump från militära attacker - Dagens Nyheter
-- Fyrverkerier kastades in i en butik på Bennets väg - Sveriges Radio
-- Finlands president: Putin har erkänt att roboten var rysk - SVT Nyheter
-- Tre döda i Sjostka – Sörjande samlas i Kiev efter nattens attack – över 20 dödade - SVT Nyheter
-- 28 december 19.53, Försvunnen person, Malung-Sälen - polisen.se
-- Stort slagsmål – en till sjukhus - TV4 Nyheterna
-- Efter bakslaget: "Blev ganska kaos och folk blev rädda" - Vimmerby Tidning
-- Kinda kommun varnar för dataintrång hos tidigare leverantör - Corren
-- Eisenkot bildar insatsgrupp efter protester i Israel - Göteborgs-Posten
-- Studentlistans kandidat valvinnare i Serbien - Hufvudstadsbladet – HBL
-- Sheikh Hasina: Jag stoppades från att återvända - Omni – Alla nyheter. Alla perspektiv.
-- DN Direkt – Minst två döda i husras i Leverkusen - Dagens Nyheter
-- Stockholmsbörsen steg för sjätte dagen i rad, Munters lyfte på rekordordrar (Finwire News) - Aktiellt
-- Trumps varning: Chiplag kan leda till tredje världskriget - EFN
-- Försvarsaktier lyfte Europabörserna - EFN
-- Från skamstämpel till statussymbol – så har second hand tagit över populära shoppingstråk - Sydsvenskan
-- Spåkulan: Det lanserar Apple och Samsung i vår - Aftonbladet
-- Ensam hemma är den mest nerladdade julfilmen - Teknikveckan
+- ISW: Putins ursäkt innehöll dolt hot mot Finland - Hufvudstadsbladet – HBL
+- Polisen varnar inför nyår: fyrverkerier förbjudna nu - NT
+- Två begärs häktade efter dubbelmordet i Tallkrogen | Senaste nytt på SvD - Svenska Dagbladet
+- DN Direkt – Smörgåstårta återkallas – risk för allergiska personer - Dagens Nyheter
+- Livstids fängelse efter branden på studentboendet i Karlstad - SVT Nyheter
+- 29 december 09.00, Trafikolycka, Örebro - polisen.se
+- Finland miljardsatsar på försvar mot drönare - TV4 Nyheterna
+- Kvinna åtalas för grov mordbrand på boende – 22 målsägande - TV4 Nyheterna
+- Bil körde in i mitträcke på E6 i Halmstad – vägen avstängd - SVT Nyheter
+- Korrespondenten: Svårt att veta vad kubanerna tycker - SVT Nyheter
+- Adoptioner från Sydkorea upphör helt - Göteborgs-Posten
+- Strömavbrott i nio regioner efter attacker – Senaste nytt om kriget i Ukraina - SVT Nyheter
+- 28 december 22.59, Arbetsplatsolycka, Malmö - polisen.se
+- Ödesfrågorna för AI under 2027 - Dagens Nyheter
+- Så mycket dyrare kan bensinen bli 2027 på grund av Trumps konflikter - Dagens PS
+- Grönt ljus för Teslas självkörning i Sverige - Svenska Dagbladet
+- Stoppad kärnkraft lönsamt för ägarna - Göteborgs-Posten
+- ”Vi blev först i världen” – så visade svenska forskare att kontinenterna rör på sig - Dagens Nyheter
+- ARN: Volvoägare har rätt till ersättning - Aftonbladet
+- LG visar världens lättaste 17-tumsdator med RTX-grafik - PC för Alla
 
 ## World News
 
 - Global nedgång i reala bostadspriser - DI
 - MB Global grundades och är verksamt i det vietnamesiska internationella finanscentret. - Vietnam.vn
-- Kan Sheikh Hasina verkligen återvända till Bangladesh? - sydasien.se
-- PRESS RELEASE: Global Finance Names The World’s 50 Safest Commercial Banks 2026 - Global Finance Magazine
-- What failure of COP31 reveals about a divided world - BBC
-- Global Series stort för Karlsson: ”Fantastiskt” - NHL.com
 - Sweden’s Global Reputation Remains Strong in a Turbulent World - Global Soft Power Index 2026 confirms Sweden’s stable and attractive international standing - NewsMachine AB
-- Karolinska Universitetssjukhuset högt placerat i global rankning - Region Stockholm
-- Global health challenges in focus when WHO Regional Director for Europe visited Uppsala University - Uppsala universitet
-- UNDP lanserar läromedel om global utveckling - United Nations Development Programme
-- Umeå University and MIRAI highlight research and innovation at World Expo 2025 in Japan - Umeå universitet
-- BBC fyller 100 år – äldsta public service i världen - Omni – Alla nyheter. Alla perspektiv.
-- Sweden's Foreign Minister hardens tone on USA: 'I do not want to live in a world where there are great powers that do as they please' - Sveriges Radio
-- Fler sport- och hd-kanaler när de nya sändningstillstånden för marknätet meddelas - Via TT
+- PRESS RELEASE: Global Finance Names The World’s 50 Safest Commercial Banks 2026 - Global Finance Magazine
+- Global Task Force for public media om Kinas beslut att stänga ned BBC World News - SVT Om oss
 - Forsberg om Global Series: “En oförglömlig upplevelse” - NHL.com
+- What failure of COP31 reveals about a divided world - BBC
+- Karolinska Universitetssjukhuset högt placerat i global rankning - Region Stockholm
+- UNDP lanserar läromedel om global utveckling - United Nations Development Programme
+- Kvarnholmen Utveckling tecknar avtal med global hotelloperatör i Nacka - Cision News
+- Europe's record heatwave shifts east, death toll tops 1,300 - Euronews.com
+- BBC fyller 100 år – äldsta public service i världen - Omni – Alla nyheter. Alla perspektiv.
+- Fler sport- och hd-kanaler när de nya sändningstillstånden för marknätet meddelas - Via TT
+- Sweden's Foreign Minister hardens tone on USA: 'I do not want to live in a world where there are great powers that do as they please' - Sveriges Radio
+- GMMP: Global backlash syns i världens medier - Fempers Nyheter
+- Global Series stort för Karlsson: ”Fantastiskt” - NHL.com
+- “Healing Journey Thailand” – TAT Prepares Global Campaign to Position Thailand as a World-Class Healing Destination - Via TT
 - Daly om OS, Global Series och World Cup: "Bra för alla" - NHL.com
 - Hurricanes mot Kraken i 2026 Global Series Finland - NHL.com
-- Senators mot Blackhawks i 2026 NHL Global Series Germany - NHL.com
 - Ögonblick vi minns från Global Series i Sverige - NHL.com
-- GMMP: Global backlash syns i världens medier - Fempers Nyheter
 
 ## Technology
 
@@ -54,6 +54,7 @@ _Updated: 2026-12-29 05:08_
 - Tech CEOs Expect Growth Surge in 2026 as AI Drives Revenues - Techarenan News
 - Kina utökar övervakning i realtid av invånarna - Omni – Alla nyheter. Alla perspektiv.
 - Data Centre Expo Sweden - Mynewsdesk
+- Öppet seminarium: Vem bestämmer? Mänskliga och maskinella bedömningar i krig - Försvarshögskolan
 - Victor Galaz: AI and Climate Change – the Good, the Bad, the Ugly - Institutet för framtidsstudier
 - AI Can Make Society Richer—If Politics Doesn’t Get in the Way - ekonomistas.se
 - Den aktiva AI-ETF:en på jakt efter nästa Nvidia - Morningstar
@@ -61,25 +62,24 @@ _Updated: 2026-12-29 05:08_
 - Senaste nytt om AI-förordningen och ändringar genom digital omnibus - Legal 500
 - Excellenskluster för banbrytande teknik - Vinnova
 - Timnit Gebru - Right Livelihood
-- Supertips: Sex bortglömda aktier i AI-boomen - Dagens PS
 - Cyble Dominates G2 Fall 2025 Rankings with 24 Badges, Powered by Revolutionary Agentic AI Technology - Aktiellt
+- Supertips: Sex bortglömda aktier i AI-boomen - Dagens PS
 - The unprecedented convergence of disruptive technologies is creating a new era for investing - Avanzabloggen
 - Northvolt tech revived as Carlsson launches Aris Machina - Norran
 - Hitachi Energy and EcoDataCenter join forces to fast-track development of sustainable high-voltage electrical infrastructure for data centers - Mynewsdesk
 - Allt mer forskning på att förstå ”maskinmedvetande” - Omni – Alla nyheter. Alla perspektiv.
 - Bästa AI-aktierna att köpa nu - Morningstar
-- 290 million for digitalisation of Swedish industry - Vinnova
 - Stockholm Tech Show 2025: Atos and Microsoft Hackathon – A Collaboration for Future Innovation - Mynewsdesk
 
 ## Business
 
 - Satcube vinner Årets Techgasell 2026 för teknisk innovation och stark tillväxt - Mynewsdesk
 - Ukrainska borgmästare till finländska företag: Hjälp oss bygga upp landet - Yle
-- 17 företag får utmärkelsen Sweden’s Best Managed Companies 2025 - Deloitte
 - Airon tar in investering från Meanings Capital Partners för att accelerera utvecklingen av europeisk AI-infrastruktur - Mynewsdesk
+- 17 företag får utmärkelsen Sweden’s Best Managed Companies 2025 - Deloitte
 - Sonata Bank Celebrates New Brentwood Branch with Williamson Chamber Ribbon-Cutting Ceremony (PR Newswire) - Aktiellt
-- Efter kritiken: Lovar att skydda Brasiliens natur - Omni – Alla nyheter. Alla perspektiv.
 - Sambla Group rekryterar Eveliina Hultén som Director of Product – stärker satsningen på att bli den trygga partnern för privatekonomi genom hela livet - Mynewsdesk
+- Efter kritiken: Lovar att skydda Brasiliens natur - Omni – Alla nyheter. Alla perspektiv.
 - Startupbolaget Abundry lanseras för att bygga intelligenslagret för energiomställningen - Mynewsdesk
 - Sambla Group flyttar in i tidigare Spotifylokaler – ny techmiljö stärker tillväxtresan och framtida bankambitioner - Mynewsdesk
 - Sambla Group rekryterar Stina Granberg som ny operativ chef - Mynewsdesk
@@ -105,36 +105,36 @@ _Updated: 2026-12-29 05:08_
 - Vi presenterar HealthBench - OpenAI
 - SIHI Sweden Konferens 2024 – Centrum för hälsa och hållbarhet - Uppsala universitet
 - Så kan vi arbeta med klimat och miljö i hälso- och sjukvården - Läkartidningen
-- ​Pressinbjudan: E-hälsa och digitalisering av framtidens vård och omsorg på Vitalis. - Mynewsdesk
+- Påminnelse ​pressinbjudan: E-hälsa och digitalisering av framtidens vård och omsorg på Vitalis. - Mynewsdesk
 - Patientrapporterade utfallsmått bör användas mer i vården - Läkartidningen
 - Hälften av världens befolkning saknar tillgång till säker kirurgi - Läkartidningen
-- Låt Sil bli kärnan i framtidens kunskaps- och beslutsstöd - Läkartidningen
 - Så påverkar klimat­förändringar folkhälsan i Sverige och världen - Läkartidningen
+- Sjukvård i gråzonen – hybridkrigets utmaningar för svensk akutsjukvård - Läkartidningen
 - Kunskapsgrunden för kvaliteten på utbildningen behöver stärkas - Läkartidningen
 - Region Stockholm har tecknat avtal för användande av journalbeslutsstödet ALMA med TakeCare - Mynewsdesk
 
 ## Science
 
-- Öppen vetenskap vid SLU - SLU
 - NPOF förvandlar misstag till vetenskaplig oredlighet - Läkartidningen
+- Öppen vetenskap vid SLU - SLU
 - Kan science fiction rädda klimatet? - Forskning & Framsteg
 - När praktisk problemlösning blir ett sätt att forska - Chalmers tekniska högskola
 - NESS activities for the public – Department of Earth Sciences - Uppsala universitet
 - Från AI till honungsbin – ForskarFredag väcker nyfikenhet hos unga - Mynewsdesk
 - Forskare: Skattepengar ska inte gå till oseriösa tester - Omni – Alla nyheter. Alla perspektiv.
 - Täta band mellan turism och forskning på Svalbard - SLU
-- Mot ett nytt meriteringssystem för öppen vetenskap - Umeå universitet
 - Kurs: Open Science in the Swedish Context 2026 - Svensk nationell datatjänst
+- Mot ett nytt meriteringssystem för öppen vetenskap - Umeå universitet
 - Sherry Nakhaeizadeh - Uppsala universitet
 - Kurs i öppen vetenskap: ”Investering i din framtida forskarkarriär” - Stockholms universitet
 - En heldag för kvinnors hälsa i forskningen - Göteborgs universitet
+- Andrea del Valle - Karolinska Institutet
 - Registrering av forskning baserad på nationella hälsoregister - Läkartidningen
 - ”Dagens peer review-system är inte värt att bevara” - Forskning & Framsteg
 - Ny forskning ökar förståelsen för Titans plasmamiljö / New research advances our understanding of Titan’s plasma environment - Mynewsdesk
-- Stärkt life science-forskning är till godo för patienterna - Läkartidningen
 - SciLifeLab Science Summit; Cancer research: translating life science discoveries to clinical breakthroughs - Uppsala universitet
-- Andrea del Valle - Karolinska Institutet
-- Mötet mellan konst och vetenskap i tidigmodern tid - Stockholms universitet
+- Konung Carl XVI Gustafs 50-årsfond för vetenskap, teknik och miljö - Kungahuset
+- Torsten Persson utsedd till vice ordförande i ERC:s vetenskapliga råd - Stockholms universitet
 
 ## Jordbruk
 
