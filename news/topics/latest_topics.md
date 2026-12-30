@@ -1,33 +1,32 @@
 # Latest News - All Topics
 
-_Updated: 2026-12-30 02:55_
+_Updated: 2026-12-30 10:21_
 
 ## Top Stories
 
-- Här är toppolitikernas jobb och utbildningar - Göteborgs-Posten
-- Man till sjukhus efter pulverbrev i Hedekas - Lysekilsposten
+- Polis kallades till Munkedal efter larm om pulverbrev - Göteborgs-Posten
+- Ukraina: 220 gruvarbetare fast efter rysk attack - Västerbottens-Kuriren
+- Här får inte ungdomar köpa fyrverkerier - Nya Wermlands-Tidningen
+- Fyrverkerikaos i Väst – sköt raketer ”vilt omkring sig” - Aftonbladet
+- Ingen anade något – sen var Tina död - Aftonbladet
+- Li flydde rusande bostadspriser – fyndade hus för 650 000 - Dagens Nyheter
+- Ny spionmyndighet på plats – blir Sveriges MI6 - Göteborgs-Posten
+- Slår tillbaka mot Leif GW: ”Nej” - Expressen
+- Pensionär vräks efter Airbnb-uthyrning - Göteborgs-Posten
+- Polisen: Nya dåd har stoppats efter dubbelmordet - Dagens Nyheter
+- Dödstalet stiger efter husras i Tyskland - Göteborgs-Posten
+- Kungaskandalerna 2026: Epstein och våldtäktsdom - Svenska Dagbladet
+- Fler migranter omkom i år på väg till Spanien - Göteborgs-Posten
 - ”Det är oerhört allvarligt – kan leda till eskalation” - Hufvudstadsbladet – HBL
-- Två till sjukhus efter lägenhetsbrand i Eskilstuna - Sveriges Radio
-- Explosioner hörs i Kiev - Västerbottens-Kuriren
-- Hårt tryck på vården – Visby lasarett i stabsläge - SVT Nyheter
-- Två tonårspojkar häktade efter dubbelmord i Tallkrogen - Göteborgs-Posten
-- Dubbla trafikolyckor på E20 – stor trafikpåverkan - SVT Nyheter
-- Ovanligt väderfenomen – himlen skimrar av färg - Dagens Nyheter
-- Bergs kommun utreder dataintrång – ber företagare vara uppmärksamma - SVT Nyheter
-- Man misstänkt för husraset i Leverkusen – fyra döda - Göteborgs-Posten
-- Nationalmuseet anade spöken – anlitade healer - SVT Nyheter
-- Emma Bouvin: Hade Tel Aviv varit Västbanken hade demonstranter skjutits - Dagens Nyheter
-- Direkt – Kriget i Ukraina – Stubb efter Putinsamtalet: Vi finländare är lugna - Dagens Nyheter
-- Regeringen om Stegra-stöd: Ska göra en fördjupad analys - Omni – Alla nyheter. Alla perspektiv.
-- Köpte självkörning 2019 – nu är bilen för gammal - Svenska Dagbladet
-- Ringhals 3: Återstarten försenas till den 7 januari - Sveriges Radio
-- Viss dragning nedåt på Wall Street, Norwegian Cruise Line fortsätter att sjunka (Finwire News) - Aktiellt
-- Historiskt genombrott: För 40 år sedan bevisade teleskop i Sverige och USA att jordens tektoniska plattor rör på sig. - Chalmers tekniska högskola
-- Playstation-spelare oroas av Sonys AI-användning - Sveriges Radio
+- Här spås bostadspriserna öka mest 2027 - Svenska Dagbladet
+- Tesla får ny affär när bilen kör själv - DI
+- Hackerattack mot Google – har kommit över kod - Sydsvenskan
+- Bemanningsbranschen står för vart åttonde nytt jobb - Svenska Epoch Times
+- Nytt läkemedel kan förändra livet för narkolepsidrabbade: ”Genombrott” - SVT Nyheter
+- ANN HEBERLEIN: Det här är enda nyårslöftet som du behöver - Expressen
 
 ## World News
 
-- Global nedgång i reala bostadspriser - DI
 - GT World Challenge Asia 2026, Okayama International Circuit, Japan på idag 14:20 - TV.nu
 - MB Global grundades och är verksamt i det vietnamesiska internationella finanscentret. - Vietnam.vn
 - Kan Sheikh Hasina verkligen återvända till Bangladesh? - sydasien.se
@@ -42,33 +41,34 @@ _Updated: 2026-12-30 02:55_
 - Han är ny chef för Global Banking på SHB - FinansWatch
 - BBC fyller 100 år – äldsta public service i världen - Omni – Alla nyheter. Alla perspektiv.
 - Fler sport- och hd-kanaler när de nya sändningstillstånden för marknätet meddelas - Via TT
-- Global Series stort för Karlsson: ”Fantastiskt” - NHL.com
+- Sweden's Foreign Minister hardens tone on USA: 'I do not want to live in a world where there are great powers that do as they please' - Sveriges Radio
+- Booking satsar på AI och B2B i ny global division (Finwire News) - Aktiellt
 - Daly om OS, Global Series och World Cup: "Bra för alla" - NHL.com
 - Hurricanes mot Kraken i 2026 Global Series Finland - NHL.com
 - Ögonblick vi minns från Global Series i Sverige - NHL.com
-- Sweden's Foreign Minister hardens tone on USA: 'I do not want to live in a world where there are great powers that do as they please' - Sveriges Radio
+- GMMP: Global backlash syns i världens medier - Fempers Nyheter
 
 ## Technology
 
 - 7 sätt att använda AI i den fysiska världen - Computer Sweden
 - Tech CEOs Expect Growth Surge in 2026 as AI Drives Revenues - Techarenan News
 - Kina utökar övervakning i realtid av invånarna - Omni – Alla nyheter. Alla perspektiv.
-- Victor Galaz: AI and Climate Change – the Good, the Bad, the Ugly - Institutet för framtidsstudier
 - Data Centre Expo Sweden - Mynewsdesk
+- Victor Galaz: AI and Climate Change – the Good, the Bad, the Ugly - Institutet för framtidsstudier
 - AI Can Make Society Richer—If Politics Doesn’t Get in the Way - ekonomistas.se
 - Den aktiva AI-ETF:en på jakt efter nästa Nvidia - Morningstar
 - Abozar Nasirahmadi, professor i digitalisering med inriktning mot jordbrukets teknologi - SLU
 - Senaste nytt om AI-förordningen och ändringar genom digital omnibus - Legal 500
 - Excellenskluster för banbrytande teknik - Vinnova
-- Supertips: Sex bortglömda aktier i AI-boomen - Dagens PS
 - Timnit Gebru - Right Livelihood
 - Cyble Dominates G2 Fall 2025 Rankings with 24 Badges, Powered by Revolutionary Agentic AI Technology - Aktiellt
+- Supertips: Sex bortglömda aktier i AI-boomen - Dagens PS
 - The unprecedented convergence of disruptive technologies is creating a new era for investing - Avanzabloggen
 - Northvolt tech revived as Carlsson launches Aris Machina - Norran
 - Hitachi Energy and EcoDataCenter join forces to fast-track development of sustainable high-voltage electrical infrastructure for data centers - Mynewsdesk
 - Allt mer forskning på att förstå ”maskinmedvetande” - Omni – Alla nyheter. Alla perspektiv.
-- Bästa AI-aktierna att köpa nu - Morningstar
 - 290 million for digitalisation of Swedish industry - Vinnova
+- FITUR 2026 Expands Its Travel Technology Area by 50%, Strengthening Its Role as the Leading Hub for Innovation-Tourism Dialogue (PR Newswire) - Aktiellt
 - Stockholm Tech Show 2025: Atos and Microsoft Hackathon – A Collaboration for Future Innovation - Mynewsdesk
 
 ## Business
@@ -101,40 +101,40 @@ _Updated: 2026-12-30 02:55_
 - 30 000 experter och 300 internationella talare kommer att samlas vid Vietnam Global Health Week 2027. - Vietnam.vn
 - Mål 3 - god hälsa och välbefinnande - Göteborgs universitet
 - CGM Sverige och Tandem Health inleder samarbete - Mynewsdesk
-- Vi presenterar HealthBench - OpenAI
 - Utbildning i klimat och hälsa tar form på läkar­utbildningarna - Läkartidningen
+- Vi presenterar HealthBench - OpenAI
 - SIHI Sweden Konferens 2024 – Centrum för hälsa och hållbarhet - Uppsala universitet
 - ​Pressinbjudan: E-hälsa och digitalisering av framtidens vård och omsorg på Vitalis. - Mynewsdesk
 - Så kan vi arbeta med klimat och miljö i hälso- och sjukvården - Läkartidningen
 - Patientrapporterade utfallsmått bör användas mer i vården - Läkartidningen
 - Hälften av världens befolkning saknar tillgång till säker kirurgi - Läkartidningen
 - Så påverkar klimat­förändringar folkhälsan i Sverige och världen - Läkartidningen
-- Sjukvård i gråzonen – hybridkrigets utmaningar för svensk akutsjukvård - Läkartidningen
 - Kunskapsgrunden för kvaliteten på utbildningen behöver stärkas - Läkartidningen
+- Sjukvård i gråzonen – hybridkrigets utmaningar för svensk akutsjukvård - Läkartidningen
 - Region Stockholm har tecknat avtal för användande av journalbeslutsstödet ALMA med TakeCare - Mynewsdesk
 
 ## Science
 
 - NPOF förvandlar misstag till vetenskaplig oredlighet - Läkartidningen
-- Öppen vetenskap vid SLU - SLU
 - Kan science fiction rädda klimatet? - Forskning & Framsteg
+- Öppen vetenskap vid SLU - SLU
 - När praktisk problemlösning blir ett sätt att forska - Chalmers tekniska högskola
 - NESS activities for the public – Department of Earth Sciences - Uppsala universitet
 - Från AI till honungsbin – ForskarFredag väcker nyfikenhet hos unga - Mynewsdesk
 - Forskare: Skattepengar ska inte gå till oseriösa tester - Omni – Alla nyheter. Alla perspektiv.
 - Täta band mellan turism och forskning på Svalbard - SLU
 - Tio år av löften om öppen vetenskap – när ska Sverige leverera? - Tidningen Curie
-- Kurs: Open Science in the Swedish Context 2026 - Svensk nationell datatjänst
 - Mot ett nytt meriteringssystem för öppen vetenskap - Umeå universitet
+- Kurs: Open Science in the Swedish Context 2026 - Svensk nationell datatjänst
 - Sherry Nakhaeizadeh - Uppsala universitet
 - Kurs i öppen vetenskap: ”Investering i din framtida forskarkarriär” - Stockholms universitet
 - En heldag för kvinnors hälsa i forskningen - Göteborgs universitet
+- Andrea del Valle - Karolinska Institutet
 - Registrering av forskning baserad på nationella hälsoregister - Läkartidningen
 - ”Dagens peer review-system är inte värt att bevara” - Forskning & Framsteg
-- Ny forskning ökar förståelsen för Titans plasmamiljö / New research advances our understanding of Titan’s plasma environment - Mynewsdesk
 - Stärkt life science-forskning är till godo för patienterna - Läkartidningen
+- Ny forskning ökar förståelsen för Titans plasmamiljö / New research advances our understanding of Titan’s plasma environment - Mynewsdesk
 - SciLifeLab Science Summit; Cancer research: translating life science discoveries to clinical breakthroughs - Uppsala universitet
-- Andrea del Valle - Karolinska Institutet
 
 ## Jordbruk
 
