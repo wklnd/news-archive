@@ -1,52 +1,52 @@
 # Latest News - All Topics
 
-_Updated: 2026-12-29 21:00_
+_Updated: 2026-12-30 02:55_
 
 ## Top Stories
 
-- Rysslands kritik mot USA: Oprovocerat och olagligt - Göteborgs-Posten
-- Miljontals hushåll snuvas på elstöd - Marcus Oscarsson
-- Brand i lägenhetshus i centrala Eskilstuna - SVT Nyheter
-- Så blir vädret på nyårsafton i Stockholm - Sveriges Radio
-- Sex personer som kan avgöra Castrodynastins framtid - Dagens Nyheter
-- Polisen varnar inför nyår: fyrverkerier förbjudna nu - NT
-- Man ska ha antastat flicka mitt i stan - UNT
+- Här är toppolitikernas jobb och utbildningar - Göteborgs-Posten
+- Man till sjukhus efter pulverbrev i Hedekas - Lysekilsposten
+- ”Det är oerhört allvarligt – kan leda till eskalation” - Hufvudstadsbladet – HBL
+- Två till sjukhus efter lägenhetsbrand i Eskilstuna - Sveriges Radio
+- Explosioner hörs i Kiev - Västerbottens-Kuriren
+- Hårt tryck på vården – Visby lasarett i stabsläge - SVT Nyheter
 - Två tonårspojkar häktade efter dubbelmord i Tallkrogen - Göteborgs-Posten
-- Norrköpings kommun drabbad av dataintrång - SVT Nyheter
-- Bidragstak för barnfamiljer – här är nya regler och lagar 2027 - Arbetet
-- ISW: Putins ursäkt innehöll dolt hot mot Finland - Hufvudstadsbladet – HBL
-- Hamilton Steiner: Är Zelenskyjs tålamod med Klytjko på väg att ta slut? - Dagens Nyheter
-- Falsk Frederiksen leder till danskt deepfakeförbud - Dagens Nyheter
-- Marianne Björklund: Trumps uttalande är den bästa julklappen Kina kan få - Dagens Nyheter
-- Krisen i Stegra: Regeringen vill veta vart pengarna tagit vägen - Dagens Nyheter
-- Oscar Engelberts drag – precis före auktionen - Expressen
-- Kina köper amerikanska sojabönor trots oro för nya chipexportrestriktioner – Reuters (Finwire News) - Aktiellt
-- Grönt ljus för Teslas självkörning i Sverige - Svenska Dagbladet
-- ”Vi blev först i världen” – så visade svenska forskare att kontinenterna rör på sig - Dagens Nyheter
+- Dubbla trafikolyckor på E20 – stor trafikpåverkan - SVT Nyheter
+- Ovanligt väderfenomen – himlen skimrar av färg - Dagens Nyheter
+- Bergs kommun utreder dataintrång – ber företagare vara uppmärksamma - SVT Nyheter
+- Man misstänkt för husraset i Leverkusen – fyra döda - Göteborgs-Posten
+- Nationalmuseet anade spöken – anlitade healer - SVT Nyheter
+- Emma Bouvin: Hade Tel Aviv varit Västbanken hade demonstranter skjutits - Dagens Nyheter
+- Direkt – Kriget i Ukraina – Stubb efter Putinsamtalet: Vi finländare är lugna - Dagens Nyheter
+- Regeringen om Stegra-stöd: Ska göra en fördjupad analys - Omni – Alla nyheter. Alla perspektiv.
+- Köpte självkörning 2019 – nu är bilen för gammal - Svenska Dagbladet
+- Ringhals 3: Återstarten försenas till den 7 januari - Sveriges Radio
+- Viss dragning nedåt på Wall Street, Norwegian Cruise Line fortsätter att sjunka (Finwire News) - Aktiellt
+- Historiskt genombrott: För 40 år sedan bevisade teleskop i Sverige och USA att jordens tektoniska plattor rör på sig. - Chalmers tekniska högskola
 - Playstation-spelare oroas av Sonys AI-användning - Sveriges Radio
 
 ## World News
 
+- Global nedgång i reala bostadspriser - DI
 - GT World Challenge Asia 2026, Okayama International Circuit, Japan på idag 14:20 - TV.nu
 - MB Global grundades och är verksamt i det vietnamesiska internationella finanscentret. - Vietnam.vn
 - Kan Sheikh Hasina verkligen återvända till Bangladesh? - sydasien.se
 - PRESS RELEASE: Global Finance Names The World’s 50 Safest Commercial Banks 2026 - Global Finance Magazine
 - What failure of COP31 reveals about a divided world - BBC
 - Global Task Force for public media om Kinas beslut att stänga ned BBC World News - SVT Om oss
-- Global Series stort för Karlsson: ”Fantastiskt” - NHL.com
+- Forsberg om Global Series: “En oförglömlig upplevelse” - NHL.com
 - Sweden’s Global Reputation Remains Strong in a Turbulent World - Global Soft Power Index 2026 confirms Sweden’s stable and attractive international standing - NewsMachine AB
 - Karolinska Universitetssjukhuset högt placerat i global rankning - Region Stockholm
 - UNDP lanserar läromedel om global utveckling - United Nations Development Programme
 - Smile: A global answer to a global mystery - ESA
 - Han är ny chef för Global Banking på SHB - FinansWatch
 - BBC fyller 100 år – äldsta public service i världen - Omni – Alla nyheter. Alla perspektiv.
-- Sweden's Foreign Minister hardens tone on USA: 'I do not want to live in a world where there are great powers that do as they please' - Sveriges Radio
 - Fler sport- och hd-kanaler när de nya sändningstillstånden för marknätet meddelas - Via TT
-- Forsberg om Global Series: “En oförglömlig upplevelse” - NHL.com
+- Global Series stort för Karlsson: ”Fantastiskt” - NHL.com
 - Daly om OS, Global Series och World Cup: "Bra för alla" - NHL.com
 - Hurricanes mot Kraken i 2026 Global Series Finland - NHL.com
 - Ögonblick vi minns från Global Series i Sverige - NHL.com
-- Booking satsar på AI och B2B i ny global division (Finwire News) - Aktiellt
+- Sweden's Foreign Minister hardens tone on USA: 'I do not want to live in a world where there are great powers that do as they please' - Sveriges Radio
 
 ## Technology
 
@@ -60,8 +60,8 @@ _Updated: 2026-12-29 21:00_
 - Abozar Nasirahmadi, professor i digitalisering med inriktning mot jordbrukets teknologi - SLU
 - Senaste nytt om AI-förordningen och ändringar genom digital omnibus - Legal 500
 - Excellenskluster för banbrytande teknik - Vinnova
-- Timnit Gebru - Right Livelihood
 - Supertips: Sex bortglömda aktier i AI-boomen - Dagens PS
+- Timnit Gebru - Right Livelihood
 - Cyble Dominates G2 Fall 2025 Rankings with 24 Badges, Powered by Revolutionary Agentic AI Technology - Aktiellt
 - The unprecedented convergence of disruptive technologies is creating a new era for investing - Avanzabloggen
 - Northvolt tech revived as Carlsson launches Aris Machina - Norran
@@ -75,11 +75,11 @@ _Updated: 2026-12-29 21:00_
 
 - Satcube vinner Årets Techgasell 2026 för teknisk innovation och stark tillväxt - Mynewsdesk
 - Ukrainska borgmästare till finländska företag: Hjälp oss bygga upp landet - Yle
-- 17 företag får utmärkelsen Sweden’s Best Managed Companies 2025 - Deloitte
 - Airon tar in investering från Meanings Capital Partners för att accelerera utvecklingen av europeisk AI-infrastruktur - Mynewsdesk
+- 17 företag får utmärkelsen Sweden’s Best Managed Companies 2025 - Deloitte
 - Sonata Bank Celebrates New Brentwood Branch with Williamson Chamber Ribbon-Cutting Ceremony (PR Newswire) - Aktiellt
-- Efter kritiken: Lovar att skydda Brasiliens natur - Omni – Alla nyheter. Alla perspektiv.
 - Sambla Group rekryterar Eveliina Hultén som Director of Product – stärker satsningen på att bli den trygga partnern för privatekonomi genom hela livet - Mynewsdesk
+- Efter kritiken: Lovar att skydda Brasiliens natur - Omni – Alla nyheter. Alla perspektiv.
 - Startupbolaget Abundry lanseras för att bygga intelligenslagret för energiomställningen - Mynewsdesk
 - Sambla Group flyttar in i tidigare Spotifylokaler – ny techmiljö stärker tillväxtresan och framtida bankambitioner - Mynewsdesk
 - Sambla Group rekryterar Stina Granberg som ny operativ chef - Mynewsdesk
@@ -101,28 +101,29 @@ _Updated: 2026-12-29 21:00_
 - 30 000 experter och 300 internationella talare kommer att samlas vid Vietnam Global Health Week 2027. - Vietnam.vn
 - Mål 3 - god hälsa och välbefinnande - Göteborgs universitet
 - CGM Sverige och Tandem Health inleder samarbete - Mynewsdesk
+- Vi presenterar HealthBench - OpenAI
 - Utbildning i klimat och hälsa tar form på läkar­utbildningarna - Läkartidningen
 - SIHI Sweden Konferens 2024 – Centrum för hälsa och hållbarhet - Uppsala universitet
-- Vi presenterar HealthBench - OpenAI
 - ​Pressinbjudan: E-hälsa och digitalisering av framtidens vård och omsorg på Vitalis. - Mynewsdesk
 - Så kan vi arbeta med klimat och miljö i hälso- och sjukvården - Läkartidningen
 - Patientrapporterade utfallsmått bör användas mer i vården - Läkartidningen
 - Hälften av världens befolkning saknar tillgång till säker kirurgi - Läkartidningen
 - Så påverkar klimat­förändringar folkhälsan i Sverige och världen - Läkartidningen
-- Kunskapsgrunden för kvaliteten på utbildningen behöver stärkas - Läkartidningen
 - Sjukvård i gråzonen – hybridkrigets utmaningar för svensk akutsjukvård - Läkartidningen
+- Kunskapsgrunden för kvaliteten på utbildningen behöver stärkas - Läkartidningen
 - Region Stockholm har tecknat avtal för användande av journalbeslutsstödet ALMA med TakeCare - Mynewsdesk
 
 ## Science
 
 - NPOF förvandlar misstag till vetenskaplig oredlighet - Läkartidningen
-- Kan science fiction rädda klimatet? - Forskning & Framsteg
 - Öppen vetenskap vid SLU - SLU
+- Kan science fiction rädda klimatet? - Forskning & Framsteg
 - När praktisk problemlösning blir ett sätt att forska - Chalmers tekniska högskola
 - NESS activities for the public – Department of Earth Sciences - Uppsala universitet
 - Från AI till honungsbin – ForskarFredag väcker nyfikenhet hos unga - Mynewsdesk
 - Forskare: Skattepengar ska inte gå till oseriösa tester - Omni – Alla nyheter. Alla perspektiv.
 - Täta band mellan turism och forskning på Svalbard - SLU
+- Tio år av löften om öppen vetenskap – när ska Sverige leverera? - Tidningen Curie
 - Kurs: Open Science in the Swedish Context 2026 - Svensk nationell datatjänst
 - Mot ett nytt meriteringssystem för öppen vetenskap - Umeå universitet
 - Sherry Nakhaeizadeh - Uppsala universitet
@@ -134,7 +135,6 @@ _Updated: 2026-12-29 21:00_
 - Stärkt life science-forskning är till godo för patienterna - Läkartidningen
 - SciLifeLab Science Summit; Cancer research: translating life science discoveries to clinical breakthroughs - Uppsala universitet
 - Andrea del Valle - Karolinska Institutet
-- Konung Carl XVI Gustafs 50-årsfond för vetenskap, teknik och miljö - Kungahuset
 
 ## Jordbruk
 
@@ -155,6 +155,6 @@ _Updated: 2026-12-29 21:00_
 - Klimatanpassning på gotländska gårdar - Länsstyrelsen
 - Visning av uppkomst efter direktsådd - Land.se
 - Här är världens största jordbruk - ATL
-- 2021-11-24 Håstadiusseminarium: Svensk sockerbetsodling – både hållbar och lönsam - Mynewsdesk
+- 2025-02-05 Webinar: Ecosystem restoration for a sustainable development - Mynewsdesk
 - Agri Venture Sweden vill visa upp innovationer inom lantbruket - Land.se
 - Släktskapet mellan regenerativt, ekologiskt och andra berättelser om hållbart jordbruk - SLU
