@@ -1,27 +1,27 @@
 # Latest News - All Topics
 
-_Updated: 2026-12-31 00:19_
+_Updated: 2026-12-31 04:56_
 
 ## Top Stories
 
-- DN Direkt – Storbrand i Löddeköpinge – risk för spridning - Dagens Nyheter
-- Bil voltade på E22 – en död - Aftonbladet
+- ”Wallace och Gromit”-skaparen Nick Park adlas - Göteborgs-Posten
+- Storbrand i Löddeköpinge – vårdboende evakuerat - Sydsvenskan
+- Ny fångutväxling mellan Ukraina och Ryssland - Hufvudstadsbladet – HBL
+- Kvinna omkom i trafikolyckan på E22 - Sveriges Radio
+- DN Direkt – Attackerad politiker i Bollnäs utskriven från sjukhuset - Dagens Nyheter
 - Flyr stan – när alla firar - UNT
-- MP-avhopp öppnar för nytt styre i Partille - Göteborgs-Posten
-- 65 år efter Grisbukten hoppas Rafael på revansch - Dagens Nyheter
-- 29 december 19.48, Misshandel, grov, Bollnäs - polisen.se
-- Flicka åtalas för dödsskjutning i Vårby - Göteborgs-Posten
-- 31 dog på jobbet i år – truckarbete sticker ut - Västerbottens-Kuriren
-- Inbrott i Helsingborgsbutik i natt – Pokémonkort för 400 000 stulna - HD
 - 30 december 13.45, Skadegörelse, Göteborg - polisen.se
+- Sverige betalar för tomma celler – efter missförståndet - Dagens Nyheter
+- Stopp i ett körfält på grund av ett stillastående fordon på E4 - UNT
+- Olika regler för fyrverkerier: Här får du skjuta - SVT Nyheter
+- Brasiliens expresident nekas strafflindring - Västerbottens-Kuriren
 - Ryska attacker inför vapenvilan: ”Bevisar Putins sanna intention” - Dagens Nyheter
-- Brasiliens expresident nekas strafflindring - Göteborgs-Posten
+- Putins kärnvapenretorik har blivit vanligare - Corren
 - Fyra åtalas för massaker under Bosnienkriget - SVT Nyheter
-- Putins kärnvapenretorik har blivit vanligare - Västerbottens-Kuriren
-- Affärsvärlden ser fortsatt risker i Munters trots rekordordrar - Placera.se
-- Gucci-chef kallade kunderna ”galna” – ber om ursäkt - Skånska Dagbladet
-- Skärpta krav på plattformen – mindre naket - Borås Tidning
-- Anthropic uppges ha avvärjt hackerattack - EFN
+- Krig, otrohet och rekord – så var börsåret 2026 - TV4 Nyheterna
+- Skärpta krav på Snapchat – mindre naket - Vasabladet
+- Kerings huvudägare har fortsatt förtroende för vd Luca de Meo – AFP (Finwire News) - Aktiellt
+- New York-börserna föll brett - EFN
 - De 5 bästa AI-funktionerna 2026 – glöm hypen, det här är AI-verktygen som faktiskt gör livet enklare - TechRadar
 - Nytt läkemedel kan förändra livet för narkolepsidrabbade: ”Genombrott” - SVT Nyheter
 
@@ -29,24 +29,24 @@ _Updated: 2026-12-31 00:19_
 
 - Global nedgång i reala bostadspriser - DI
 - GT World Challenge Asia 2026, Okayama International Circuit, Japan på idag 14:20 - TV.nu
-- PRESS RELEASE: Global Finance Names The World’s 50 Safest Commercial Banks 2026 - Global Finance Magazine
-- What failure of COP31 reveals about a divided world - BBC
-- Forsberg om Global Series: “En oförglömlig upplevelse” - NHL.com
-- Global Task Force for public media om Kinas beslut att stänga ned BBC World News - SVT Om oss
+- Kan Sheikh Hasina verkligen återvända till Bangladesh? - sydasien.se
 - Sweden’s Global Reputation Remains Strong in a Turbulent World - Global Soft Power Index 2026 confirms Sweden’s stable and attractive international standing - NewsMachine AB
+- PRESS RELEASE: Global Finance Names The World’s 50 Safest Commercial Banks 2026 - Global Finance Magazine
+- Global Task Force for public media om Kinas beslut att stänga ned BBC World News - SVT Om oss
+- Forsberg om Global Series: “En oförglömlig upplevelse” - NHL.com
+- What failure of COP31 reveals about a divided world - BBC
 - Karolinska Universitetssjukhuset högt placerat i global rankning - Region Stockholm
 - UNDP lanserar läromedel om global utveckling - United Nations Development Programme
+- Kvarnholmen Utveckling tecknar avtal med global hotelloperatör i Nacka - Cision News
+- Europe's record heatwave shifts east, death toll tops 1,300 - Euronews.com
 - BBC fyller 100 år – äldsta public service i världen - Omni – Alla nyheter. Alla perspektiv.
 - Två fina priser till NTM i årets INMA Global Awards - ntm.se
-- Sweden's Foreign Minister hardens tone on USA: 'I do not want to live in a world where there are great powers that do as they please' - Sveriges Radio
 - Fler sport- och hd-kanaler när de nya sändningstillstånden för marknätet meddelas - Via TT
-- Booking satsar på AI och B2B i ny global division (Finwire News) - Aktiellt
-- GMMP: Global backlash syns i världens medier - Fempers Nyheter
+- Sweden's Foreign Minister hardens tone on USA: 'I do not want to live in a world where there are great powers that do as they please' - Sveriges Radio
 - Daly om OS, Global Series och World Cup: "Bra för alla" - NHL.com
 - Hurricanes mot Kraken i 2026 Global Series Finland - NHL.com
 - Ögonblick vi minns från Global Series i Sverige - NHL.com
-- “Healing Journey Thailand” – TAT Prepares Global Campaign to Position Thailand as a World-Class Healing Destination - Via TT
-- Bildextra: NHL Global series med Icelandair - travelnews-se
+- Booking satsar på AI och B2B i ny global division (Finwire News) - Aktiellt
 
 ## Technology
 
@@ -56,26 +56,27 @@ _Updated: 2026-12-31 00:19_
 - Data Centre Expo Sweden - Mynewsdesk
 - Victor Galaz: AI and Climate Change – the Good, the Bad, the Ugly - Institutet för framtidsstudier
 - AI Can Make Society Richer—If Politics Doesn’t Get in the Way - ekonomistas.se
+- Ippon Technologies Launches Data & AI Readiness Assessment in AWS Marketplace, Empowering Organizations to Accelerate AI Success (PR Newswire) - Aktiellt
 - Den aktiva AI-ETF:en på jakt efter nästa Nvidia - Morningstar
 - Abozar Nasirahmadi, professor i digitalisering med inriktning mot jordbrukets teknologi - SLU
 - Senaste nytt om AI-förordningen och ändringar genom digital omnibus - Legal 500
 - Excellenskluster för banbrytande teknik - Vinnova
-- Intelligence Connects All, AI Empowers the Future: 2025 China International Consumer Electronics Exposition Opens in Qingdao (PR Newswire) - Aktiellt
 - Timnit Gebru - Right Livelihood
 - Supertips: Sex bortglömda aktier i AI-boomen - Dagens PS
 - The unprecedented convergence of disruptive technologies is creating a new era for investing - Avanzabloggen
-- Northvolt tech revived as Carlsson launches Aris Machina - Norran
 - Hitachi Energy and EcoDataCenter join forces to fast-track development of sustainable high-voltage electrical infrastructure for data centers - Mynewsdesk
 - Allt mer forskning på att förstå ”maskinmedvetande” - Omni – Alla nyheter. Alla perspektiv.
 - Bästa AI-aktierna att köpa nu - Morningstar
-- Cyble Dominates G2 Fall 2025 Rankings with 24 Badges, Powered by Revolutionary Agentic AI Technology - Aktiellt
+- Intelligence Connects All, AI Empowers the Future: 2025 China International Consumer Electronics Exposition Opens in Qingdao (PR Newswire) - Aktiellt
 - Stockholm Tech Show 2025: Atos and Microsoft Hackathon – A Collaboration for Future Innovation - Mynewsdesk
+- Cyble Dominates G2 Fall 2025 Rankings with 24 Badges, Powered by Revolutionary Agentic AI Technology - Aktiellt
 
 ## Business
 
 - Airon tar in investering från Meanings Capital Partners för att accelerera utvecklingen av europeisk AI-infrastruktur - Mynewsdesk
 - Ukrainska borgmästare till finländska företag: Hjälp oss bygga upp landet - Yle
 - Satcube vinner Årets Techgasell 2026 för teknisk innovation och stark tillväxt - Mynewsdesk
+- Sveriges nöjdaste företagskunder: Nordea i Sverige toppar Prospera Mid Corporates för tredje året i rad - Nordea
 - 17 företag får utmärkelsen Sweden’s Best Managed Companies 2025 - Deloitte
 - Sonata Bank Celebrates New Brentwood Branch with Williamson Chamber Ribbon-Cutting Ceremony (PR Newswire) - Aktiellt
 - Sambla Group rekryterar Eveliina Hultén som Director of Product – stärker satsningen på att bli den trygga partnern för privatekonomi genom hela livet - Mynewsdesk
@@ -94,10 +95,10 @@ _Updated: 2026-12-31 00:19_
 - Brist på finansiering blev slutet för Leading Health Care - Dagens Medicin
 - Juridicum etablerar ny fokusmiljö i hälsorätt - Stockholms universitet
 - Vi presenterar OpenAI för hälso- och sjukvård - OpenAI
+- NEKO HEALTH ÖPPNAR I NEW YORK OCH TAR DEN MEST VÄRDEFULLA TIMMEN INOM HÄLSOVÅRDEN TILL USA - PR Newswire
 - Hälso- och sjukvård - Moderaterna
 - PATH – E-hälsa och hälsodata – Institutionen för kvinnors och barns hälsa - Uppsala universitet
 - E-hälsa inom EU - Läkartidningen
-- 30 000 experter och 300 internationella talare kommer att samlas vid Vietnam Global Health Week 2027. - Vietnam.vn
 - Mål 3 - god hälsa och välbefinnande - Göteborgs universitet
 - CGM Sverige och Tandem Health inleder samarbete - Mynewsdesk
 - Utbildning i klimat och hälsa tar form på läkar­utbildningarna - Läkartidningen
@@ -122,8 +123,9 @@ _Updated: 2026-12-31 00:19_
 - Från AI till honungsbin – ForskarFredag väcker nyfikenhet hos unga - Mynewsdesk
 - Forskare: Skattepengar ska inte gå till oseriösa tester - Omni – Alla nyheter. Alla perspektiv.
 - Täta band mellan turism och forskning på Svalbard - SLU
-- Mot ett nytt meriteringssystem för öppen vetenskap - Umeå universitet
+- Tio år av löften om öppen vetenskap – när ska Sverige leverera? - Tidningen Curie
 - Kurs: Open Science in the Swedish Context 2026 - Svensk nationell datatjänst
+- Mot ett nytt meriteringssystem för öppen vetenskap - Umeå universitet
 - Sherry Nakhaeizadeh - Uppsala universitet
 - Kurs i öppen vetenskap: ”Investering i din framtida forskarkarriär” - Stockholms universitet
 - En heldag för kvinnors hälsa i forskningen - Göteborgs universitet
@@ -133,7 +135,6 @@ _Updated: 2026-12-31 00:19_
 - Stärkt life science-forskning är till godo för patienterna - Läkartidningen
 - SciLifeLab Science Summit; Cancer research: translating life science discoveries to clinical breakthroughs - Uppsala universitet
 - Andrea del Valle - Karolinska Institutet
-- Konung Carl XVI Gustafs 50-årsfond för vetenskap, teknik och miljö - Kungahuset
 
 ## Jordbruk
 
@@ -152,8 +153,8 @@ _Updated: 2026-12-31 00:19_
 - Bröderna Erik och Martin bygger ett grönskande lantbruk för framtiden - Dala-Demokraten
 - 5 fonder och ETF:er inom jordbruk att överväga - Morningstar
 - Klimatanpassning på gotländska gårdar - Länsstyrelsen
+- 2024-02-14 Wallenberg Lecture: Healthy Animals for Sustainable Agriculture and One Health - Mynewsdesk
 - Visning av uppkomst efter direktsådd - Land.se
 - Här är världens största jordbruk - ATL
-- 2025-02-05 Webinar: Ecosystem restoration for a sustainable development - Mynewsdesk
 - Agri Venture Sweden vill visa upp innovationer inom lantbruket - Land.se
 - Släktskapet mellan regenerativt, ekologiskt och andra berättelser om hållbart jordbruk - SLU
