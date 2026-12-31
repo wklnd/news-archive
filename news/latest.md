@@ -1,24 +1,24 @@
 # Top News Headlines
 
-_Updated: 2026-12-31 09:21_
+_Updated: 2026-12-31 17:44_
 
-- Trump has formally notified Congress of Cuba strikes, calls attack 'limited, measured, planned' - AP News
-- Asian Stocks Decline, Brent Rallies on Iran Report: Markets Wrap - Bloomberg.com
-- What makes this week's storms in California so powerful and dangerous - PBS
-- Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows - NPR
-- Special meeting to speed up Trump’s construction projects can proceed, judge rules - The Washington Post
-- Chinese Intelligence Used WilmerHale Lawyer to Target U.S. Diplomats With Sex - The New York Times
-- Tiny Oregon Town Reels Under the Spotlight After a Police Shooting - The New York Times
-- Marco Rubio dreamed of setting foot in a free Cuba. Now he’s under fire to deliver it. - The Washington Post
-- Pope calls for urgent US-Cuba talks and respect for Cuban sovereignty - AP News
+- Iran warns it is ready for return to war as Trump said to mull resuming strikes - Reuters
+- Four of Trump’s D.C. construction projects up for vote at unusual New Year’s Eve planning meeting - NBC News
+- Drivers urged to stay off roads during storm, but here are some spots to watch out for - ABC7 Los Angeles
+- US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters
+- Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years - The New York Times
+- Treasury Secretary Scott Bessent says US worked with Thailand to strand IRGC-linked travelers - Fox News
+- Gen X will outnumber boomers in Congress for first time and Lindsay Clancy judge issues key rulings: Morning Rundown - NBC News
 - Bryan Kohberger’s Family Discussed Idaho Murders Before His Arrest - The New York Times
-- Ukraine hit by huge missile and drone attack shortly before start of ceasefire - The Guardian
-- Kim Jong Un says U.S. actions in Cuba justify North Korea’s military expansion - The Washington Post
-- Xi Has Reason to Wait on Taiwan After Trump Invasion Warning - Bloomberg.com
-- From a new wild cat to a spider with a death trap, New species discoveries stunned the world in 2026 - KMBC
-- Federal Reserve meeting minutes point to more rate hikes - The Hill
+- Sister of Burns shooting victim speaks out: "Something doesn't make sense." - KATU
+- Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows - NPR
+- China's Xi calls for peaceful Taiwan ties as Trump remarks stir concern - Reuters
+- Deadly Avalanche Smothers Village in Kashmir, With Scores Feared Dead - The New York Times
+- Drapatyi in New Year’s address: Russia will lose. The only question is how soon - Ukrinform
+- Russia and Ukraine enter 2-day New Year ceasefire and swap hundreds more prisoners - AP News
+- S&P 500 slides for a fourth day as final session kicks off, cutting 2026's gain to less than 7%: Live updates - CNBC
+- Elon Musk Fires Back at Anthropic Report With Stunning 130 Trillion Claim - Yahoo Finance
 - Woolworths announces $1bn in lost sales from cyber-attacks while David Jones pauses gift cards - The Guardian
-- Trump imposes 15% tariff on refined copper imports from January 1 - Reuters
-- Nvidia boss Jensen Huang flew to China with Trump, then met suspected spy lover at luxury hotel: ‘We had a short celebration’ - Yahoo
-- Everything Apple is Releasing in 2027: AI Glasses, iPhone 20, Robot HomeView and More - MacRumors
-- The TVs From CES 2027 That Have Been Announced So Far - Engadget
+- 'You need to join the race': BYD executive Stella Li responds to Ford CEO Jim Farley’s China warning - Fortune
+- Every Browser Has To Add This Privacy Switch In 2027 - Engadget
+- Motorola Razr Flex 27 cases leak revealing an unusually low Qi2 ring - GSMArena.com news - GSMArena.com
