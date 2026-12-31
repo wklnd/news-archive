@@ -1,52 +1,29 @@
 # Latest News - All Topics
 
-_Updated: 2026-12-31 04:56_
-
-## Top Stories
-
-- ”Wallace och Gromit”-skaparen Nick Park adlas - Göteborgs-Posten
-- Storbrand i Löddeköpinge – vårdboende evakuerat - Sydsvenskan
-- Ny fångutväxling mellan Ukraina och Ryssland - Hufvudstadsbladet – HBL
-- Kvinna omkom i trafikolyckan på E22 - Sveriges Radio
-- DN Direkt – Attackerad politiker i Bollnäs utskriven från sjukhuset - Dagens Nyheter
-- Flyr stan – när alla firar - UNT
-- 30 december 13.45, Skadegörelse, Göteborg - polisen.se
-- Sverige betalar för tomma celler – efter missförståndet - Dagens Nyheter
-- Stopp i ett körfält på grund av ett stillastående fordon på E4 - UNT
-- Olika regler för fyrverkerier: Här får du skjuta - SVT Nyheter
-- Brasiliens expresident nekas strafflindring - Västerbottens-Kuriren
-- Ryska attacker inför vapenvilan: ”Bevisar Putins sanna intention” - Dagens Nyheter
-- Putins kärnvapenretorik har blivit vanligare - Corren
-- Fyra åtalas för massaker under Bosnienkriget - SVT Nyheter
-- Krig, otrohet och rekord – så var börsåret 2026 - TV4 Nyheterna
-- Skärpta krav på Snapchat – mindre naket - Vasabladet
-- Kerings huvudägare har fortsatt förtroende för vd Luca de Meo – AFP (Finwire News) - Aktiellt
-- New York-börserna föll brett - EFN
-- De 5 bästa AI-funktionerna 2026 – glöm hypen, det här är AI-verktygen som faktiskt gör livet enklare - TechRadar
-- Nytt läkemedel kan förändra livet för narkolepsidrabbade: ”Genombrott” - SVT Nyheter
+_Updated: 2026-12-31 13:26_
 
 ## World News
 
 - Global nedgång i reala bostadspriser - DI
 - GT World Challenge Asia 2026, Okayama International Circuit, Japan på idag 14:20 - TV.nu
-- Kan Sheikh Hasina verkligen återvända till Bangladesh? - sydasien.se
-- Sweden’s Global Reputation Remains Strong in a Turbulent World - Global Soft Power Index 2026 confirms Sweden’s stable and attractive international standing - NewsMachine AB
 - PRESS RELEASE: Global Finance Names The World’s 50 Safest Commercial Banks 2026 - Global Finance Magazine
+- What failure of COP31 reveals about a divided world - BBC
 - Global Task Force for public media om Kinas beslut att stänga ned BBC World News - SVT Om oss
 - Forsberg om Global Series: “En oförglömlig upplevelse” - NHL.com
-- What failure of COP31 reveals about a divided world - BBC
+- Sweden’s Global Reputation Remains Strong in a Turbulent World - Global Soft Power Index 2026 confirms Sweden’s stable and attractive international standing - NewsMachine AB
 - Karolinska Universitetssjukhuset högt placerat i global rankning - Region Stockholm
 - UNDP lanserar läromedel om global utveckling - United Nations Development Programme
-- Kvarnholmen Utveckling tecknar avtal med global hotelloperatör i Nacka - Cision News
-- Europe's record heatwave shifts east, death toll tops 1,300 - Euronews.com
 - BBC fyller 100 år – äldsta public service i världen - Omni – Alla nyheter. Alla perspektiv.
-- Två fina priser till NTM i årets INMA Global Awards - ntm.se
 - Fler sport- och hd-kanaler när de nya sändningstillstånden för marknätet meddelas - Via TT
+- Två fina priser till NTM i årets INMA Global Awards - ntm.se
 - Sweden's Foreign Minister hardens tone on USA: 'I do not want to live in a world where there are great powers that do as they please' - Sveriges Radio
+- Booking satsar på AI och B2B i ny global division (Finwire News) - Aktiellt
+- GMMP: Global backlash syns i världens medier - Fempers Nyheter
 - Daly om OS, Global Series och World Cup: "Bra för alla" - NHL.com
 - Hurricanes mot Kraken i 2026 Global Series Finland - NHL.com
 - Ögonblick vi minns från Global Series i Sverige - NHL.com
-- Booking satsar på AI och B2B i ny global division (Finwire News) - Aktiellt
+- “Healing Journey Thailand” – TAT Prepares Global Campaign to Position Thailand as a World-Class Healing Destination - Via TT
+- Bildextra: NHL Global series med Icelandair - travelnews-se
 
 ## Technology
 
@@ -56,15 +33,15 @@ _Updated: 2026-12-31 04:56_
 - Data Centre Expo Sweden - Mynewsdesk
 - Victor Galaz: AI and Climate Change – the Good, the Bad, the Ugly - Institutet för framtidsstudier
 - AI Can Make Society Richer—If Politics Doesn’t Get in the Way - ekonomistas.se
-- Ippon Technologies Launches Data & AI Readiness Assessment in AWS Marketplace, Empowering Organizations to Accelerate AI Success (PR Newswire) - Aktiellt
 - Den aktiva AI-ETF:en på jakt efter nästa Nvidia - Morningstar
+- Net Health NEXT 2026 Sets the Stage for AI-Powered, Human-Centered Care (PR Newswire) - Aktiellt
 - Abozar Nasirahmadi, professor i digitalisering med inriktning mot jordbrukets teknologi - SLU
 - Senaste nytt om AI-förordningen och ändringar genom digital omnibus - Legal 500
 - Excellenskluster för banbrytande teknik - Vinnova
 - Timnit Gebru - Right Livelihood
 - Supertips: Sex bortglömda aktier i AI-boomen - Dagens PS
-- The unprecedented convergence of disruptive technologies is creating a new era for investing - Avanzabloggen
 - Hitachi Energy and EcoDataCenter join forces to fast-track development of sustainable high-voltage electrical infrastructure for data centers - Mynewsdesk
+- Skolelever med koncentrationsproblem uppskattar AI-stöd mest - Computer Sweden
 - Allt mer forskning på att förstå ”maskinmedvetande” - Omni – Alla nyheter. Alla perspektiv.
 - Bästa AI-aktierna att köpa nu - Morningstar
 - Intelligence Connects All, AI Empowers the Future: 2025 China International Consumer Electronics Exposition Opens in Qingdao (PR Newswire) - Aktiellt
@@ -107,11 +84,11 @@ _Updated: 2026-12-31 04:56_
 - ​Pressinbjudan: E-hälsa och digitalisering av framtidens vård och omsorg på Vitalis. - Mynewsdesk
 - Så kan vi arbeta med klimat och miljö i hälso- och sjukvården - Läkartidningen
 - Patientrapporterade utfallsmått bör användas mer i vården - Läkartidningen
-- Region Stockholm har tecknat avtal för användande av journalbeslutsstödet ALMA med TakeCare - Mynewsdesk
 - Hälften av världens befolkning saknar tillgång till säker kirurgi - Läkartidningen
 - Så påverkar klimat­förändringar folkhälsan i Sverige och världen - Läkartidningen
+- Sjukvård i gråzonen – hybridkrigets utmaningar för svensk akutsjukvård - Läkartidningen
 - Kunskapsgrunden för kvaliteten på utbildningen behöver stärkas - Läkartidningen
-- Förbättringskunskap behöver fortsatt tillämpas i sjukvården - Läkartidningen
+- Låt Sil bli kärnan i framtidens kunskaps- och beslutsstöd - Läkartidningen
 
 ## Science
 
@@ -124,8 +101,8 @@ _Updated: 2026-12-31 04:56_
 - Forskare: Skattepengar ska inte gå till oseriösa tester - Omni – Alla nyheter. Alla perspektiv.
 - Täta band mellan turism och forskning på Svalbard - SLU
 - Tio år av löften om öppen vetenskap – när ska Sverige leverera? - Tidningen Curie
-- Kurs: Open Science in the Swedish Context 2026 - Svensk nationell datatjänst
 - Mot ett nytt meriteringssystem för öppen vetenskap - Umeå universitet
+- Kurs: Open Science in the Swedish Context 2026 - Svensk nationell datatjänst
 - Sherry Nakhaeizadeh - Uppsala universitet
 - Kurs i öppen vetenskap: ”Investering i din framtida forskarkarriär” - Stockholms universitet
 - En heldag för kvinnors hälsa i forskningen - Göteborgs universitet
@@ -143,18 +120,18 @@ _Updated: 2026-12-31 04:56_
 - Lantbrukslogik – nu och i framtiden - SLU
 - Odlingslandskapet - Naturvårdsverket
 - Producenterna slår larm om S-gruppens makt – här är alternativet från Sydkorea - Yle
-- Rätt foder ger jakthunden kraft genom hela säsongen - Mynewsdesk
 - Framtidens jordbruk - European Commission
 - Jord, kor och klimat - SLU
 - Jordbruket har en nyckelroll för att rädda klimatet - Land.se
 - Continental Farmers Group - jätten inom ukrainskt jordbruk - trotsar kriget - ATL
 - Brittiska bönder i massiv protest mot arvsskatten - Jordbruksaktuellt
 - Svenskt lantbruk – Ekonomi, strukturomvandling och självbild efter EU-inträdet - SLU
+- 2024-02-14 Wallenberg Lecture: Healthy Animals for Sustainable Agriculture and One Health - Mynewsdesk
 - Bröderna Erik och Martin bygger ett grönskande lantbruk för framtiden - Dala-Demokraten
 - 5 fonder och ETF:er inom jordbruk att överväga - Morningstar
 - Klimatanpassning på gotländska gårdar - Länsstyrelsen
-- 2024-02-14 Wallenberg Lecture: Healthy Animals for Sustainable Agriculture and One Health - Mynewsdesk
 - Visning av uppkomst efter direktsådd - Land.se
 - Här är världens största jordbruk - ATL
+- 2025-02-05 Webinar: Ecosystem restoration for a sustainable development - Mynewsdesk
 - Agri Venture Sweden vill visa upp innovationer inom lantbruket - Land.se
 - Släktskapet mellan regenerativt, ekologiskt och andra berättelser om hållbart jordbruk - SLU
