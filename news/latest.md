@@ -1,24 +1,24 @@
 # Top News Headlines
 
-_Updated: 2026-12-31 23:33_
+_Updated: 2027-01-01 04:07_
 
-- Rains hit California as a major atmospheric river storm is set to soak New Year’s Eve - NBC News
-- Trump to Axios: "We haven't made a decision" on new Iran strikes - Axios
-- Trump’s allies hold New Year’s Eve session to rush president’s projects - The Washington Post
-- US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters
+- Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain - NPR
+- Trump to slap 35% tariff on Canadian cars and auto parts - NBC News
+- El Niño-fueled superstorm tears up SoCal with mudslides, possible tornado - Los Angeles Times
+- Iran says it is ready for renewed war as Trump weighs resuming strikes - Reuters
 - Stock Market Today: Dow Retreats, Oil Jumps on Prospect of Fresh Iran Strikes - WSJ
-- PHOTOS: World greets 2027 with spectacular fireworks and celebrations - PBS
-- Virginia becomes 5th state this month to declare emergency due to escalating cyberattacks - CBS News
-- El Niño-fueled storm triggers evacuation orders in Southern California - Los Angeles Times
-- Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to US automakers - AP News
-- Louisiana man found dead in canal after alligator attack caught on security camera video - CBS News
-- Ukraine touts 2026 battlefield gains as Russian advance stalls - Reuters
+- Trump confirms he was briefed that Cuban drones could target Mar-a-Lago - NBC News
+- Trump names Lee Zeldin as new UN ambassador - Axios
+- Chief Justice Roberts extols independence as Democrats push Supreme Court changes - The Washington Post
+- Trump seeks use of 1950s anti-communist law to target supporters of Cuban government - The Guardian
+- These 5 states have declared emergencies over AI-driven cyberattacks - The Hill
+- New Year's Eve celebrations ring in 2027 around the world with fireworks, concerts and bells. See the photos. - CBS News
 - 'Germany sticks together' says Chancellor Friedrich Merz in New Year's address - DW.com
-- Prominent drug trafficker on the run after court blunder forces his release from high-security prison in France - CBS News
 - Ukraine's Zelenskiy dismisses former commander Zaluzhnyi as ambassador to Britain - Reuters
+- In Greece, efforts grow to revive the craft of traditional wooden boat-building - NPR
 - Stock market today: Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump - Yahoo Finance
-- Trump shocks markets with copper tariffs, weighing on last trading day of 2026 - NBC News
-- U.S. Treasury Yields Rise as Oil Climbs - WSJ
-- Oil top gainer among commodities in 2026, precious metals take a beating - Reuters
-- The Best Gadgets of December 2026 - Gizmodo
+- The US Benchmark Yield Is Set to End the Year at 25-Year Peak - Bloomberg
+- 'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes - CoinDesk
+- FAA strikes deal for ownership stake in air traffic AI company - Politico
 - Everything Apple is Releasing in 2027: AI Glasses, iPhone 20, Robot HomeView and More - MacRumors
+- The Oliver Mackenzie Collection 2026: Top 5 Games of the Year - Digital Foundry
