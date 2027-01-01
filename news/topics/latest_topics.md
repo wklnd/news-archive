@@ -1,27 +1,27 @@
 # Latest News - All Topics
 
-_Updated: 2027-01-01 19:39_
+_Updated: 2027-01-02 01:58_
 
 ## Top Stories
 
-- Död person hittad i bostad – misstänkt mord - Sveriges Radio
-- Hon blev först ut i Norrköping 2027: "Hade lite bråttom" - NT
-- Alla busstrafik i Västerås inställd på grund av snön - SVT Nyheter
-- Pokémonligan har åkt fast – greps efter tredje kupp - Ystads Allehanda
-- Misstänkta skott mot villa - Aftonbladet
-- 1 januari 12.01, Trafikolycka, Lekeberg - polisen.se
-- Kraftigt snöfall stoppar bussar - Göteborgs-Posten
-- Regeringen sänker stödet för de fattigaste – barnfattigdomen väntas öka - Tidningen Syre
-- Just nu: Större olycka på E4 – stopp i ena riktningen - Corren
-- Så var nyårsnatten: ”Firande med fylleri och misshandel” - Dagens Nyheter
-- Supervalåret 2027 – de avgör Europas framtid - Hufvudstadsbladet – HBL
-- ”Vi blev varnade för att komma till Polen” - Dagens Nyheter
-- Direkt – Kriget i Ukraina – Zelenskyj i nyårstal: Vi är lejon – Ryssland kycklingar - Dagens Nyheter
-- Misstänkt mord i Vänersborg – man gripen - Göteborgs-Posten
-- 2026 blev ett bra börsår - Marcus Hernhag
-- Här har villapriserna stigit mest på tio år - Svenska Dagbladet
-- Nyårsdagen är pizzans stora dag: ”Väldigt hektiskt, men kul” - Gefle Dagblad
-- Di-experterna: Så går börsen 2027 – aktierna att köpa - Dagens industri
+- Uppgifter: Tre explosioner i Iran – Senaste nytt om kriget mellan Iran, USA och Israel - SVT Nyheter
+- Elina, 39, beskjuten med fyrverkerier: ”Helt livsfarligt” - Aftonbladet
+- DN Direkt – SMHI varnar för trafikproblem - Dagens Nyheter
+- Matthandlaren i Kabul: ”Saknar svenskarna” - Svenska Dagbladet
+- Lastbil exploderade i New York – flera skadade - Aftonbladet
+- Raif, 5 år, skulle utvisas ensam: ”Snart börjar mardrömmen igen” - Sydsvenskan
+- Snöfall stoppade all busstrafik i Västerås - SVT Nyheter
+- Misstänkt mord utanför Vänersborg – man anhållen - Göteborgs-Posten
+- Just nu: Singelolycka på E18 - UNT
+- DN Direkt – Tre greps – stal Pokémonkort värda en miljon - Dagens Nyheter
+- Vapenvilan över – flyglarm i Kiev - Västerbottens-Kuriren
+- Dödstalet stiger efter lavin i Kashmir - SVT Nyheter
+- Krigsläkaren i Ukraina: ”Många måste vi amputera helt i onödan” - Dagens Nyheter
+- Stubb om ryska roboten: Hanterade på finländskt vis - Göteborgs-Posten
+- Extra personal och hundratals degar – högt tryck på pizzeriorna - Hudiksvalls Tidning
+- Så kan bostadspriserna i Borås utvecklas 2027 - Borås Tidning
+- 100 miljoner i hittelön – jagas efter attacken mot svenska Ica-butiker - News55
+- Åtta spaningar – så förändrades villamarknaden i Skåne 2026 - HD
 - Tittarbilder januari 2027 - SVT Nyheter
 - Ny katt, distansrekord och cancergenombrott – tio positiva nyheter från 2026 - Omni – Alla nyheter. Alla perspektiv.
 
@@ -35,6 +35,7 @@ _Updated: 2027-01-01 19:39_
 - Global Task Force for public media om Kinas beslut att stänga ned BBC World News - SVT Om oss
 - Forsberg om Global Series: “En oförglömlig upplevelse” - NHL.com
 - What failure of COP31 reveals about a divided world - BBC
+- Samsung Galaxy S26 Ultra utsedd till “Best in Show” vid Global Mobile Awards på Mobile World Congress 2026 - samsung.com
 - Karolinska Universitetssjukhuset högt placerat i global rankning - Region Stockholm
 - Global health challenges in focus when WHO Regional Director for Europe visited Uppsala University - Uppsala universitet
 - UNDP lanserar läromedel om global utveckling - United Nations Development Programme
@@ -42,9 +43,8 @@ _Updated: 2027-01-01 19:39_
 - Smile: A global answer to a global mystery - ESA
 - Umeå University and MIRAI highlight research and innovation at World Expo 2025 in Japan - Umeå universitet
 - BBC fyller 100 år – äldsta public service i världen - Omni – Alla nyheter. Alla perspektiv.
-- Europe's record heatwave shifts east, death toll tops 1,300 - Euronews.com
-- Fler sport- och hd-kanaler när de nya sändningstillstånden för marknätet meddelas - Via TT
 - Daly om OS, Global Series och World Cup: "Bra för alla" - NHL.com
+- Aho en hyllad värd under Global Series - NHL.com
 - Hurricanes mot Kraken i 2026 Global Series Finland - NHL.com
 - Ögonblick vi minns från Global Series i Sverige - NHL.com
 
@@ -121,6 +121,7 @@ _Updated: 2027-01-01 19:39_
 - NESS activities for the public – Department of Earth Sciences - Uppsala universitet
 - Från AI till honungsbin – ForskarFredag väcker nyfikenhet hos unga - Mynewsdesk
 - Täta band mellan turism och forskning på Svalbard - SLU
+- Tio år av löften om öppen vetenskap – när ska Sverige leverera? - Tidningen Curie
 - Mot ett nytt meriteringssystem för öppen vetenskap - Umeå universitet
 - Kurs: Open Science in the Swedish Context 2026 - Svensk nationell datatjänst
 - Sherry Nakhaeizadeh - Uppsala universitet
@@ -130,10 +131,9 @@ _Updated: 2027-01-01 19:39_
 - Registrering av forskning baserad på nationella hälsoregister - Läkartidningen
 - ”Dagens peer review-system är inte värt att bevara” - Forskning & Framsteg
 - Ny forskning ökar förståelsen för Titans plasmamiljö / New research advances our understanding of Titan’s plasma environment - Mynewsdesk
-- Mötet mellan konst och vetenskap i tidigmodern tid - Stockholms universitet
 - SciLifeLab Science Summit; Cancer research: translating life science discoveries to clinical breakthroughs - Uppsala universitet
+- Mötet mellan konst och vetenskap i tidigmodern tid - Stockholms universitet
 - Konung Carl XVI Gustafs 50-årsfond för vetenskap, teknik och miljö - Kungahuset
-- Citizen science: Inspiring examples of societal engagement for Horizon Europe - CORDIS
 
 ## Jordbruk
 
@@ -147,8 +147,8 @@ _Updated: 2027-01-01 19:39_
 - Jordbruket har en nyckelroll för att rädda klimatet - Land.se
 - Continental Farmers Group - jätten inom ukrainskt jordbruk - trotsar kriget - ATL
 - Brittiska bönder i massiv protest mot arvsskatten - Jordbruksaktuellt
-- Svenskt lantbruk – Ekonomi, strukturomvandling och självbild efter EU-inträdet - SLU
 - 2024-02-14 Wallenberg Lecture: Healthy Animals for Sustainable Agriculture and One Health - Mynewsdesk
+- Svenskt lantbruk – Ekonomi, strukturomvandling och självbild efter EU-inträdet - SLU
 - 5 fonder och ETF:er inom jordbruk att överväga - Morningstar
 - Bröderna Erik och Martin bygger ett grönskande lantbruk för framtiden - Dala-Demokraten
 - Klimatanpassning på gotländska gårdar - Länsstyrelsen
