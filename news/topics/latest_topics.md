@@ -1,29 +1,29 @@
 # Latest News - All Topics
 
-_Updated: 2027-01-01 02:52_
+_Updated: 2027-01-01 10:47_
 
 ## Top Stories
 
-- Här invaderar 250 hundar flygplatshotellet – för att fira nyår - Göteborgs-Posten
-- Direkt – Kriget i Ukraina – Zelenskyj i nyårstal: Vi är lejon – Ryssland kycklingar - Dagens Nyheter
-- Fyrverkerier sköts mot polis i Lund: ”Raketerna börjar hagla” - Skånska Dagbladet
+- Krossade rutor och raketer mot poliser under nyårsnatten - Sydsvenskan
+- Nyårsnatten i Östergötland – mordförsök, misshandel och fylleri - SVT Nyheter
 - Man i Växjö skadad med vasst föremål i bostad - Sveriges Radio
-- Gul snövarning på nyårsdagen - UNT
-- GP:s nyårsfyrverkerier 2026 – se sändningen här - Göteborgs-Posten
-- Högt tryck på SOS Alarm under nyårsnatten - SVT Nyheter
-- Nyårsquiz 2026: Frågor att ställa på nyårsafton - Säffle-Tidningen
-- Nyårsafton i stan: Räddningstjänstens råd för firandet - Norran
-- Just nu: Ett körfält blockerat på grund av stillastående personbil på E4 - UNT
-- Humanitär vapenvila utlyst i Kongo-Kinshasa - Göteborgs-Posten
-- Miljoner firar nyår – Auckland var först ut - Göteborgs-Posten
-- Kreml tolererar ”kafferevolten”: ”Lindrar trycket” - Dagens Nyheter
-- Barn dödat i rysk drönarattack – trots vapenvila - Dagens Nyheter
-- Här är de dyraste bostäderna 2026 - Svenska Dagbladet
-- Bilbrand på E18 - TV4 Nyheterna
-- Jonathan Axelsson: Fem aktier som tar revansch 2027 - EFN
-- Trump skakar liv i tullkriget – höjda avgifter för Kanada - Omni – Alla nyheter. Alla perspektiv.
-- Årets Spel 2026: Redaktionens val - Varvat
-- DN Direkt – Apple varnar: Uppdatera din Iphone - Dagens Nyheter
+- Bostadsnära insamling: få kommuner uppfyller lagkrav - Sveriges Radio
+- DN Direkt – SMHI varnar för trafikproblem - Dagens Nyheter
+- Kubanernas längtan efter frihet började inte med Trump - Göteborgs-Posten
+- DN Direkt – Kvinna våldtagen utomhus – förd till sjukhus - Dagens Nyheter
+- Ung kvinna försvunnen i Karlstad - SVT Nyheter
+- De kastades ut när Ivo stängde hvb-hemmen: ”Allt rasade” - Dagens Nyheter
+- Mannen som aldrig slutar arbeta - Dagens Nyheter
+- Världen ringer in det nya året – se bilder - Hufvudstadsbladet – HBL
+- Slutrökt för unga britter – nytt rökförbud efter nyår - SVT Nyheter
+- Trots vapenvila – sex döda i Ukraina - Dagens Nyheter
+- DN Direkt – Trump: Nya attacker mot Iran ”inte nära förestående” - Dagens Nyheter
+- Skifte bland börsens rikaste: Aktierna miljonärerna köpte och sålde 2026 - Dagens Nyheter
+- Så förändrades villamarknaden i Skåne 2026 – 10 trender - Sydsvenskan
+- Trump förbjuder kinesiska bilar i USA – till år 2042 - EFN
+- Vill du sluta jobba? Så mycket pengar behövs - Expressen
+- GTA 6-utvecklarna stäms av skådespelare - Kvartal
+- Experter varnar: Miljontals Iphones riskerar att hackas - Omni – Alla nyheter. Alla perspektiv.
 
 ## World News
 
@@ -38,15 +38,15 @@ _Updated: 2027-01-01 02:52_
 - Karolinska Universitetssjukhuset högt placerat i global rankning - Region Stockholm
 - UNDP lanserar läromedel om global utveckling - United Nations Development Programme
 - Smile: A global answer to a global mystery - ESA
-- Umeå University and MIRAI highlight research and innovation at World Expo 2025 in Japan - Umeå universitet
 - BBC fyller 100 år – äldsta public service i världen - Omni – Alla nyheter. Alla perspektiv.
 - Fler sport- och hd-kanaler när de nya sändningstillstånden för marknätet meddelas - Via TT
 - Två fina priser till NTM i årets INMA Global Awards - ntm.se
 - Sweden's Foreign Minister hardens tone on USA: 'I do not want to live in a world where there are great powers that do as they please' - Sveriges Radio
+- Booking satsar på AI och B2B i ny global division (Finwire News) - Aktiellt
 - Daly om OS, Global Series och World Cup: "Bra för alla" - NHL.com
 - Hurricanes mot Kraken i 2026 Global Series Finland - NHL.com
 - Ögonblick vi minns från Global Series i Sverige - NHL.com
-- Booking satsar på AI och B2B i ny global division (Finwire News) - Aktiellt
+- GMMP: Global backlash syns i världens medier - Fempers Nyheter
 
 ## Technology
 
@@ -55,21 +55,21 @@ _Updated: 2027-01-01 02:52_
 - Data Centre Expo Sweden - Mynewsdesk
 - Victor Galaz: AI and Climate Change – the Good, the Bad, the Ugly - Institutet för framtidsstudier
 - 7 sätt att använda AI i den fysiska världen - Computer Sweden
-- Ippon Technologies Launches Data & AI Readiness Assessment in AWS Marketplace, Empowering Organizations to Accelerate AI Success (PR Newswire) - Aktiellt
+- Net Health NEXT 2026 Sets the Stage for AI-Powered, Human-Centered Care (PR Newswire) - Aktiellt
 - Abozar Nasirahmadi, professor i digitalisering med inriktning mot jordbrukets teknologi - SLU
 - Senaste nytt om AI-förordningen och ändringar genom digital omnibus - Legal 500
 - Excellenskluster för banbrytande teknik - Vinnova
-- Bästa AI-aktierna att köpa nu - Morningstar
 - Timnit Gebru - Right Livelihood
 - Supertips: Sex bortglömda aktier i AI-boomen - Dagens PS
 - The unprecedented convergence of disruptive technologies is creating a new era for investing - Avanzabloggen
 - Every third Swedish company uses AI – but many don't know why - Metro Mode
+- Northvolt tech revived as Carlsson launches Aris Machina - Norran
+- Investera i AI-aktier – Bästa bolagen & tipsen 2026 - Börskollen
 - Hitachi Energy and EcoDataCenter join forces to fast-track development of sustainable high-voltage electrical infrastructure for data centers - Mynewsdesk
-- Net Health NEXT 2026 Sets the Stage for AI-Powered, Human-Centered Care (PR Newswire) - Aktiellt
 - Skolelever med koncentrationsproblem uppskattar AI-stöd mest - Computer Sweden
 - Allt mer forskning på att förstå ”maskinmedvetande” - Omni – Alla nyheter. Alla perspektiv.
-- Stockholm Tech Show 2025: Atos and Microsoft Hackathon – A Collaboration for Future Innovation - Mynewsdesk
 - Intelligence Connects All, AI Empowers the Future: 2025 China International Consumer Electronics Exposition Opens in Qingdao (PR Newswire) - Aktiellt
+- Stockholm Tech Show 2025: Atos and Microsoft Hackathon – A Collaboration for Future Innovation - Mynewsdesk
 
 ## Business
 
@@ -78,9 +78,8 @@ _Updated: 2027-01-01 02:52_
 - Satcube vinner Årets Techgasell 2026 för teknisk innovation och stark tillväxt - Mynewsdesk
 - Sveriges nöjdaste företagskunder: Nordea i Sverige toppar Prospera Mid Corporates för tredje året i rad - Nordea
 - 17 företag får utmärkelsen Sweden’s Best Managed Companies 2025 - Deloitte
-- Sonata Bank Celebrates New Brentwood Branch with Williamson Chamber Ribbon-Cutting Ceremony (PR Newswire) - Aktiellt
-- Sambla Group rekryterar Eveliina Hultén som Director of Product – stärker satsningen på att bli den trygga partnern för privatekonomi genom hela livet - Mynewsdesk
 - Startupbolaget Abundry lanseras för att bygga intelligenslagret för energiomställningen - Mynewsdesk
+- Sambla Group rekryterar Eveliina Hultén som Director of Product – stärker satsningen på att bli den trygga partnern för privatekonomi genom hela livet - Mynewsdesk
 - Sambla Group flyttar in i tidigare Spotifylokaler – ny techmiljö stärker tillväxtresan och framtida bankambitioner - Mynewsdesk
 - Sambla Group rekryterar Stina Granberg som ny operativ chef - Mynewsdesk
 - Sambla Group och Ikano Bank utökar samarbetet för att bredda tillgången till bostadsfinansiering - Mynewsdesk
@@ -106,10 +105,10 @@ _Updated: 2027-01-01 02:52_
 - ​Pressinbjudan: E-hälsa och digitalisering av framtidens vård och omsorg på Vitalis. - Mynewsdesk
 - Patientrapporterade utfallsmått bör användas mer i vården - Läkartidningen
 - Hälften av världens befolkning saknar tillgång till säker kirurgi - Läkartidningen
+- Kunskapsgrunden för kvaliteten på utbildningen behöver stärkas - Läkartidningen
 - Förbättringskunskap behöver fortsatt tillämpas i sjukvården - Läkartidningen
 - Så påverkar klimat­förändringar folkhälsan i Sverige och världen - Läkartidningen
 - Sjukvård i gråzonen – hybridkrigets utmaningar för svensk akutsjukvård - Läkartidningen
-- Kunskapsgrunden för kvaliteten på utbildningen behöver stärkas - Läkartidningen
 - Låt Sil bli kärnan i framtidens kunskaps- och beslutsstöd - Läkartidningen
 - Region Stockholm har tecknat avtal för användande av journalbeslutsstödet ALMA med TakeCare - Mynewsdesk
 
@@ -119,22 +118,22 @@ _Updated: 2027-01-01 02:52_
 - Kan science fiction rädda klimatet? - Forskning & Framsteg
 - När praktisk problemlösning blir ett sätt att forska - Chalmers tekniska högskola
 - Från AI till honungsbin – ForskarFredag väcker nyfikenhet hos unga - Mynewsdesk
-- Forskare: Skattepengar ska inte gå till oseriösa tester - Omni – Alla nyheter. Alla perspektiv.
 - Öppen vetenskap vid SLU - SLU
 - NESS activities for the public – Department of Earth Sciences - Uppsala universitet
-- Tio år av löften om öppen vetenskap – när ska Sverige leverera? - Tidningen Curie
 - Mot ett nytt meriteringssystem för öppen vetenskap - Umeå universitet
 - Kurs: Open Science in the Swedish Context 2026 - Svensk nationell datatjänst
 - Kurs i öppen vetenskap: ”Investering i din framtida forskarkarriär” - Stockholms universitet
 - En heldag för kvinnors hälsa i forskningen - Göteborgs universitet
+- Andrea del Valle - Karolinska Institutet
 - Täta band mellan turism och forskning på Svalbard - SLU
 - Registrering av forskning baserad på nationella hälsoregister - Läkartidningen
 - Sherry Nakhaeizadeh - Uppsala universitet
 - ”Dagens peer review-system är inte värt att bevara” - Forskning & Framsteg
 - Ny forskning ökar förståelsen för Titans plasmamiljö / New research advances our understanding of Titan’s plasma environment - Mynewsdesk
-- Stärkt life science-forskning är till godo för patienterna - Läkartidningen
+- Mötet mellan konst och vetenskap i tidigmodern tid - Stockholms universitet
 - SciLifeLab Science Summit; Cancer research: translating life science discoveries to clinical breakthroughs - Uppsala universitet
-- Andrea del Valle - Karolinska Institutet
+- Konung Carl XVI Gustafs 50-årsfond för vetenskap, teknik och miljö - Kungahuset
+- Citizen science: Inspiring examples of societal engagement for Horizon Europe - CORDIS
 
 ## Jordbruk
 
