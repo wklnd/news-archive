@@ -1,24 +1,24 @@
 # Top News Headlines
 
-_Updated: 2027-01-01 04:07_
+_Updated: 2027-01-01 12:12_
 
-- Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain - NPR
-- Trump to slap 35% tariff on Canadian cars and auto parts - NBC News
-- El Niño-fueled superstorm tears up SoCal with mudslides, possible tornado - Los Angeles Times
-- Iran says it is ready for renewed war as Trump weighs resuming strikes - Reuters
-- Stock Market Today: Dow Retreats, Oil Jumps on Prospect of Fresh Iran Strikes - WSJ
-- Trump confirms he was briefed that Cuban drones could target Mar-a-Lago - NBC News
-- Trump names Lee Zeldin as new UN ambassador - Axios
+- New Year’s 2027: Celebrations Around the World - The New York Times
+- California Supreme Court denies Gov. Newsom's request for death row commutations - KCRA
+- Rains hit California as a major atmospheric river storm soaks New Year’s Eve - NBC News
+- Trump to Axios: "We haven't made a decision" on new Iran strikes - Axios
+- US raises tariff on Canadian autos, intensifying trade war - Reuters
+- Trump’s East Potomac golf course plan clears federal planning commission - The Washington Post
+- Confessed Idaho killer Bryan Kohberger’s sister tells FBI he was ‘acting weird’ before arrest - AP News
+- Trump names EPA chief Lee Zeldin as acting U.N. ambassador - NBC News
 - Chief Justice Roberts extols independence as Democrats push Supreme Court changes - The Washington Post
-- Trump seeks use of 1950s anti-communist law to target supporters of Cuban government - The Guardian
-- These 5 states have declared emergencies over AI-driven cyberattacks - The Hill
-- New Year's Eve celebrations ring in 2027 around the world with fireworks, concerts and bells. See the photos. - CBS News
-- 'Germany sticks together' says Chancellor Friedrich Merz in New Year's address - DW.com
-- Ukraine's Zelenskiy dismisses former commander Zaluzhnyi as ambassador to Britain - Reuters
-- In Greece, efforts grow to revive the craft of traditional wooden boat-building - NPR
-- Stock market today: Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump - Yahoo Finance
-- The US Benchmark Yield Is Set to End the Year at 25-Year Peak - Bloomberg
-- 'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes - CoinDesk
-- FAA strikes deal for ownership stake in air traffic AI company - Politico
+- Newsom opts California into federal school tax credit - Politico
+- The year ahead: What the world can expect in 2027 - NPR
+- Ukraine war briefing: Russia made almost no battlefield advances in 2026, analysis shows - The Guardian
+- Britain enacts groundbreaking law to create a smoke-free generation - AP News
+- Kashmir avalanche: More than 30 dead and dozens missing after avalanche buries Gurez village - BBC
+- Prediction: Nvidia Stock Will Trade at This Price by the End of 2027 - Yahoo Finance
+- China calls for strict controls on AI to curb ‘extreme risks’ in new draft law - AP News
+- Global markets are closed, set to reopen next week for the new year - AP News
+- Australia’s Economy Is Faltering and Fears of Recession Are Growing - The New York Times
+- Millions of iPhones may be vulnerable to hackers, experts say. Here's how to protect your device. - CBS News
 - Everything Apple is Releasing in 2027: AI Glasses, iPhone 20, Robot HomeView and More - MacRumors
-- The Oliver Mackenzie Collection 2026: Top 5 Games of the Year - Digital Foundry
