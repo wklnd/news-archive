@@ -1,52 +1,52 @@
 # Latest News - All Topics
 
-_Updated: 2027-01-01 10:47_
+_Updated: 2027-01-01 19:39_
 
 ## Top Stories
 
-- Krossade rutor och raketer mot poliser under nyårsnatten - Sydsvenskan
-- Nyårsnatten i Östergötland – mordförsök, misshandel och fylleri - SVT Nyheter
-- Man i Växjö skadad med vasst föremål i bostad - Sveriges Radio
-- Bostadsnära insamling: få kommuner uppfyller lagkrav - Sveriges Radio
-- DN Direkt – SMHI varnar för trafikproblem - Dagens Nyheter
-- Kubanernas längtan efter frihet började inte med Trump - Göteborgs-Posten
-- DN Direkt – Kvinna våldtagen utomhus – förd till sjukhus - Dagens Nyheter
-- Ung kvinna försvunnen i Karlstad - SVT Nyheter
-- De kastades ut när Ivo stängde hvb-hemmen: ”Allt rasade” - Dagens Nyheter
-- Mannen som aldrig slutar arbeta - Dagens Nyheter
-- Världen ringer in det nya året – se bilder - Hufvudstadsbladet – HBL
-- Slutrökt för unga britter – nytt rökförbud efter nyår - SVT Nyheter
-- Trots vapenvila – sex döda i Ukraina - Dagens Nyheter
-- DN Direkt – Trump: Nya attacker mot Iran ”inte nära förestående” - Dagens Nyheter
-- Skifte bland börsens rikaste: Aktierna miljonärerna köpte och sålde 2026 - Dagens Nyheter
-- Så förändrades villamarknaden i Skåne 2026 – 10 trender - Sydsvenskan
-- Trump förbjuder kinesiska bilar i USA – till år 2042 - EFN
-- Vill du sluta jobba? Så mycket pengar behövs - Expressen
-- GTA 6-utvecklarna stäms av skådespelare - Kvartal
-- Experter varnar: Miljontals Iphones riskerar att hackas - Omni – Alla nyheter. Alla perspektiv.
+- Död person hittad i bostad – misstänkt mord - Sveriges Radio
+- Hon blev först ut i Norrköping 2027: "Hade lite bråttom" - NT
+- Alla busstrafik i Västerås inställd på grund av snön - SVT Nyheter
+- Pokémonligan har åkt fast – greps efter tredje kupp - Ystads Allehanda
+- Misstänkta skott mot villa - Aftonbladet
+- 1 januari 12.01, Trafikolycka, Lekeberg - polisen.se
+- Kraftigt snöfall stoppar bussar - Göteborgs-Posten
+- Regeringen sänker stödet för de fattigaste – barnfattigdomen väntas öka - Tidningen Syre
+- Just nu: Större olycka på E4 – stopp i ena riktningen - Corren
+- Så var nyårsnatten: ”Firande med fylleri och misshandel” - Dagens Nyheter
+- Supervalåret 2027 – de avgör Europas framtid - Hufvudstadsbladet – HBL
+- ”Vi blev varnade för att komma till Polen” - Dagens Nyheter
+- Direkt – Kriget i Ukraina – Zelenskyj i nyårstal: Vi är lejon – Ryssland kycklingar - Dagens Nyheter
+- Misstänkt mord i Vänersborg – man gripen - Göteborgs-Posten
+- 2026 blev ett bra börsår - Marcus Hernhag
+- Här har villapriserna stigit mest på tio år - Svenska Dagbladet
+- Nyårsdagen är pizzans stora dag: ”Väldigt hektiskt, men kul” - Gefle Dagblad
+- Di-experterna: Så går börsen 2027 – aktierna att köpa - Dagens industri
+- Tittarbilder januari 2027 - SVT Nyheter
+- Ny katt, distansrekord och cancergenombrott – tio positiva nyheter från 2026 - Omni – Alla nyheter. Alla perspektiv.
 
 ## World News
 
 - GT World Challenge Asia 2026, Okayama International Circuit, Japan på igår 14:20 - TV.nu
-- GT World Challenge Asia 2026, Okayama International Circuit, Japan på idag 14:20 - TV.nu
 - Kan Sheikh Hasina verkligen återvända till Bangladesh? - sydasien.se
+- Sweden’s Global Reputation Remains Strong in a Turbulent World - Global Soft Power Index 2026 confirms Sweden’s stable and attractive international standing - NewsMachine AB
+- GT World Challenge Asia 2026, Okayama International Circuit, Japan på idag 14:20 - TV.nu
 - PRESS RELEASE: Global Finance Names The World’s 50 Safest Commercial Banks 2026 - Global Finance Magazine
-- What failure of COP31 reveals about a divided world - BBC
 - Global Task Force for public media om Kinas beslut att stänga ned BBC World News - SVT Om oss
 - Forsberg om Global Series: “En oförglömlig upplevelse” - NHL.com
-- Sweden’s Global Reputation Remains Strong in a Turbulent World - Global Soft Power Index 2026 confirms Sweden’s stable and attractive international standing - NewsMachine AB
+- What failure of COP31 reveals about a divided world - BBC
 - Karolinska Universitetssjukhuset högt placerat i global rankning - Region Stockholm
+- Global health challenges in focus when WHO Regional Director for Europe visited Uppsala University - Uppsala universitet
 - UNDP lanserar läromedel om global utveckling - United Nations Development Programme
+- Kvarnholmen Utveckling tecknar avtal med global hotelloperatör i Nacka - Cision News
 - Smile: A global answer to a global mystery - ESA
+- Umeå University and MIRAI highlight research and innovation at World Expo 2025 in Japan - Umeå universitet
 - BBC fyller 100 år – äldsta public service i världen - Omni – Alla nyheter. Alla perspektiv.
+- Europe's record heatwave shifts east, death toll tops 1,300 - Euronews.com
 - Fler sport- och hd-kanaler när de nya sändningstillstånden för marknätet meddelas - Via TT
-- Två fina priser till NTM i årets INMA Global Awards - ntm.se
-- Sweden's Foreign Minister hardens tone on USA: 'I do not want to live in a world where there are great powers that do as they please' - Sveriges Radio
-- Booking satsar på AI och B2B i ny global division (Finwire News) - Aktiellt
 - Daly om OS, Global Series och World Cup: "Bra för alla" - NHL.com
 - Hurricanes mot Kraken i 2026 Global Series Finland - NHL.com
 - Ögonblick vi minns från Global Series i Sverige - NHL.com
-- GMMP: Global backlash syns i världens medier - Fempers Nyheter
 
 ## Technology
 
@@ -76,7 +76,7 @@ _Updated: 2027-01-01 10:47_
 - Airon tar in investering från Meanings Capital Partners för att accelerera utvecklingen av europeisk AI-infrastruktur - Mynewsdesk
 - Ukrainska borgmästare till finländska företag: Hjälp oss bygga upp landet - Yle
 - Satcube vinner Årets Techgasell 2026 för teknisk innovation och stark tillväxt - Mynewsdesk
-- Sveriges nöjdaste företagskunder: Nordea i Sverige toppar Prospera Mid Corporates för tredje året i rad - Nordea
+- Business Banking Sverige rankas #1 i Prosperas undersökning - Nordea
 - 17 företag får utmärkelsen Sweden’s Best Managed Companies 2025 - Deloitte
 - Startupbolaget Abundry lanseras för att bygga intelligenslagret för energiomställningen - Mynewsdesk
 - Sambla Group rekryterar Eveliina Hultén som Director of Product – stärker satsningen på att bli den trygga partnern för privatekonomi genom hela livet - Mynewsdesk
@@ -96,38 +96,38 @@ _Updated: 2027-01-01 10:47_
 - Vi presenterar OpenAI för hälso- och sjukvård - OpenAI
 - Hälso- och sjukvård - Moderaterna
 - PATH – E-hälsa och hälsodata – Institutionen för kvinnors och barns hälsa - Uppsala universitet
-- Utbildning i klimat och hälsa tar form på läkar­utbildningarna - Läkartidningen
+- E-hälsa inom EU - Läkartidningen
 - Mål 3 - god hälsa och välbefinnande - Göteborgs universitet
+- “He went back into the closet” - The Nordic Co-operation
 - CGM Sverige och Tandem Health inleder samarbete - Mynewsdesk
+- Utbildning i klimat och hälsa tar form på läkar­utbildningarna - Läkartidningen
 - Vi presenterar HealthBench - OpenAI
 - SIHI Sweden Konferens 2024 – Centrum för hälsa och hållbarhet - Uppsala universitet
-- Så kan vi arbeta med klimat och miljö i hälso- och sjukvården - Läkartidningen
 - ​Pressinbjudan: E-hälsa och digitalisering av framtidens vård och omsorg på Vitalis. - Mynewsdesk
+- Så kan vi arbeta med klimat och miljö i hälso- och sjukvården - Läkartidningen
 - Patientrapporterade utfallsmått bör användas mer i vården - Läkartidningen
 - Hälften av världens befolkning saknar tillgång till säker kirurgi - Läkartidningen
 - Kunskapsgrunden för kvaliteten på utbildningen behöver stärkas - Läkartidningen
-- Förbättringskunskap behöver fortsatt tillämpas i sjukvården - Läkartidningen
 - Så påverkar klimat­förändringar folkhälsan i Sverige och världen - Läkartidningen
+- Förbättringskunskap behöver fortsatt tillämpas i sjukvården - Läkartidningen
 - Sjukvård i gråzonen – hybridkrigets utmaningar för svensk akutsjukvård - Läkartidningen
-- Låt Sil bli kärnan i framtidens kunskaps- och beslutsstöd - Läkartidningen
-- Region Stockholm har tecknat avtal för användande av journalbeslutsstödet ALMA med TakeCare - Mynewsdesk
 
 ## Science
 
 - NPOF förvandlar misstag till vetenskaplig oredlighet - Läkartidningen
+- Öppen vetenskap vid SLU - SLU
 - Kan science fiction rädda klimatet? - Forskning & Framsteg
 - När praktisk problemlösning blir ett sätt att forska - Chalmers tekniska högskola
-- Från AI till honungsbin – ForskarFredag väcker nyfikenhet hos unga - Mynewsdesk
-- Öppen vetenskap vid SLU - SLU
 - NESS activities for the public – Department of Earth Sciences - Uppsala universitet
+- Från AI till honungsbin – ForskarFredag väcker nyfikenhet hos unga - Mynewsdesk
+- Täta band mellan turism och forskning på Svalbard - SLU
 - Mot ett nytt meriteringssystem för öppen vetenskap - Umeå universitet
 - Kurs: Open Science in the Swedish Context 2026 - Svensk nationell datatjänst
+- Sherry Nakhaeizadeh - Uppsala universitet
 - Kurs i öppen vetenskap: ”Investering i din framtida forskarkarriär” - Stockholms universitet
 - En heldag för kvinnors hälsa i forskningen - Göteborgs universitet
 - Andrea del Valle - Karolinska Institutet
-- Täta band mellan turism och forskning på Svalbard - SLU
 - Registrering av forskning baserad på nationella hälsoregister - Läkartidningen
-- Sherry Nakhaeizadeh - Uppsala universitet
 - ”Dagens peer review-system är inte värt att bevara” - Forskning & Framsteg
 - Ny forskning ökar förståelsen för Titans plasmamiljö / New research advances our understanding of Titan’s plasma environment - Mynewsdesk
 - Mötet mellan konst och vetenskap i tidigmodern tid - Stockholms universitet
@@ -149,8 +149,8 @@ _Updated: 2027-01-01 10:47_
 - Brittiska bönder i massiv protest mot arvsskatten - Jordbruksaktuellt
 - Svenskt lantbruk – Ekonomi, strukturomvandling och självbild efter EU-inträdet - SLU
 - 2024-02-14 Wallenberg Lecture: Healthy Animals for Sustainable Agriculture and One Health - Mynewsdesk
-- Bröderna Erik och Martin bygger ett grönskande lantbruk för framtiden - Dala-Demokraten
 - 5 fonder och ETF:er inom jordbruk att överväga - Morningstar
+- Bröderna Erik och Martin bygger ett grönskande lantbruk för framtiden - Dala-Demokraten
 - Klimatanpassning på gotländska gårdar - Länsstyrelsen
 - Visning av uppkomst efter direktsådd - Land.se
 - Här är världens största jordbruk - ATL
