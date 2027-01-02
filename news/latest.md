@@ -1,24 +1,24 @@
 # Top News Headlines
 
-_Updated: 2027-01-02 09:08_
+_Updated: 2027-01-02 16:48_
 
-- US, Israel strike Iran in major escalation of 10-month-old war - Reuters
+- Reaction to renewed US and Israeli strikes on Iran - Reuters
 - Cuba expanded drone program after Venezuela raid, spy chiefs tell Congress - The Washington Post
-- In Havana's bombed shipyard, collapsed roofs and crushed appliances are scattered across the scene - AP News
-- Rep. Ro Khanna says Trump articles of impeachment will be filed on Jan. 3 - NBC News
-- ‘Making a Murderer’ subject Brendan Dassey’s life sentence commuted by Wisconsin governor - The Guardian
-- Federal panel rushes to approve projects in Trump's Washington makeover - PBS
-- A box truck explosion in New York City injures eight people - The Washington Post
-- China vows to retaliate after U.S. bans Chinese cars for at least 15 years - CBS News
-- Oil prices set to rise on renewed Iran strikes, analysts say - Politico
-- Texas Attorney General Nathan Johnson Takes Aim at GOP Policies - The New York Times
-- Britain enacts groundbreaking law to create a smoke-free generation - PBS
-- A stark new year for Palestinians in Gaza as Israeli strikes kill at least 18 - AP News
-- At least 72 dead in Indian Kashmir after Himalayan avalanche goes undetected for days - France 24
-- US State Department Issues 'Do Not Travel' Warning For Dubai And Other Middle East Destinations, But Not Israel - PYOK
-- JetBlue flight makes emergency landing at Fort Lauderdale airport sliding partially off runway - CBS News
-- Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran - MarketWatch
-- Anthropic Apologizes for Sharing Claude Chat and Location Data - Bloomberg.com
-- I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Technology Stock. - Yahoo Finance
-- ASUS no longer advises users to “retire” older laptops after disclosing unpatched security vulnerability - VideoCardz.com
-- 20 Years Ago, Apple Teased the Biggest Product Launch in Its History - MacRumors
+- US embassy in Baghdad struck as Iran retaliates across Middle East, Iraqi officials say - POLITICO.eu
+- East Village box truck explosion injures 8 on East 10th Street - ABC7 New York
+- US restricts China's access to AI chips following Nvidia scandal - Reuters
+- Wisconsin governor grants early release for 'Making a Murderer' subject Brendan Dassey - WISN
+- New Year's storm batters California with flash floods, tornadoes and a mountain blizzard - CBS News
+- Beijing vows 'countermeasures' after Trump announces 15-year ban on Chinese car sales - France 24
+- White House intelligence release offers little to back Trump justification for Iran attack - The Guardian
+- Reported levee failure causes life-threatening flooding in Victorville, Hesperia along Mojave River - ABC7 Los Angeles
+- Kashmir avalanches death toll rises to 72, several still missing - AP News
+- Iran Retaliates Across Gulf After New Wave of US-Israel Attacks - Bloomberg
+- ‘Imperialist madness’: Israeli far-Left party condemns Trump’s Iran offensive - The Jerusalem Post
+- Live Updates: U.S., Israel Reignite Iran War With New Strikes - WSJ
+- JetBlue plane that slid down Florida runway on its nose was also involved in famous fiery 2005 landing - New York Post
+- Tesla Fourth Quarter 2026 Production, Deliveries & Deployments - Tesla Investor Relations
+- Oil price seen surging towards $100 after US attacks on Iran - Reuters
+- China calls for strict controls on AI to curb 'extreme risks' in new draft law - PBS
+- Exoskeletons Are Coming for Your Knees - WIRED
+- If the rumors are true, Apple's 2027 will be far more exciting than 2026 - AppleInsider
