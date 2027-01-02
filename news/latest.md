@@ -1,24 +1,24 @@
 # Top News Headlines
 
-_Updated: 2027-01-02 02:10_
+_Updated: 2027-01-02 09:08_
 
-- US, Israel launch fresh strikes on Iran, Axios reporter says - Reuters
-- Scoop: Trump, Eisenkot speak ahead of New Year's Day U.S. meeting on Iran - Axios
-- US intel agencies brief Congress but provide no evidence Cuba was planning an imminent drone attack - AP News
-- Panel advances Trump plan to build plaza at Lincoln Memorial, paint Eisenhower building - The Washington Post
-- Southern California rain totals top 18 inches in some areas. Look up your neighborhood - KTLA
-- Truck explosion in New York City injures eight people - BBC
-- In outgoing move, Newsom commutes 167 death sentences, implores California Supreme Court for more - Los Angeles Times
+- US, Israel strike Iran in major escalation of 10-month-old war - Reuters
+- Cuba expanded drone program after Venezuela raid, spy chiefs tell Congress - The Washington Post
+- In Havana's bombed shipyard, collapsed roofs and crushed appliances are scattered across the scene - AP News
+- Rep. Ro Khanna says Trump articles of impeachment will be filed on Jan. 3 - NBC News
+- ‘Making a Murderer’ subject Brendan Dassey’s life sentence commuted by Wisconsin governor - The Guardian
+- Federal panel rushes to approve projects in Trump's Washington makeover - PBS
+- A box truck explosion in New York City injures eight people - The Washington Post
 - China vows to retaliate after U.S. bans Chinese cars for at least 15 years - CBS News
-- ‘Making a Murderer’ subject gets life prison sentence commuted by lame-duck Wisconsin governor - CNN
-- Trump says he expects Castros to leave Cuba at New Year's Eve bash - USA Today
-- Deep snow, bad weather hamper rescue efforts at Indian Kashmir avalanche site - Reuters
-- Turning 18 in the UK this year? You’ll never be able to buy cigarettes - WRAL
-- Lebanon Says 24 Security Officers Hurt in Hezbollah Protests - The New York Times
-- Pope Leo XIV urges salvation for world dominated by 'worship of power' - Euronews.com
-- Nvidia Is at 9.3 Times Forward Earnings, and Wall Street Is Losing Interest - Yahoo Finance
-- JetBlue Plane Lands With Collapsed Nose Gear at Florida Airport - The New York Times
-- New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours - Reuters
-- I tried Tesla's Cybercab. It was pretty impressive — with a few hiccups. - Business Insider
-- Google raises Pixel 11 prices by up to $350 - The Verge
-- How to regain control of your feed if you’re sticking with social media - TechCrunch
+- Oil prices set to rise on renewed Iran strikes, analysts say - Politico
+- Texas Attorney General Nathan Johnson Takes Aim at GOP Policies - The New York Times
+- Britain enacts groundbreaking law to create a smoke-free generation - PBS
+- A stark new year for Palestinians in Gaza as Israeli strikes kill at least 18 - AP News
+- At least 72 dead in Indian Kashmir after Himalayan avalanche goes undetected for days - France 24
+- US State Department Issues 'Do Not Travel' Warning For Dubai And Other Middle East Destinations, But Not Israel - PYOK
+- JetBlue flight makes emergency landing at Fort Lauderdale airport sliding partially off runway - CBS News
+- Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran - MarketWatch
+- Anthropic Apologizes for Sharing Claude Chat and Location Data - Bloomberg.com
+- I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Technology Stock. - Yahoo Finance
+- ASUS no longer advises users to “retire” older laptops after disclosing unpatched security vulnerability - VideoCardz.com
+- 20 Years Ago, Apple Teased the Biggest Product Launch in Its History - MacRumors
