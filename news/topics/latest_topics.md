@@ -1,70 +1,70 @@
 # Latest News - All Topics
 
-_Updated: 2027-01-02 01:58_
+_Updated: 2027-01-02 08:56_
 
 ## Top Stories
 
-- Uppgifter: Tre explosioner i Iran – Senaste nytt om kriget mellan Iran, USA och Israel - SVT Nyheter
-- Elina, 39, beskjuten med fyrverkerier: ”Helt livsfarligt” - Aftonbladet
-- DN Direkt – SMHI varnar för trafikproblem - Dagens Nyheter
-- Matthandlaren i Kabul: ”Saknar svenskarna” - Svenska Dagbladet
-- Lastbil exploderade i New York – flera skadade - Aftonbladet
-- Raif, 5 år, skulle utvisas ensam: ”Snart börjar mardrömmen igen” - Sydsvenskan
-- Snöfall stoppade all busstrafik i Västerås - SVT Nyheter
-- Misstänkt mord utanför Vänersborg – man anhållen - Göteborgs-Posten
-- Just nu: Singelolycka på E18 - UNT
-- DN Direkt – Tre greps – stal Pokémonkort värda en miljon - Dagens Nyheter
-- Vapenvilan över – flyglarm i Kiev - Västerbottens-Kuriren
+- Emma Bouvin: Två män med något att bevisa attackerade Iran - Dagens Nyheter
+- Tankfartyg i brand utanför Danmark – besättningen evakueras - SVT Nyheter
+- Vapenvilan över – flyglarm i Kiev - Göteborgs-Posten
+- Lindängens vändning – så blev området av med knarket - Sydsvenskan
+- Anna, 32, drar in tusenlappar – utan att jobba - Göteborgs-Posten
+- Nya Gotlandstrafiken kritiseras – ”vansinnigt” - Svenska Dagbladet
+- Försvarar bidragstaket: ”Handlar om rättvisa” - Svenska Dagbladet
+- Nu drar vargjakten igång – naturbevakare redo att kontrollera jakten - SVT Nyheter
+- 2 januari 07.00, Sammanfattning natt, Hallands län - polisen.se
+- Polisen: ”Stanna hemma – trafikläget är ansträngt” - Dagens Nyheter
+- TT-FLASH: Trump: USA har attackerat Iran - Göteborgs-Posten
+- Demokrater vill ställa Donald Trump inför riksrätt - Dagens Nyheter
 - Dödstalet stiger efter lavin i Kashmir - SVT Nyheter
-- Krigsläkaren i Ukraina: ”Många måste vi amputera helt i onödan” - Dagens Nyheter
-- Stubb om ryska roboten: Hanterade på finländskt vis - Göteborgs-Posten
-- Extra personal och hundratals degar – högt tryck på pizzeriorna - Hudiksvalls Tidning
-- Så kan bostadspriserna i Borås utvecklas 2027 - Borås Tidning
-- 100 miljoner i hittelön – jagas efter attacken mot svenska Ica-butiker - News55
-- Åtta spaningar – så förändrades villamarknaden i Skåne 2026 - HD
-- Tittarbilder januari 2027 - SVT Nyheter
-- Ny katt, distansrekord och cancergenombrott – tio positiva nyheter från 2026 - Omni – Alla nyheter. Alla perspektiv.
+- Demokraterna: Ska försöka stoppa Irankriget - Skånska Dagbladet
+- Efter nyårsfesten: Folk vallfärdar till pizzeriorna - Tidningen Härjedalen
+- Eklund: Sveriges krockkudde mot börskrasch 2027 - Privata Affärer
+- LEDARE: Bakispizzan är viktigare än någonsin - Kristianstadsbladet
+- Deppigt nyårsfirande på Wall Street - Aftonbladet
+- Så räddar du dina dvd-filmer – med ett smart gratisprogram - PC för Alla
+- HMD är på väg att lansera en smartphone som ser ut som iPhone Air men har dubbelt så stort batteri. - Vietnam.vn
 
 ## World News
 
 - GT World Challenge Asia 2026, Okayama International Circuit, Japan på igår 14:20 - TV.nu
 - Kan Sheikh Hasina verkligen återvända till Bangladesh? - sydasien.se
-- Sweden’s Global Reputation Remains Strong in a Turbulent World - Global Soft Power Index 2026 confirms Sweden’s stable and attractive international standing - NewsMachine AB
 - GT World Challenge Asia 2026, Okayama International Circuit, Japan på idag 14:20 - TV.nu
 - PRESS RELEASE: Global Finance Names The World’s 50 Safest Commercial Banks 2026 - Global Finance Magazine
+- What failure of COP31 reveals about a divided world - BBC
 - Global Task Force for public media om Kinas beslut att stänga ned BBC World News - SVT Om oss
 - Forsberg om Global Series: “En oförglömlig upplevelse” - NHL.com
-- What failure of COP31 reveals about a divided world - BBC
-- Samsung Galaxy S26 Ultra utsedd till “Best in Show” vid Global Mobile Awards på Mobile World Congress 2026 - samsung.com
+- Sweden’s Global Reputation Remains Strong in a Turbulent World - Global Soft Power Index 2026 confirms Sweden’s stable and attractive international standing - NewsMachine AB
 - Karolinska Universitetssjukhuset högt placerat i global rankning - Region Stockholm
+- Global media present at ESA-ESOC's Rosetta rendezvous press conference - ESA
 - Global health challenges in focus when WHO Regional Director for Europe visited Uppsala University - Uppsala universitet
 - UNDP lanserar läromedel om global utveckling - United Nations Development Programme
-- Kvarnholmen Utveckling tecknar avtal med global hotelloperatör i Nacka - Cision News
-- Smile: A global answer to a global mystery - ESA
 - Umeå University and MIRAI highlight research and innovation at World Expo 2025 in Japan - Umeå universitet
 - BBC fyller 100 år – äldsta public service i världen - Omni – Alla nyheter. Alla perspektiv.
 - Daly om OS, Global Series och World Cup: "Bra för alla" - NHL.com
+- Smile: A global answer to a global mystery - ESA
 - Aho en hyllad värd under Global Series - NHL.com
 - Hurricanes mot Kraken i 2026 Global Series Finland - NHL.com
 - Ögonblick vi minns från Global Series i Sverige - NHL.com
+- Två fina priser till NTM i årets INMA Global Awards - ntm.se
 
 ## Technology
 
 - Tech CEOs Expect Growth Surge in 2026 as AI Drives Revenues - Techarenan News
 - Kina utökar övervakning i realtid av invånarna - Omni – Alla nyheter. Alla perspektiv.
-- Data Centre Expo Sweden - Mynewsdesk
 - Victor Galaz: AI and Climate Change – the Good, the Bad, the Ugly - Institutet för framtidsstudier
+- Data Centre Expo Sweden - Mynewsdesk
 - 7 sätt att använda AI i den fysiska världen - Computer Sweden
 - Net Health NEXT 2026 Sets the Stage for AI-Powered, Human-Centered Care (PR Newswire) - Aktiellt
 - Abozar Nasirahmadi, professor i digitalisering med inriktning mot jordbrukets teknologi - SLU
 - Senaste nytt om AI-förordningen och ändringar genom digital omnibus - Legal 500
-- Excellenskluster för banbrytande teknik - Vinnova
+- Bästa AI-aktierna att köpa nu - Morningstar
 - Timnit Gebru - Right Livelihood
 - Supertips: Sex bortglömda aktier i AI-boomen - Dagens PS
 - The unprecedented convergence of disruptive technologies is creating a new era for investing - Avanzabloggen
 - Every third Swedish company uses AI – but many don't know why - Metro Mode
 - Northvolt tech revived as Carlsson launches Aris Machina - Norran
-- Investera i AI-aktier – Bästa bolagen & tipsen 2026 - Börskollen
+- Investera i AI-aktier – Bästa bolagen & tipsen 2027 - Börskollen
 - Hitachi Energy and EcoDataCenter join forces to fast-track development of sustainable high-voltage electrical infrastructure for data centers - Mynewsdesk
 - Skolelever med koncentrationsproblem uppskattar AI-stöd mest - Computer Sweden
 - Allt mer forskning på att förstå ”maskinmedvetande” - Omni – Alla nyheter. Alla perspektiv.
@@ -79,6 +79,7 @@ _Updated: 2027-01-02 01:58_
 - Business Banking Sverige rankas #1 i Prosperas undersökning - Nordea
 - 17 företag får utmärkelsen Sweden’s Best Managed Companies 2025 - Deloitte
 - Startupbolaget Abundry lanseras för att bygga intelligenslagret för energiomställningen - Mynewsdesk
+- Efter kritiken: Lovar att skydda Brasiliens natur - Omni – Alla nyheter. Alla perspektiv.
 - Sambla Group rekryterar Eveliina Hultén som Director of Product – stärker satsningen på att bli den trygga partnern för privatekonomi genom hela livet - Mynewsdesk
 - Sambla Group flyttar in i tidigare Spotifylokaler – ny techmiljö stärker tillväxtresan och framtida bankambitioner - Mynewsdesk
 - Sambla Group rekryterar Stina Granberg som ny operativ chef - Mynewsdesk
@@ -93,6 +94,7 @@ _Updated: 2027-01-02 01:58_
 
 - Brist på finansiering blev slutet för Leading Health Care - Dagens Medicin
 - Juridicum etablerar ny fokusmiljö i hälsorätt - Stockholms universitet
+- Finland among EU leaders in digitalisation of healthcare - Sosiaali- ja terveysministeriö
 - Vi presenterar OpenAI för hälso- och sjukvård - OpenAI
 - Hälso- och sjukvård - Moderaterna
 - PATH – E-hälsa och hälsodata – Institutionen för kvinnors och barns hälsa - Uppsala universitet
@@ -107,7 +109,6 @@ _Updated: 2027-01-02 01:58_
 - Så kan vi arbeta med klimat och miljö i hälso- och sjukvården - Läkartidningen
 - Patientrapporterade utfallsmått bör användas mer i vården - Läkartidningen
 - Hälften av världens befolkning saknar tillgång till säker kirurgi - Läkartidningen
-- Kunskapsgrunden för kvaliteten på utbildningen behöver stärkas - Läkartidningen
 - Så påverkar klimat­förändringar folkhälsan i Sverige och världen - Läkartidningen
 - Förbättringskunskap behöver fortsatt tillämpas i sjukvården - Läkartidningen
 - Sjukvård i gråzonen – hybridkrigets utmaningar för svensk akutsjukvård - Läkartidningen
@@ -120,8 +121,8 @@ _Updated: 2027-01-02 01:58_
 - När praktisk problemlösning blir ett sätt att forska - Chalmers tekniska högskola
 - NESS activities for the public – Department of Earth Sciences - Uppsala universitet
 - Från AI till honungsbin – ForskarFredag väcker nyfikenhet hos unga - Mynewsdesk
+- Forskare: Skattepengar ska inte gå till oseriösa tester - Omni – Alla nyheter. Alla perspektiv.
 - Täta band mellan turism och forskning på Svalbard - SLU
-- Tio år av löften om öppen vetenskap – när ska Sverige leverera? - Tidningen Curie
 - Mot ett nytt meriteringssystem för öppen vetenskap - Umeå universitet
 - Kurs: Open Science in the Swedish Context 2026 - Svensk nationell datatjänst
 - Sherry Nakhaeizadeh - Uppsala universitet
@@ -132,8 +133,8 @@ _Updated: 2027-01-02 01:58_
 - ”Dagens peer review-system är inte värt att bevara” - Forskning & Framsteg
 - Ny forskning ökar förståelsen för Titans plasmamiljö / New research advances our understanding of Titan’s plasma environment - Mynewsdesk
 - SciLifeLab Science Summit; Cancer research: translating life science discoveries to clinical breakthroughs - Uppsala universitet
+- Kvinnors karriärer i vetenskap och teknik undersöks i nytt nordiskt forskningsprojekt - Lunds universitet
 - Mötet mellan konst och vetenskap i tidigmodern tid - Stockholms universitet
-- Konung Carl XVI Gustafs 50-årsfond för vetenskap, teknik och miljö - Kungahuset
 
 ## Jordbruk
 
